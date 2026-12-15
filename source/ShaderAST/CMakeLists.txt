@@ -1,6 +1,11 @@
 set( _FOLDER_NAME ShaderAST )
 project( ${_FOLDER_NAME} )
 
+set( ${PROJECT_NAME}_VERSION_MAJOR ${VERSION_MAJOR} )
+set( ${PROJECT_NAME}_VERSION_MINOR ${VERSION_MINOR} )
+set( ${PROJECT_NAME}_VERSION_BUILD ${VERSION_BUILD} )
+set( ${PROJECT_NAME}_VERSION_YEAR ${VERSION_YEAR} )
+
 set( INCLUDE_DIR ${SDW_SOURCE_DIR}/include/${_FOLDER_NAME} )
 set( SOURCE_DIR ${SDW_SOURCE_DIR}/source/${_FOLDER_NAME} )
 
@@ -310,7 +315,7 @@ set( ${PROJECT_NAME}_FOLDER_SOURCE_FILES
 	${SOURCE_DIR}/Stmt/StmtReturn.cpp
 	${SOURCE_DIR}/Stmt/StmtSampledImageDecl.cpp
 	${SOURCE_DIR}/Stmt/StmtSamplerDecl.cpp
-	${SOURCE_DIR}/Stmt/StmtShaderBufferDecl.cpp	
+	${SOURCE_DIR}/Stmt/StmtShaderBufferDecl.cpp
 	${SOURCE_DIR}/Stmt/StmtSimple.cpp
 	${SOURCE_DIR}/Stmt/StmtSpecialisationConstantDecl.cpp
 	${SOURCE_DIR}/Stmt/StmtStructureDecl.cpp
@@ -441,6 +446,7 @@ set( ${PROJECT_NAME}_FOLDER_HEADER_FILES
 	${INCLUDE_DIR}/Visitors/DebugDisplayStatements.hpp
 	${INCLUDE_DIR}/Visitors/GetExprName.hpp
 	${INCLUDE_DIR}/Visitors/GetOutermostExpr.hpp
+	${INCLUDE_DIR}/Visitors/Hash.hpp
 	${INCLUDE_DIR}/Visitors/PreprocessShader.hpp
 	${INCLUDE_DIR}/Visitors/ResolveConstants.hpp
 	${INCLUDE_DIR}/Visitors/SelectEntryPoint.hpp
@@ -454,6 +460,7 @@ set( ${PROJECT_NAME}_FOLDER_SOURCE_FILES
 	${SOURCE_DIR}/Visitors/DebugDisplayStatements.cpp
 	${SOURCE_DIR}/Visitors/GetExprName.cpp
 	${SOURCE_DIR}/Visitors/GetOutermostExpr.cpp
+	${SOURCE_DIR}/Visitors/Hash.cpp
 	${SOURCE_DIR}/Visitors/PreprocessShader.cpp
 	${SOURCE_DIR}/Visitors/ResolveConstants.cpp
 	${SOURCE_DIR}/Visitors/SelectEntryPoint.cpp
@@ -595,12 +602,20 @@ else ()
 			${_FOLDER_NAME}_Exports
 	)
 endif ()
+target_compile_definitions( ${PROJECT_NAME}
+	PUBLIC
+		SDAST_VERSION_STRING="${${PROJECT_NAME}_VERSION_MAJOR}.${${PROJECT_NAME}_VERSION_MINOR}.${${PROJECT_NAME}_VERSION_BUILD}"
+		SDAST_VERSION_MAJOR=${${PROJECT_NAME}_VERSION_MAJOR}
+		SDAST_VERSION_MINOR=${${PROJECT_NAME}_VERSION_MINOR}
+		SDAST_VERSION_BUILD=${${PROJECT_NAME}_VERSION_BUILD}
+		SDAST_VERSION_YEAR=${${PROJECT_NAME}_VERSION_YEAR}
+)
 
 add_library( sdw::${_FOLDER_NAME}
 	ALIAS
 	${PROJECT_NAME}
 )
-target_sources( ${PROJECT_NAME} 
+target_sources( ${PROJECT_NAME}
 	PRIVATE
 		${SDW_EDITORCONFIG_FILE}
 )

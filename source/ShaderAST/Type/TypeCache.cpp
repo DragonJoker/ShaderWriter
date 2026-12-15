@@ -265,92 +265,128 @@ namespace ast::type
 
 	TypePtr TypesCache::getMat2x2F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat2x2F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat2x2F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat2x3F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat2x3F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat2x3F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat2x4F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat2x4F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat2x4F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat3x2F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat3x2F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat3x2F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat3x3F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat3x3F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat3x3F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat3x4F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat3x4F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat3x4F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat4x2F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat4x2F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat4x2F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat4x3F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat4x3F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat4x3F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat4x4F( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat4x4F, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat4x4F, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat2x2D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat2x2D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat2x2D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat2x3D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat2x3D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat2x3D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat2x4D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat2x4D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat2x4D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat3x2D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat3x2D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat3x2D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat3x3D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat3x3D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat3x3D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat3x4D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat3x4D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat3x4D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat4x2D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat4x2D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat4x2D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat4x3D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat4x3D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat4x3D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getMat4x4D( bool explicitLayout )
 	{
-		return m_basic.getType( Kind::eMat4x4D, explicitLayout );
+		auto [result, hash] = m_basic.getType( Kind::eMat4x4D, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getBasicType( Kind kind, bool explicitLayout )
@@ -360,7 +396,9 @@ namespace ast::type
 		if ( kind == Kind::eUndefined
 			|| isBasicType( kind ) )
 		{
-			result = m_basic.getType( kind, explicitLayout );
+			auto [type, hash] = m_basic.getType( kind, explicitLayout );
+			m_created.try_emplace( type, hash );
+			result = type;
 		}
 
 		AST_Assert( result && "Unsupported Kind" );
@@ -666,7 +704,9 @@ namespace ast::type
 		, uint32_t localSizeY
 		, uint32_t localSizeZ )
 	{
-		return m_compute.getType( type, localSizeX, localSizeY, localSizeZ );
+		auto [result, hash] = m_compute.getType( type, localSizeX, localSizeY, localSizeZ );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	FragmentInputPtr TypesCache::getFragmentInput( TypePtr type
@@ -674,30 +714,40 @@ namespace ast::type
 		, FragmentCenter center
 		, InvocationOrdering ordering )
 	{
-		return m_fragment.getType( type, origin, center, ordering );
+		auto [result, hash] = m_fragment.getType( type, origin, center, ordering );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	GeometryInputPtr TypesCache::getGeometryInput( TypePtr type
 		, InputLayout layout )
 	{
-		return m_geometryInput.getType( type, layout );
+		auto [result, hash] = m_geometryInput.getType( type, layout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	GeometryOutputPtr TypesCache::getGeometryOutput( TypePtr type
 		, OutputLayout layout
 		, uint32_t count )
 	{
-		return m_geometryOutput.getType( type, layout, count );
+		auto [result, hash] = m_geometryOutput.getType( type, layout, count );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TessellationOutputPatchPtr TypesCache::getTessellationOutputPatch( TypePtr type, uint32_t location )
 	{
-		return m_tessellationOutputPatch.getType( type, location );
+		auto [result, hash] = m_tessellationOutputPatch.getType( type, location );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TessellationControlInputPtr TypesCache::getTessellationControlInput( TypePtr type, uint32_t inputVertices )
 	{
-		return m_tessellationControlInput.getType( type, inputVertices );
+		auto [result, hash] = m_tessellationControlInput.getType( type, inputVertices );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TessellationControlOutputPtr TypesCache::getTessellationControlOutput( TypePtr type
@@ -707,12 +757,16 @@ namespace ast::type
 		, PrimitiveOrdering order
 		, uint32_t outputVertices )
 	{
-		return m_tessellationControlOutput.getType( type, domain, partitioning, topology, order, outputVertices );
+		auto [result, hash] = m_tessellationControlOutput.getType( type, domain, partitioning, topology, order, outputVertices );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TessellationInputPatchPtr TypesCache::getTessellationInputPatch( TypePtr type, PatchDomain domain, uint32_t location )
 	{
-		return m_tessellationInputPatch.getType( type, domain, location );
+		auto [result, hash] = m_tessellationInputPatch.getType( type, domain, location );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TessellationEvaluationInputPtr TypesCache::getTessellationEvaluationInput( TypePtr type
@@ -721,92 +775,126 @@ namespace ast::type
 		, PrimitiveOrdering order
 		, uint32_t inputVertices )
 	{
-		return m_tessellationEvaluationInput.getType( type, domain, partitioning, order, inputVertices );
+		auto [result, hash] = m_tessellationEvaluationInput.getType( type, domain, partitioning, order, inputVertices );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	MeshPrimitiveOutputPtr TypesCache::getMeshPrimitiveOutput( TypePtr type
 		, OutputTopology topology
 		, uint32_t maxPrimitives )
 	{
-		return m_meshPrimitiveOutput.getType( type, topology, maxPrimitives );
+		auto [result, hash] = m_meshPrimitiveOutput.getType( type, topology, maxPrimitives );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	MeshVertexOutputPtr TypesCache::getMeshVertexOutput( TypePtr type
 		, uint32_t maxVertices )
 	{
-		return m_meshVertexOutput.getType( type, maxVertices );
+		auto [result, hash] = m_meshVertexOutput.getType( type, maxVertices );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TaskPayloadInPtr TypesCache::getTaskPayloadIn( TypePtr type )
 	{
-		return m_taskPayloadIn.getType( type );
+		auto [result, hash] = m_taskPayloadIn.getType( type );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TaskPayloadInNVPtr TypesCache::getTaskPayloadInNV( TypePtr type )
 	{
-		return m_taskPayloadInNV.getType( type );
+		auto [result, hash] = m_taskPayloadInNV.getType( type );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TaskPayloadPtr TypesCache::getTaskPayload( TypePtr type )
 	{
-		return m_taskPayload.getType( type );
+		auto [result, hash] = m_taskPayload.getType( type );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TaskPayloadNVPtr TypesCache::getTaskPayloadNV( TypePtr type )
 	{
-		return m_taskPayloadNV.getType( type );
+		auto [result, hash] = m_taskPayloadNV.getType( type );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	AccelerationStructurePtr TypesCache::getAccelerationStructure()
 	{
+		size_t hash = std::hash< size_t >{}( size_t( ast::type::Kind::eAccelerationStructure ) );
+		m_created.try_emplace( m_accelerationStructure.get(), hash);
 		return m_accelerationStructure.get();
 	}
 
 	RayQueryPtr TypesCache::getRayQuery( uint32_t baseFlags )
 	{
-		return m_rayQueries.getType( baseFlags );
+		auto [result, hash] = m_rayQueries.getType( baseFlags );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	HitAttributePtr TypesCache::getHitAttribute( TypePtr dataType )
 	{
-		return m_hitAttribute.getType( dataType );
+		auto [result, hash] = m_hitAttribute.getType( dataType );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	RayPayloadPtr TypesCache::getRayPayload( TypePtr dataType, uint32_t location )
 	{
-		return m_rayPayload.getType( dataType, location );
+		auto [result, hash] = m_rayPayload.getType( dataType, location );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	CallableDataPtr TypesCache::getCallableData( TypePtr dataType, uint32_t location )
 	{
-		return m_callableData.getType( dataType, location );
+		auto [result, hash] = m_callableData.getType( dataType, location );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	RayDescPtr TypesCache::getRayDesc()
 	{
+		size_t hash = std::hash< size_t >{}( size_t( ast::type::Kind::eRayDesc ) );
+		m_created.try_emplace( m_rayDesc.get(), hash );
 		return m_rayDesc.get();
 	}
 
 	ImagePtr TypesCache::getImage( ImageConfiguration const & config )
 	{
-		return m_image.getType( config );
+		auto [result, hash] = m_image.getType( config );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	SampledImagePtr TypesCache::getSampledImage( ImageConfiguration const & config
 		, Trinary comparison )
 	{
-		return m_sampledImage.getType( config, comparison );
+		auto [result, hash] = m_sampledImage.getType( config, comparison );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	CombinedImagePtr TypesCache::getCombinedImage( ImageConfiguration const & config
 		, bool isComparison )
 	{
-		return m_combinedImage.getType( config, isComparison );
+		auto [result, hash] = m_combinedImage.getType( config, isComparison );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	SamplerPtr TypesCache::getSampler( bool comparison )
 	{
-		return m_sampler.getType( comparison );
+		auto [result, hash] = m_sampler.getType( comparison );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getSampledType( ImageFormat format )
@@ -1092,15 +1180,19 @@ namespace ast::type
 	FunctionPtr TypesCache::getFunction( TypePtr returnType
 		, var::VariableList parameters )
 	{
-		return m_function.getType( std::move( returnType )
+		auto [result, hash] = m_function.getType( std::move( returnType )
 			, std::move( parameters ) );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	BaseStructPtr TypesCache::getStruct( MemoryLayout layout
 		, std::string const & name
 		, bool explicitLayout )
 	{
-		return m_struct.getType( layout, name, explicitLayout );
+		auto [result, hash] = m_struct.getType( layout, name, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	IOStructPtr TypesCache::getIOStruct( std::string const & name
@@ -1126,26 +1218,39 @@ namespace ast::type
 			throw Exception{ "Non I/O structure." };
 		}
 
-		return ( ( hasFlag( uint64_t( flag ), var::Flag::eShaderInput ) || hasFlag( uint64_t( flag ), var::Flag::ePatchInput ) )
-			? m_inputStruct.getType( layout, name, entryPoint, flag, explicitLayout )
-			: m_outputStruct.getType( layout, name, entryPoint, flag, explicitLayout ) );
+		if ( hasFlag( uint64_t( flag ), var::Flag::eShaderInput ) || hasFlag( uint64_t( flag ), var::Flag::ePatchInput ) )
+		{
+			auto [result, hash] = m_inputStruct.getType( layout, name, entryPoint, flag, explicitLayout );
+				m_created.try_emplace( result, hash );
+				return result;
+		}
+
+		auto [result, hash] = m_outputStruct.getType( layout, name, entryPoint, flag, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	ArrayPtr TypesCache::getArray( TypePtr type
 		, uint32_t arraySize
 		, bool explicitLayout )
 	{
-		return m_array.getType( type, arraySize, explicitLayout );
+		auto [result, hash] = m_array.getType( type, arraySize, explicitLayout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	StorageBufferPtr TypesCache::getStorageBuffer( std::string const & name, MemoryLayout layout, bool isArray )
 	{
-		return m_storageBuffers.getType( name, layout, isArray );
+		auto [result, hash] = m_storageBuffers.getType( name, layout, isArray );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	UniformBufferPtr TypesCache::getUniformBuffer( std::string const & name, MemoryLayout layout )
 	{
-		return m_uniformBuffers.getType( name, layout );
+		auto [result, hash] = m_uniformBuffers.getType( name, layout );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	Type const * TypesCache::getNonMemberType( TypePtr type )const
@@ -1159,19 +1264,25 @@ namespace ast::type
 			return getMemberType( static_cast< Array * >( type ), parent, memberIndex );
 		if ( type->getKind() == Kind::eStruct )
 			return getMemberType( static_cast< Struct * >( type ), parent, memberIndex );
-		return m_member.getType( type, &parent, memberIndex );
+		auto [result, hash] = m_member.getType( type, &parent, memberIndex );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	ArrayPtr TypesCache::getMemberType( ArrayPtr type, Struct & parent, uint32_t memberIndex )
 	{
-		return static_cast< ArrayPtr >( m_member.registerTypeT< Array >( type, &parent, memberIndex
-			, &parent, memberIndex, type->getType(), type ) );
+		auto [result, hash] = m_member.registerTypeT< Array >( type, &parent, memberIndex
+			, &parent, memberIndex, type->getType(), type );
+		m_created.try_emplace( result, hash );
+		return static_cast< ArrayPtr >( result );
 	}
 
 	StructPtr TypesCache::getMemberType( StructPtr type, Struct & parent, uint32_t memberIndex )
 	{
-		return static_cast< StructPtr >( m_member.tryAddType( type, &parent, memberIndex
-			, std::unique_ptr< Struct >{ new Struct{ *this, parent, memberIndex, type } } ) );
+		auto [result, hash] = m_member.tryAddType( type, &parent, memberIndex
+			, std::unique_ptr< Struct >{ new Struct{ *this, parent, memberIndex, type } } );
+		m_created.try_emplace( result, hash );
+		return static_cast< StructPtr >( result );
 	}
 
 	TypePtr TypesCache::getExplicitLayoutType( TypePtr type )
@@ -1292,12 +1403,22 @@ namespace ast::type
 
 	TypePtr TypesCache::getPointerType( TypePtr pointerType, Storage storage )
 	{
-		return m_pointer.getType( pointerType, storage, false );
+		auto [result, hash] = m_pointer.getType( pointerType, storage, false );
+		m_created.try_emplace( result, hash );
+		return result;
 	}
 
 	TypePtr TypesCache::getForwardPointerType( TypePtr pointerType, Storage storage )
 	{
-		return m_pointer.getType( pointerType, storage, true );
+		auto [result, hash] = m_pointer.getType( pointerType, storage, true );
+		m_created.try_emplace( result, hash );
+		return result;
+	}
+
+	size_t TypesCache::getTypeHash( Type const & type )const
+	{
+		auto it = m_created.find( &type );
+		return it == m_created.end() ? 0u : it->second;
 	}
 
 	//*************************************************************************

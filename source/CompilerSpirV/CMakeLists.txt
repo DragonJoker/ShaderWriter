@@ -59,6 +59,7 @@ else ()
 			SDW_Has${_FOLDER_NAME}
 	)
 endif ()
+
 add_library( sdw::${_FOLDER_NAME}
 	ALIAS
 	${PROJECT_NAME}

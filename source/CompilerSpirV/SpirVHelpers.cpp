@@ -1612,7 +1612,7 @@ namespace spirv
 	{
 		if ( optional )
 		{
-			if ( spirvConfig.specVersion >= extension.specVersion 
+			if ( spirvConfig.specVersion >= extension.specVersion
 				&& ( !spirvConfig.availableExtensions
 					|| spirvConfig.availableExtensions->contains( extension ) ) )
 			{
@@ -2255,8 +2255,8 @@ namespace spirv
 	size_t ConstExprIdentifierHasher::operator()( ConstExprIdentifier const & obj )const
 	{
 		auto result = std::hash< ast::type::TypePtr >{}( obj.type );
-		result = ast::type::hashCombine( result, obj.scopeId );
-		result = ast::type::hashCombine( result, obj.name );
+		result = ast::type::hashCombineT( result, obj.scopeId );
+		result = ast::type::hashCombineT( result, obj.name );
 		return result;
 	}
 

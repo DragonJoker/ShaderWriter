@@ -41,11 +41,11 @@ namespace ast::type
 	size_t getHash( type::ImageConfiguration const & config )noexcept
 	{
 		size_t result = std::hash< type::ImageDim >{}( config.dimension );
-		result = hashCombine( result, config.format );
-		result = hashCombine( result, config.isSampled );
-		result = hashCombine( result, config.isArrayed );
-		result = hashCombine( result, config.isMS );
-		result = hashCombine( result, config.accessKind );
+		result = hashCombineT( result, config.format );
+		result = hashCombineT( result, config.isSampled );
+		result = hashCombineT( result, config.isArrayed );
+		result = hashCombineT( result, config.isMS );
+		result = hashCombineT( result, config.accessKind );
 		return result;
 	}
 
@@ -53,7 +53,7 @@ namespace ast::type
 		, bool isComparison )noexcept
 	{
 		auto result = getHash( config );
-		result = hashCombine( result, isComparison );
+		result = hashCombineT( result, isComparison );
 		return result;
 	}
 }

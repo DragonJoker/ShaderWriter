@@ -202,7 +202,7 @@ namespace spirv
 			, ast::type::Trinary isComparison = ast::type::Trinary::eDontCare )noexcept
 		{
 			size_t result = std::hash< ast::type::TypePtr >{}( type );
-			result = ast::type::hashCombine( result, isComparison );
+			result = ast::type::hashCombineT( result, isComparison );
 			return result;
 		}
 
@@ -214,11 +214,11 @@ namespace spirv
 				|| format == ast::type::ImageFormat::eRgTypeless )
 				format = ast::type::ImageFormat::eRgbaTypeless;
 			size_t result = std::hash< ast::type::ImageDim >{}( config.dimension );
-			result = ast::type::hashCombine( result, format );
-			result = ast::type::hashCombine( result, config.isSampled );
-			result = ast::type::hashCombine( result, config.isArrayed );
-			result = ast::type::hashCombine( result, config.isMS );
-			result = ast::type::hashCombine( result, isComparison );
+			result = ast::type::hashCombineT( result, format );
+			result = ast::type::hashCombineT( result, config.isSampled );
+			result = ast::type::hashCombineT( result, config.isArrayed );
+			result = ast::type::hashCombineT( result, config.isMS );
+			result = ast::type::hashCombineT( result, isComparison );
 			return result;
 		}
 	}
@@ -809,7 +809,7 @@ namespace spirv
 					, debugStatement, isInBlock );
 				result.id.id = m_module.getNextId();
 				auto & resultId = m_registeredTypes.try_emplace( hash, result ).first->second;
-				
+
 				if ( auto arraySize = getArraySize( type );
 					arraySize != ast::type::UnknownArraySize )
 				{

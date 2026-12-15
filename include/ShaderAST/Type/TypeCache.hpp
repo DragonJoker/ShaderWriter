@@ -53,52 +53,52 @@ namespace ast::type
 		{
 		}
 
-		inline TypeRPtr getType( BaseParamsT ... params )
+		inline std::pair< TypeRPtr, size_t > getType( BaseParamsT ... params )
 		{
 			auto key = m_hasher( params... );
 			auto [it, inserted] = m_cache.try_emplace( key, nullptr );
 			if ( inserted )
 				it->second = m_creator( params... );
-			return it->second.get();
+			return { it->second.get(), key };
 		}
 
 		template< typename ... ParamsT >
-		inline TypeRPtr registerType( BaseParamsT ... params
+		inline std::pair< TypeRPtr, size_t > registerType( BaseParamsT ... params
 			, ParamsT && ... ctorParams )
 		{
 			auto key = m_hasher( params... );
 			auto [it, inserted] = m_cache.try_emplace( key, nullptr );
 			if ( inserted )
 				it->second = std::make_unique< TypeT >( ctorParams... );
-			return it->second.get();
+			return { it->second.get(), key };
 		}
 
 		template< typename TypeU, typename ... ParamsT >
-		inline TypeRPtr registerTypeT( BaseParamsT ... params
+		inline std::pair< TypeRPtr, size_t > registerTypeT( BaseParamsT ... params
 			, ParamsT && ... ctorParams )
 		{
 			auto key = m_hasher( params... );
 			auto [it, inserted] = m_cache.try_emplace( key, nullptr );
 			if ( inserted )
 				it->second = std::make_unique< TypeU >( ctorParams... );
-			return it->second.get();
+			return { it->second.get(), key };
 		}
 
 		template< typename ... ParamsT >
-		inline TypeRPtr tryAddType( BaseParamsT ... params
+		inline std::pair< TypeRPtr, size_t > tryAddType( BaseParamsT ... params
 			, TypeTPtr && type )
 		{
 			auto key = m_hasher( params... );
 			auto [it, inserted] = m_cache.try_emplace( key, nullptr );
 			if ( inserted )
 				it->second = std::move( type );
-			return it->second.get();
+			return { it->second.get(), key };
 		}
 
 	private:
 		CreatorT m_creator;
 		HasherT m_hasher;
-		std::map< size_t, TypeTPtr > m_cache;
+		std::unordered_map< size_t, TypeTPtr > m_cache;
 	};
 
 	class TypesCache final
@@ -238,7 +238,10 @@ namespace ast::type
 		SDAST_API TypePtr getPointerType( TypePtr pointerType, Storage storage );
 		SDAST_API TypePtr getForwardPointerType( TypePtr pointerType, Storage storage );
 
+		SDAST_API size_t getTypeHash( Type const & type )const;
+
 	private:
+		std::map< Type const *, size_t > m_created;
 		TypeCache< Type, ast::type::Kind, bool > m_basic{ [this]( ast::type::Kind kind, bool explicitLayout )
 			{
 				return std::make_unique< Type >( *this, kind, explicitLayout );

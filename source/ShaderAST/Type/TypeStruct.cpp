@@ -1037,8 +1037,8 @@ namespace ast::type
 		, bool explicitLayout )
 	{
 		size_t result = std::hash< std::string >{}( name );
-		result = hashCombine( result, layout );
-		result = hashCombine( result, explicitLayout );
+		result = hashCombineT( result, layout );
+		result = hashCombineT( result, explicitLayout );
 		return result;
 	}
 
@@ -1049,10 +1049,10 @@ namespace ast::type
 		, bool explicitLayout )
 	{
 		size_t result = std::hash< std::string >{}( name );
-		result = hashCombine( result, layout );
-		result = hashCombine( result, entryPoint );
-		result = hashCombine( result, flag );
-		result = hashCombine( result, explicitLayout );
+		result = hashCombineT( result, layout );
+		result = hashCombineT( result, entryPoint );
+		result = hashCombineT( result, flag );
+		result = hashCombineT( result, explicitLayout );
 		return result;
 	}
 
@@ -1061,8 +1061,8 @@ namespace ast::type
 		, uint32_t mbrIndex )
 	{
 		size_t result = std::hash< TypePtr >{}( type );
-		result = hashCombine( result, &parent );
-		result = hashCombine( result, mbrIndex );
+		result = hashCombineT( result, &parent );
+		result = hashCombineT( result, mbrIndex );
 		return result;
 	}
 
