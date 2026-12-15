@@ -22,9 +22,9 @@ namespace ast::type
 		, bool explicitLayout )
 	{
 		size_t result = std::hash< std::string >{}( name );
-		result = hashCombine( result, layout );
-		result = hashCombine( result, isArray );
-		result = hashCombine( result, explicitLayout );
+		result = hashCombineT( result, layout );
+		result = hashCombineT( result, isArray );
+		result = hashCombineT( result, explicitLayout );
 		return result;
 	}
 }

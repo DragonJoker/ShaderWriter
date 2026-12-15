@@ -6,6 +6,7 @@ See LICENSE file in root folder
 #pragma once
 
 #include "ShaderAST/ShaderASTPrerequisites.hpp"
+#include "ShaderAST/Visitors/Hash.hpp"
 
 namespace ast::type
 {
@@ -444,21 +445,11 @@ namespace ast::type
 	SDAST_API TypePtr unwrapType( TypePtr type );
 
 	template< typename T >
-	inline size_t hashCombine( size_t & hash
+	inline size_t hashCombineT( size_t & hash
 		, T const & rhs )noexcept
 	{
-		const uint64_t kMul = 0x9ddfea08eb382d69ULL;
-		auto seed = hash;
-
-		std::hash< T > hasher;
-		uint64_t a = ( hasher( rhs ) ^ seed ) * kMul;
-		a ^= ( a >> 47 );
-
-		uint64_t b = ( seed ^ a ) * kMul;
-		b ^= ( b >> 47 );
-
-		hash = std::size_t( b * kMul );
-		return hash;
+		static const std::hash< T > hasher{};
+		return ast::hashCombine( hash, hasher( rhs ) );
 	}
 
 	inline size_t getHash( ast::type::Kind kind, bool explicitLayout )noexcept

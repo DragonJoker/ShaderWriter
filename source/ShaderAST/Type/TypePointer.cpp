@@ -39,8 +39,8 @@ namespace ast::type
 		, bool isForward )
 	{
 		size_t result = std::hash< TypePtr >{}( pointerType );
-		result = hashCombine( result, storage );
-		result = hashCombine( result, isForward );
+		result = hashCombineT( result, storage );
+		result = hashCombineT( result, isForward );
 		return result;
 	}
 

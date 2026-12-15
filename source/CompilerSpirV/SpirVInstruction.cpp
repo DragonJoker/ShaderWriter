@@ -728,7 +728,7 @@ namespace spirv
 	size_t ValueIdHasher::operator()( ValueId const & value )const noexcept
 	{
 		auto hash = std::hash< spv::Id >{}( value.id );
-		ast::type::hashCombine( hash, value.isPointer() );
+		ast::type::hashCombineT( hash, value.isPointer() );
 		return hash;
 	}
 
@@ -743,7 +743,7 @@ namespace spirv
 			, value.end()
 			, [&hash]( ValueId const & id )
 			{
-				ast::type::hashCombine( hash, ValueIdHasher{}( id ) );
+				ast::type::hashCombineT( hash, ValueIdHasher{}( id ) );
 			} );
 
 		return hash;
@@ -760,7 +760,7 @@ namespace spirv
 			, list.end()
 			, [&hash]( spv::Id id )
 			{
-				ast::type::hashCombine( hash, id );
+				ast::type::hashCombineT( hash, id );
 			} );
 
 		return hash;
@@ -771,7 +771,7 @@ namespace spirv
 	size_t DebugIdHasher::operator()( TypeId const & value )const noexcept
 	{
 		auto hash = std::hash< spv::Id >{}( value.id.id );
-		ast::type::hashCombine( hash, value.id.isPointer() );
+		ast::type::hashCombineT( hash, value.id.isPointer() );
 		return hash;
 	}
 
@@ -786,7 +786,7 @@ namespace spirv
 			, value.end()
 			, [&hash]( DebugId const & id )
 			{
-				ast::type::hashCombine( hash, DebugIdHasher{}( id ) );
+				ast::type::hashCombineT( hash, DebugIdHasher{}( id ) );
 			} );
 
 		return hash;
@@ -1180,7 +1180,7 @@ namespace spirv
 		{
 			pushValue( instruction.returnTypeId.value() );
 		}
-		
+
 		if ( instruction.resultId.has_value() )
 		{
 			pushValue( instruction.resultId.value() );
