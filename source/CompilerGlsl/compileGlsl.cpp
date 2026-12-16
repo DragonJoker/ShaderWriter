@@ -2,6 +2,7 @@
 See LICENSE file in root folder
 */
 #include "CompilerGlsl/compileGlsl.hpp"
+#include "CompilerGlslBuildNumber.hpp"
 
 #include "GlslAdaptStatements.hpp"
 
@@ -18,6 +19,16 @@ See LICENSE file in root folder
 
 namespace glsl
 {
+	ast::LibraryVersion getCompilerVersion()
+	{
+		return ast::LibraryVersion{ CompilerGlsl_VERSION_MAJOR
+			, CompilerGlsl_VERSION_MINOR
+			, CompilerGlsl_VERSION_PATCH
+			, CompilerGlsl_BUILD_NUMBER
+			, CompilerGlsl_BUILD_HASH
+			, CompilerGlsl_BUILD_DIRTY != 0 };
+	}
+
 	std::string compilePreprocessedGlsl( ast::Shader const & shader
 		, ast::PreprocessResult & preprocessResult
 		, ast::ShaderStage stage

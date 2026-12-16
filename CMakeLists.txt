@@ -57,6 +57,7 @@ include( CompilationFlags )
 include( AStyleUtils )
 include( ExternalDependencies )
 include( Coverage )
+include( BuildNumber )
 
 set( SDW_EDITORCONFIG_FILE ${CMAKE_CURRENT_SOURCE_DIR}/.editorconfig )
 

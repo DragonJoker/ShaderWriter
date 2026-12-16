@@ -2,6 +2,7 @@
 See LICENSE file in root folder
 */
 #include "CompilerHlsl/compileHlsl.hpp"
+#include "CompilerHlslBuildNumber.hpp"
 
 #include "HlslFillConfig.hpp"
 #include "HlslGenerateStatements.hpp"
@@ -16,6 +17,16 @@ See LICENSE file in root folder
 
 namespace hlsl
 {
+	ast::LibraryVersion getCompilerVersion()
+	{
+		return ast::LibraryVersion{ CompilerHlsl_VERSION_MAJOR
+			, CompilerHlsl_VERSION_MINOR
+			, CompilerHlsl_VERSION_PATCH
+			, CompilerHlsl_BUILD_NUMBER
+			, CompilerHlsl_BUILD_HASH
+			, CompilerHlsl_BUILD_DIRTY != 0 };
+	}
+
 	namespace
 	{
 		std::string printRaytracingTier( uint32_t tier )

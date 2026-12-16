@@ -23,6 +23,8 @@ namespace glsl
 {
 	using GlslConfig = StmtConfig;
 
+	SDWGLSL_API ast::LibraryVersion getCompilerVersion();
+
 	SDWGLSL_API std::string compilePreprocessedGlsl( ast::Shader const & shader
 		, ast::PreprocessResult & preprocessResult
 		, ast::ShaderStage stage

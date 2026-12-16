@@ -52,6 +52,22 @@ namespace ast
 
 	using ShaderAllocatorBlockPtr = std::unique_ptr< ShaderAllocatorBlock >;
 
+	/**
+	*\brief
+	*	Version of a library: major.minor.patch versions come from the main project,
+	*	the build number is the number of commits touching the library's folders
+	*	since the last v<major>.<minor>.* tag (0 if unknown).
+	*/
+	struct LibraryVersion
+	{
+		uint32_t majorVersion{};
+		uint32_t minorVersion{};
+		uint32_t patchVersion{};
+		uint32_t buildNumber{};
+		char const * hash{ "" };
+		bool dirty{};
+	};
+
 	enum class ShaderStage
 	{
 		eVertex,

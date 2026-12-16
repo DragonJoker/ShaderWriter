@@ -22,6 +22,8 @@ jobs:
     runs-on: ${{ matrix.os[0] }}
     steps:
     - uses: actions/checkout@v2
+      with:
+        fetch-depth: 0
     - name: Checkout submodules
       run: |
         git submodule update --init -- "CMake"
@@ -89,6 +91,8 @@ jobs:
     runs-on: ${{ matrix.os[0] }}
     steps:
     - uses: actions/checkout@v2
+      with:
+        fetch-depth: 0
     - name: Checkout submodules
       run: |
         git submodule update --init -- "CMake"
@@ -156,6 +160,8 @@ jobs:
     runs-on: ${{ matrix.os[0] }}
     steps:
     - uses: actions/checkout@v2
+      with:
+        fetch-depth: 0
     - name: Checkout submodules
       run: |
         git submodule update --init -- "CMake"
