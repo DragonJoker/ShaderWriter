@@ -60,6 +60,8 @@ namespace hlsl
 		using ast::Exception::Exception;
 	};
 
+	SDWHLSL_API ast::LibraryVersion getCompilerVersion();
+
 	SDWHLSL_API std::string compilePreprocessedHlsl( ast::Shader const & shader
 		, ast::PreprocessResult & preprocessResult
 		, ast::ShaderStage stage

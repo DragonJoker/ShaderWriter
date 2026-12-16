@@ -2,6 +2,7 @@
 See LICENSE file in root folder
 */
 #include "CompilerSpirV/compileSpirV.hpp"
+#include "CompilerSpirVBuildNumber.hpp"
 
 #include "SpirVAdaptStatements.hpp"
 #include "SpirVCountActions.hpp"
@@ -22,6 +23,16 @@ See LICENSE file in root folder
 
 namespace spirv
 {
+	ast::LibraryVersion getCompilerVersion()
+	{
+		return ast::LibraryVersion{ CompilerSpirV_VERSION_MAJOR
+			, CompilerSpirV_VERSION_MINOR
+			, CompilerSpirV_VERSION_PATCH
+			, CompilerSpirV_BUILD_NUMBER
+			, CompilerSpirV_BUILD_HASH
+			, CompilerSpirV_BUILD_DIRTY != 0 };
+	}
+
 	void ModuleDeleter::operator()( Module * shaderModule )
 	{
 		delete shaderModule;

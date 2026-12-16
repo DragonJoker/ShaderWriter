@@ -161,7 +161,9 @@ namespace spirv
 		SDWSPIRV_API void operator()( Module * shaderModule );
 	};
 	using ModulePtr = std::unique_ptr< Module, ModuleDeleter >;
-	
+
+	SDWSPIRV_API ast::LibraryVersion getCompilerVersion();
+
 	SDWSPIRV_API ModulePtr compilePreprocessedSpirV( ast::ShaderAllocatorBlock & allocator
 		, ast::Shader const & shader
 		, ast::PreprocessResult & preprocessResult
