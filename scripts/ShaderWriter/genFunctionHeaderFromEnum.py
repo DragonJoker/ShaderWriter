@@ -285,6 +285,40 @@ def listParams( params, sep ):
 			index += 3
 	return result
 
+def listParamsDoc( params, allowEmpty ):
+	result = list()
+	intrParams = re.compile("[, ]*ASTIntrParams\\( ([\\w, :()\\[\\]]*) \\)$")
+	resParams = intrParams.match( params )
+	if resParams:
+		intrParam = re.compile("(ASTIntrParam|ASTCppParam|ASTIntrOutParam)\\( ([^,]*), ([^ ]*) \\)")
+		resParam = intrParam.split( resParams.group( 1 ) )
+		index = 1
+		while len( resParam ) > index:
+			if resParam[index] == "ASTIntrOutParam":
+				direction = "out"
+			else:
+				direction = "in"
+			name = discardArray( resParam[index + 2] )
+			result.append( ( direction, name, "The " + name + " argument." ) )
+			index += 4
+	elif allowEmpty == 0:
+		result.append( ( "in", "writer", "The shader writer." ) )
+	return result
+
+def printFunctionDoc( outs, intrinsicName, paramsDoc, hasReturn ):
+	outs.write( "\n\t/**" )
+	outs.write( "\n\t*\\brief" )
+	outs.write( "\n\t*\tWrites a call to the " + intrinsicName + " intrinsic function." )
+	for direction, name, desc in paramsDoc:
+		outs.write( "\n\t*\\param[" + direction + "] " + name )
+		outs.write( "\n\t*\t" + desc )
+	outs.write( "\n\t*\\return" )
+	if hasReturn:
+		outs.write( "\n\t*\tThe call result." )
+	else:
+		outs.write( "\n\t*\tThe call, written to the shader when the returned wrapper is destroyed." )
+	outs.write( "\n\t*/" )
+
 def computeArgs( args, sep ):
 	result = ""
 	intrArgs = re.compile("[, ]*ASTIntrParams\\( ([\\w, :()\\[\\]]*) \\)$")
@@ -342,7 +376,7 @@ def beginFunctionGroup( outs, functionsName ):
 	# Write structure base declaration
 	outs.write( "\n#pragma region " + functionsName )
 	outs.write( "\n\t/**" )
-	outs.write( "\n\t*name" )
+	outs.write( "\n\t*\\name" )
 	outs.write( "\n\t*	" + functionsName )
 	outs.write( "\n\t*/" )
 	outs.write( "\n\t/**@{*/" )
@@ -455,6 +489,7 @@ def printTextureFunction( outs, returnGroup, functionGroup, paramsGroup, imageTy
 	dim = getImageDim( postfix )
 	imageFullType = computeImageFullType( imageType, postfix, sampled, depth )
 	for fmt, ret in formats:
+		printFunctionDoc( outs, intrinsicName, [ ( "in", "image", "The image." ) ] + listParamsDoc( paramsGroup, 1 ), True )
 		# Write function name and return
 		outs.write( "\n\tSDW_API Ret" + ret + " " + intrinsicName + "(" )
 		# Write parameters
@@ -475,6 +510,7 @@ def printImageFunction( outs, returnGroup, functionGroup, paramsGroup, imageType
 		imageFullTypes = computeImageFullTypes( imageType, postfix, sampled, depth, ["RW", "W"] )
 		for imageFullType in imageFullTypes:
 			for fmt, last in formats:
+				printFunctionDoc( outs, intrinsicName, [ ( "in", "image", "The image." ) ] + listParamsDoc( paramsGroup, 1 ), False )
 				# Write function name and return
 				outs.write( "\n\tSDW_API RetVoid " + intrinsicName + "(" )
 				# Write parameters
@@ -491,6 +527,7 @@ def printImageFunction( outs, returnGroup, functionGroup, paramsGroup, imageType
 			imageFullTypes = computeImageFullTypes( imageType, postfix, sampled, depth, ["R", "RW", "W"] )
 		for imageFullType in imageFullTypes:
 			for fmt, ret in formats:
+				printFunctionDoc( outs, intrinsicName, [ ( "in", "image", "The image." ) ] + listParamsDoc( paramsGroup, 1 ), True )
 				# Write function name and return
 				outs.write( "\n\tSDW_API Ret" + ret + " " + intrinsicName + "(" )
 				# Write parameters
@@ -505,6 +542,7 @@ def printImageFunction( outs, returnGroup, functionGroup, paramsGroup, imageType
 def printIntrinsicFunction( outs, returnGroup, functionGroup, paramsGroup ):
 	retType = typeKindToSdwType( returnGroup )
 	intrinsicName = computeIntrinsicName( functionGroup )
+	printFunctionDoc( outs, intrinsicName, listParamsDoc( paramsGroup, 0 ), retType != "Void" )
 	# Write function name and return
 	outs.write( "\n\tSDW_API Ret" + retType + " " + intrinsicName + "(" )
 	# Write function parameters

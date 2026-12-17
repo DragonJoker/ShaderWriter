@@ -462,3 +462,4 @@ target_install_headers_ex( ${PROJECT_NAME}
 	ShaderWriter
 	${SDW_SOURCE_DIR}/include/${_FOLDER_NAME}
 )
+target_add_doc( ${PROJECT_NAME} "" "*.h *.hpp" )

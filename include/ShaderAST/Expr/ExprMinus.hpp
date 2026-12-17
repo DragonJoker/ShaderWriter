@@ -9,15 +9,37 @@ See LICENSE file in root folder
 
 namespace ast::expr
 {
+	/**
+	*\brief
+	*	Subtraction expression (<tt>lhs - rhs</tt>).
+	*/
 	class Minus
 		: public Binary
 	{
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] exprCache
+		*	The expressions cache.
+		*\param[in] type
+		*	The expression type.
+		*\param[in] lhs
+		*	The left hand operand.
+		*\param[in] rhs
+		*	The right hand operand.
+		*/
 		SDAST_API Minus( ExprCache & exprCache
 			, type::TypePtr type
 			, ExprPtr lhs
 			, ExprPtr rhs );
 
+		/**
+		*\brief
+		*	Calls the visitor's visitMinusExpr function on this expression.
+		*\param[in] vis
+		*	The visitor.
+		*/
 		SDAST_API void accept( VisitorPtr vis )const override;
 	};
 }

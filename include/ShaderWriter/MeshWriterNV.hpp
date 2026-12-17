@@ -10,7 +10,7 @@ See LICENSE file in root folder
 namespace sdw
 {
 	/**
-	*name
+	*\name
 	*	Mesh.
 	*/
 	/**@{*/
@@ -20,16 +20,46 @@ namespace sdw
 	struct MeshInNV
 		: public StructInstance
 	{
-		static constexpr ast::var::Flag FlagT = ast::var::Flag::eShaderInput;
+		static constexpr ast::var::Flag FlagT = ast::var::Flag::eShaderInput;	//!< The variable flag of this I/O structure.
 
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] expr
+		*	The expression holding the mesh input variable.
+		*\param[in] enabled
+		*	Tells if the variable is enabled.
+		*/
 		SDW_API MeshInNV( ShaderWriter & writer
 			, ast::expr::ExprPtr expr
 			, bool enabled = true );
+		/**
+		*\brief
+		*	Constructor, registers the mesh input variable in the shader.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] localSizeX
+		*	The work group size, on X axis.
+		*\param[in] localSizeY
+		*	The work group size, on Y axis.
+		*\param[in] localSizeZ
+		*	The work group size, on Z axis.
+		*/
 		SDW_API MeshInNV( ShaderWriter & writer
 			, uint32_t localSizeX
 			, uint32_t localSizeY
 			, uint32_t localSizeZ );
 
+		/**
+		*\brief
+		*	Creates the mesh input struct type, adding the builtin members if they are not already present.
+		*\param[in] cache
+		*	The types cache.
+		*\return
+		*	The type.
+		*/
 		SDW_API static ast::type::StructPtr makeType( ast::type::TypesCache & cache );
 
 		//! in uint  gl_MeshViewCountNV;
@@ -55,14 +85,44 @@ namespace sdw
 	struct MeshSubgroupInNV
 		: private MeshInNV
 	{
+		/**
+		*\brief
+		*	Constructor, registers the mesh subgroup input variable in the shader.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] localSizeX
+		*	The work group size, on X axis.
+		*\param[in] localSizeY
+		*	The work group size, on Y axis.
+		*\param[in] localSizeZ
+		*	The work group size, on Z axis.
+		*/
 		SDW_API MeshSubgroupInNV( ShaderWriter & writer
 			, uint32_t localSizeX
 			, uint32_t localSizeY
 			, uint32_t localSizeZ );
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] expr
+		*	The expression holding the mesh subgroup input variable.
+		*\param[in] enabled
+		*	Tells if the variable is enabled.
+		*/
 		SDW_API MeshSubgroupInNV( ShaderWriter & writer
 			, ast::expr::ExprPtr expr
 			, bool enabled = true );
 
+		/**
+		*\brief
+		*	Creates the mesh subgroup input struct type, adding the builtin members if they are not already present.
+		*\param[in] cache
+		*	The types cache.
+		*\return
+		*	The type.
+		*/
 		SDW_API static ast::type::StructPtr makeType( ast::type::TypesCache & cache );
 
 		using MeshInNV::updateExpr;
@@ -72,7 +132,7 @@ namespace sdw
 		using MeshInNV::getBuilder;
 		using MeshInNV::isEnabled;
 
-		using MeshInNV::meshViewCount;
+		using MeshInNV::meshViewCount;	//!< in uint gl_MeshViewCountNV.
 		//! in uint  gl_MeshViewIndicesNV[];
 		using MeshInNV::meshViewIndices;
 		//! in uint  gl_DrawID;
@@ -107,9 +167,10 @@ namespace sdw
 		//! const uvec4 gl_SubgroupLtMask;
 		U32Vec4 const subgroupLtMask;
 	};
+	/**@}*/
 	/**
-	*name
-	*	Mesh.
+	*\name
+	*	Mesh outputs.
 	*/
 	/**@{*/
 	/**
@@ -120,12 +181,32 @@ namespace sdw
 	struct TopologyNVOutT
 		: public OutputT< EntryPoint::eMeshNV, DataT >
 	{
-		static constexpr ast::var::Flag FlagT = OutputT< EntryPoint::eMeshNV, DataT >::FlagT;
+		static constexpr ast::var::Flag FlagT = OutputT< EntryPoint::eMeshNV, DataT >::FlagT;	//!< The variable flag of this I/O structure.
 
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] expr
+		*	The expression holding the per primitive output variable.
+		*\param[in] enabled
+		*	Tells if the variable is enabled.
+		*/
 		TopologyNVOutT( ShaderWriter & writer
 			, ast::expr::ExprPtr expr
 			, bool enabled = true );
 
+		/**
+		*\brief
+		*	Creates the I/O struct type, adding the builtin members if they are not already present.
+		*\param[in] cache
+		*	The types cache.
+		*\param[in] params
+		*	The parameters forwarded to the user data type creation.
+		*\return
+		*	The type.
+		*/
 		template< typename ... ParamsT >
 		static ast::type::IOStructPtr makeType( ast::type::TypesCache & cache
 			, ParamsT && ... params );
@@ -141,12 +222,32 @@ namespace sdw
 	struct MeshNVPrimitiveOutT
 		: public TopologyNVOutT< DataT, TopologyT >
 	{
-		static constexpr ast::var::Flag FlagT = TopologyNVOutT< DataT, TopologyT >::FlagT;
+		static constexpr ast::var::Flag FlagT = TopologyNVOutT< DataT, TopologyT >::FlagT;	//!< The variable flag of this I/O structure.
 
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] expr
+		*	The expression holding the per primitive output variable.
+		*\param[in] enabled
+		*	Tells if the variable is enabled.
+		*/
 		MeshNVPrimitiveOutT( ShaderWriter & writer
 			, ast::expr::ExprPtr expr
 			, bool enabled = true );
 
+		/**
+		*\brief
+		*	Creates the I/O struct type, adding the builtin members if they are not already present.
+		*\param[in] cache
+		*	The types cache.
+		*\param[in] params
+		*	The parameters forwarded to the user data type creation.
+		*\return
+		*	The type.
+		*/
 		template< typename ... ParamsT >
 		static ast::type::IOStructPtr makeType( ast::type::TypesCache & cache
 			, ParamsT && ... params );
@@ -168,38 +269,108 @@ namespace sdw
 	struct MeshNVPrimitiveListOutT
 		: public Array< MeshNVPrimitiveOutT< DataT, TopologyT > >
 	{
-		static constexpr ast::var::Flag FlagT = MeshNVPrimitiveOutT< DataT, TopologyT >::FlagT;
+		static constexpr ast::var::Flag FlagT = MeshNVPrimitiveOutT< DataT, TopologyT >::FlagT;	//!< The variable flag of this I/O structure.
 
+		/**
+		*\brief
+		*	Constructor, registers the mesh primitives output array variable in the shader.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] maxPrimitives
+		*	The maximum number of output primitives.
+		*\param[in] params
+		*	The parameters forwarded to the user data type creation.
+		*/
 		template< typename ... ParamsT >
 		MeshNVPrimitiveListOutT( ShaderWriter & writer
 			, uint32_t maxPrimitives
 			, ParamsT && ... params );
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] expr
+		*	The expression holding the mesh primitives output array variable.
+		*\param[in] enabled
+		*	Tells if the variable is enabled.
+		*/
 		MeshNVPrimitiveListOutT( ShaderWriter & writer
 			, ast::expr::ExprPtr expr
 			, bool enabled = true );
 
+		/**
+		*\brief
+		*	Writes a call to setMeshOutputCountsNV, setting the actual number of output vertices and primitives.
+		*\param[in] numVertices
+		*	The number of output vertices.
+		*\param[in] numPrimitives
+		*	The number of output primitives.
+		*/
 		void setMeshOutputCounts( UInt32 const & numVertices
 			, UInt32 const & numPrimitives );
 
+		/**
+		*\brief
+		*	Creates the element I/O struct type.
+		*\param[in] cache
+		*	The types cache.
+		*\param[in] params
+		*	The parameters forwarded to the user data type creation.
+		*\return
+		*	The type.
+		*/
 		template< typename ... ParamsT >
 		static ast::type::IOStructPtr makeType( ast::type::TypesCache & cache
 			, ParamsT && ... params );
 	};
 
+	/**
+	*\brief
+	*	Mesh shader primitives output, for points topology.
+	*\tparam DataT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename DataT >
 	using PointsMeshNVPrimitiveListOutT = MeshNVPrimitiveListOutT< DataT, ast::type::OutputTopology::ePoint >;
+	/**
+	*\brief
+	*	Mesh shader primitives output, for lines topology.
+	*\tparam DataT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename DataT >
 	using LinesMeshNVPrimitiveListOutT = MeshNVPrimitiveListOutT< DataT, ast::type::OutputTopology::eLine >;
+	/**
+	*\brief
+	*	Mesh shader primitives output, for triangles topology.
+	*\tparam DataT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename DataT >
 	using TrianglesMeshNVPrimitiveListOutT = MeshNVPrimitiveListOutT< DataT, ast::type::OutputTopology::eTriangle >;
 
-	using PointsMeshNVPrimitiveListOut = PointsMeshNVPrimitiveListOutT< VoidT >;
-	using LinesMeshNVPrimitiveListOut = LinesMeshNVPrimitiveListOutT< VoidT >;
-	using TrianglesMeshNVPrimitiveListOut = TrianglesMeshNVPrimitiveListOutT< VoidT >;
+	using PointsMeshNVPrimitiveListOut = PointsMeshNVPrimitiveListOutT< VoidT >;	//!< Mesh shader primitives output, for points topology, without user data.
+	using LinesMeshNVPrimitiveListOut = LinesMeshNVPrimitiveListOutT< VoidT >;	//!< Mesh shader primitives output, for lines topology, without user data.
+	using TrianglesMeshNVPrimitiveListOut = TrianglesMeshNVPrimitiveListOutT< VoidT >;	//!< Mesh shader primitives output, for triangles topology, without user data.
+	/**@}*/
 	/**
-	*	Entry point type
+	*\name
+	*	Mesh shader entry point types.
 	*/
 	/**@{*/
+	/**
+	*\brief
+	*	The mesh shader main function signature.
+	*\tparam PayloadT
+	*	The user defined task payload data type.
+	*\tparam VertexT
+	*	The user defined per vertex output data type.
+	*\tparam PrimitiveT
+	*	The user defined per primitive output data type.
+	*\tparam TopologyT
+	*	The output topology.
+	*/
 	template< template< ast::var::Flag FlagT > typename PayloadT
 		, template< ast::var::Flag FlagT > typename VertexT
 		, template< ast::var::Flag FlagT > typename PrimitiveT
@@ -208,6 +379,18 @@ namespace sdw
 		, TaskPayloadInNVT< PayloadT >
 		, MeshVertexListOutT< VertexT >
 		, MeshNVPrimitiveListOutT< PrimitiveT, TopologyT > ) >;
+	/**
+	*\brief
+	*	The mesh shader main function signature, with subgroup builtins.
+	*\tparam PayloadT
+	*	The user defined task payload data type.
+	*\tparam VertexT
+	*	The user defined per vertex output data type.
+	*\tparam PrimitiveT
+	*	The user defined per primitive output data type.
+	*\tparam TopologyT
+	*	The output topology.
+	*/
 	template< template< ast::var::Flag FlagT > typename PayloadT
 		, template< ast::var::Flag FlagT > typename VertexT
 		, template< ast::var::Flag FlagT > typename PrimitiveT
@@ -217,61 +400,182 @@ namespace sdw
 		, MeshVertexListOutT< VertexT >
 		, MeshNVPrimitiveListOutT< PrimitiveT, TopologyT > ) >;
 
+	/**
+	*\brief
+	*	The mesh shader main function signature, for points topology.
+	*\tparam PayloadT
+	*	The user defined task payload data type.
+	*\tparam VertexT
+	*	The user defined per vertex output data type.
+	*\tparam PrimitiveT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename PayloadT
 		, template< ast::var::Flag FlagT > typename VertexT
 		, template< ast::var::Flag FlagT > typename PrimitiveT >
 	using PointsMeshNVMainFuncT = MeshNVMainFuncT< PayloadT, VertexT, PrimitiveT, ast::type::OutputTopology::ePoint >;
+	/**
+	*\brief
+	*	The mesh shader main function signature, for lines topology.
+	*\tparam PayloadT
+	*	The user defined task payload data type.
+	*\tparam VertexT
+	*	The user defined per vertex output data type.
+	*\tparam PrimitiveT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename PayloadT
 		, template< ast::var::Flag FlagT > typename VertexT
 		, template< ast::var::Flag FlagT > typename PrimitiveT >
 	using LinesMeshNVMainFuncT = MeshNVMainFuncT< PayloadT, VertexT, PrimitiveT, ast::type::OutputTopology::eLine >;
+	/**
+	*\brief
+	*	The mesh shader main function signature, for triangles topology.
+	*\tparam PayloadT
+	*	The user defined task payload data type.
+	*\tparam VertexT
+	*	The user defined per vertex output data type.
+	*\tparam PrimitiveT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename PayloadT
 		, template< ast::var::Flag FlagT > typename VertexT
 		, template< ast::var::Flag FlagT > typename PrimitiveT >
 	using TrianglesMeshNVMainFuncT = MeshNVMainFuncT< PayloadT, VertexT, PrimitiveT, ast::type::OutputTopology::eTriangle >;
+	/**
+	*\brief
+	*	The mesh shader main function signature, with subgroup builtins, for points topology.
+	*\tparam PayloadT
+	*	The user defined task payload data type.
+	*\tparam VertexT
+	*	The user defined per vertex output data type.
+	*\tparam PrimitiveT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename PayloadT
 		, template< ast::var::Flag FlagT > typename VertexT
 		, template< ast::var::Flag FlagT > typename PrimitiveT >
 	using PointsMeshNVSubgroupMainFuncT = MeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT, ast::type::OutputTopology::ePoint >;
+	/**
+	*\brief
+	*	The mesh shader main function signature, with subgroup builtins, for lines topology.
+	*\tparam PayloadT
+	*	The user defined task payload data type.
+	*\tparam VertexT
+	*	The user defined per vertex output data type.
+	*\tparam PrimitiveT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename PayloadT
 		, template< ast::var::Flag FlagT > typename VertexT
 		, template< ast::var::Flag FlagT > typename PrimitiveT >
 	using LinesMeshNVSubgroupMainFuncT = MeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT, ast::type::OutputTopology::eLine >;
+	/**
+	*\brief
+	*	The mesh shader main function signature, with subgroup builtins, for triangles topology.
+	*\tparam PayloadT
+	*	The user defined task payload data type.
+	*\tparam VertexT
+	*	The user defined per vertex output data type.
+	*\tparam PrimitiveT
+	*	The user defined per primitive output data type.
+	*/
 	template< template< ast::var::Flag FlagT > typename PayloadT
 		, template< ast::var::Flag FlagT > typename VertexT
 		, template< ast::var::Flag FlagT > typename PrimitiveT >
 	using TrianglesMeshNVSubgroupMainFuncT = MeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT, ast::type::OutputTopology::eTriangle >;
 	/**@}*/
 
+	/**
+	*\brief
+	*	Shader writer for mesh shaders (VK_NV_mesh_shader).
+	*/
 	class MeshWriterNV
 		: public EntryPointWriter
 	{
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] flags
+		*	The entry point function flags (combination of ast::stmt::FunctionFlag).
+		*\param[in] allocator
+		*	The allocator used by the shader.
+		*/
 		SDW_API explicit MeshWriterNV( uint32_t flags
 			, ShaderAllocator * allocator = nullptr );
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] builder
+		*	The shader builder to use (must be a mesh NV or modern graphics NV builder, otherwise an ast::Exception is thrown).
+		*\param[in] flags
+		*	The entry point function flags (combination of ast::stmt::FunctionFlag).
+		*/
 		SDW_API explicit MeshWriterNV( ShaderBuilder & builder
 			, uint32_t flags = 0 );
 
+		/**
+		*\brief
+		*	Constructor, without entry point function flags.
+		*\param[in] allocator
+		*	The allocator used by the shader.
+		*/
 		explicit MeshWriterNV( ShaderAllocator * allocator = nullptr )
 			: MeshWriterNV{ uint32_t( 0u ), allocator }
 		{
 		}
 
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] flag
+		*	The entry point function flag.
+		*\param[in] allocator
+		*	The allocator used by the shader.
+		*/
 		explicit MeshWriterNV( ast::stmt::FunctionFlag flag
 			, ShaderAllocator * allocator = nullptr )
 			: MeshWriterNV{ uint32_t( flag ), allocator }
 		{
 		}
 
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] builder
+		*	The shader builder to use (must be a mesh NV or modern graphics NV builder).
+		*\param[in] flag
+		*	The entry point function flag.
+		*/
 		MeshWriterNV( ShaderBuilder & builder
 			, ast::stmt::FunctionFlag flag )
 			: MeshWriterNV{ builder, uint32_t( flag ) }
 		{
 		}
 		/**
-		*	Points
+		*\name
+		*	Entry point declaration, for points topology.
 		*/
 		/**@{*/
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, for points topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] maxVertices
+		*	The maximum number of output vertices.
+		*\param[in] maxPrimitives
+		*	The maximum number of output primitives.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -279,6 +583,26 @@ namespace sdw
 			, uint32_t maxVertices
 			, uint32_t maxPrimitives
 			, PointsMeshNVMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, for points topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] payloadIn
+		*	The task payload input.
+		*\param[out] verticesOut
+		*	The vertices output.
+		*\param[out] primitivesOut
+		*	The primitives output.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -287,6 +611,24 @@ namespace sdw
 			, MeshVertexListOutT< VertexT > verticesOut
 			, PointsMeshNVPrimitiveListOutT< PrimitiveT > primitivesOut
 			, PointsMeshNVMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, with subgroup builtins, for points topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] maxVertices
+		*	The maximum number of output vertices.
+		*\param[in] maxPrimitives
+		*	The maximum number of output primitives.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -294,6 +636,26 @@ namespace sdw
 			, uint32_t maxVertices
 			, uint32_t maxPrimitives
 			, PointsMeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, with subgroup builtins, for points topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] payloadIn
+		*	The task payload input.
+		*\param[out] verticesOut
+		*	The vertices output.
+		*\param[out] primitivesOut
+		*	The primitives output.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -304,9 +666,28 @@ namespace sdw
 			, PointsMeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
 		/**@}*/
 		/**
-		*	Lines
+		*\name
+		*	Entry point declaration, for lines topology.
 		*/
 		/**@{*/
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, for lines topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] maxVertices
+		*	The maximum number of output vertices.
+		*\param[in] maxPrimitives
+		*	The maximum number of output primitives.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -314,6 +695,26 @@ namespace sdw
 			, uint32_t maxVertices
 			, uint32_t maxPrimitives
 			, LinesMeshNVMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, for lines topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] payloadIn
+		*	The task payload input.
+		*\param[out] verticesOut
+		*	The vertices output.
+		*\param[out] primitivesOut
+		*	The primitives output.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -322,6 +723,24 @@ namespace sdw
 			, MeshVertexListOutT< VertexT > verticesOut
 			, LinesMeshNVPrimitiveListOutT< PrimitiveT > primitivesOut
 			, LinesMeshNVMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, with subgroup builtins, for lines topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] maxVertices
+		*	The maximum number of output vertices.
+		*\param[in] maxPrimitives
+		*	The maximum number of output primitives.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -329,6 +748,26 @@ namespace sdw
 			, uint32_t maxVertices
 			, uint32_t maxPrimitives
 			, LinesMeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, with subgroup builtins, for lines topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] payloadIn
+		*	The task payload input.
+		*\param[out] verticesOut
+		*	The vertices output.
+		*\param[out] primitivesOut
+		*	The primitives output.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -339,9 +778,28 @@ namespace sdw
 			, LinesMeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
 		/**@}*/
 		/**
-		*	Triangles
+		*\name
+		*	Entry point declaration, for triangles topology.
 		*/
 		/**@{*/
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, for triangles topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] maxVertices
+		*	The maximum number of output vertices.
+		*\param[in] maxPrimitives
+		*	The maximum number of output primitives.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -349,6 +807,26 @@ namespace sdw
 			, uint32_t maxVertices
 			, uint32_t maxPrimitives
 			, TrianglesMeshNVMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, for triangles topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] payloadIn
+		*	The task payload input.
+		*\param[out] verticesOut
+		*	The vertices output.
+		*\param[out] primitivesOut
+		*	The primitives output.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -357,6 +835,24 @@ namespace sdw
 			, MeshVertexListOutT< VertexT > verticesOut
 			, TrianglesMeshNVPrimitiveListOutT< PrimitiveT > primitivesOut
 			, TrianglesMeshNVMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, with subgroup builtins, for triangles topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] maxVertices
+		*	The maximum number of output vertices.
+		*\param[in] maxPrimitives
+		*	The maximum number of output primitives.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -364,6 +860,26 @@ namespace sdw
 			, uint32_t maxVertices
 			, uint32_t maxPrimitives
 			, TrianglesMeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
+		/**
+		*\brief
+		*	Implements the mesh shader's main function, with subgroup builtins, for triangles topology.
+		*\tparam PayloadT
+		*	The user defined task payload data type.
+		*\tparam VertexT
+		*	The user defined per vertex output data type.
+		*\tparam PrimitiveT
+		*	The user defined per primitive output data type.
+		*\param[in] localSizeX
+		*	The work group size (on X axis, Y and Z are 1).
+		*\param[in] payloadIn
+		*	The task payload input.
+		*\param[out] verticesOut
+		*	The vertices output.
+		*\param[out] primitivesOut
+		*	The primitives output.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< template< ast::var::Flag FlagT > typename PayloadT
 			, template< ast::var::Flag FlagT > typename VertexT
 			, template< ast::var::Flag FlagT > typename PrimitiveT >
@@ -374,7 +890,6 @@ namespace sdw
 			, TrianglesMeshNVSubgroupMainFuncT< PayloadT, VertexT, PrimitiveT > const & function );
 		/**@}*/
 	};
-	/**@}*/
 }
 
 #include "MeshWriterNV.inl"

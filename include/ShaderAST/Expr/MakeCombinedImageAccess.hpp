@@ -19,7 +19,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] lod
 	*	int32
@@ -38,7 +42,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] lod
 	*	int32
@@ -57,7 +65,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] lod
 	*	int32
@@ -76,7 +88,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] lod
 	*	int32
@@ -95,7 +111,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] lod
 	*	int32
@@ -114,7 +134,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] lod
 	*	int32
@@ -133,7 +157,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] lod
 	*	int32
@@ -152,7 +180,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] lod
 	*	int32
@@ -171,7 +203,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] lod
 	*	int32
@@ -190,7 +226,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] lod
 	*	int32
@@ -209,7 +249,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] lod
 	*	int32
@@ -228,7 +272,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] lod
 	*	int32
@@ -247,7 +295,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] lod
 	*	int32
@@ -266,7 +318,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] lod
 	*	int32
@@ -285,7 +341,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] lod
 	*	int32
@@ -304,7 +364,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] lod
 	*	int32
@@ -323,7 +387,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] lod
 	*	int32
@@ -342,7 +410,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] lod
 	*	int32
@@ -361,7 +433,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] lod
 	*	int32
@@ -380,7 +456,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] lod
 	*	int32
@@ -399,7 +479,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] lod
 	*	int32
@@ -418,7 +502,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] lod
 	*	int32
@@ -437,7 +525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] lod
 	*	int32
@@ -456,7 +548,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] lod
 	*	int32
@@ -475,7 +571,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] lod
 	*	int32
@@ -494,7 +594,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] lod
 	*	int32
@@ -513,7 +617,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] lod
 	*	int32
@@ -532,7 +640,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] lod
 	*	int32
@@ -551,7 +663,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] lod
 	*	int32
@@ -570,7 +686,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] lod
 	*	int32
@@ -589,7 +709,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -608,7 +732,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -627,7 +755,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -646,7 +778,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -665,7 +801,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -684,7 +824,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -703,7 +847,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] lod
 	*	int32
@@ -722,7 +870,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] lod
 	*	int32
@@ -741,7 +893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -760,7 +916,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -779,7 +939,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -798,7 +962,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -817,7 +985,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -836,7 +1008,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -855,7 +1031,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -874,7 +1054,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -893,7 +1077,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -912,7 +1100,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -931,7 +1123,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -950,7 +1146,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -969,7 +1169,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] lod
 	*	int32
@@ -988,7 +1192,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] lod
 	*	int32
@@ -1007,7 +1215,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] lod
 	*	int32
@@ -1026,7 +1238,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] lod
 	*	int32
@@ -1045,7 +1261,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferFRgba32( ExprCache & exprCache
@@ -1059,7 +1279,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferFRgba16( ExprCache & exprCache
@@ -1073,7 +1297,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferFRg32( ExprCache & exprCache
@@ -1087,7 +1315,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferFRg16( ExprCache & exprCache
@@ -1101,7 +1333,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferFR32( ExprCache & exprCache
@@ -1115,7 +1351,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferFR16( ExprCache & exprCache
@@ -1129,7 +1369,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1148,7 +1392,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1167,7 +1415,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1186,7 +1438,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1205,7 +1461,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1224,7 +1484,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1243,7 +1507,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1262,7 +1530,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1281,7 +1553,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] lod
 	*	int32
@@ -1300,7 +1576,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1319,7 +1599,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1338,7 +1622,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1357,7 +1645,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1376,7 +1668,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1395,7 +1691,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1414,7 +1714,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1433,7 +1737,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1452,7 +1760,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] lod
 	*	int32
@@ -1471,7 +1783,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1490,7 +1806,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1509,7 +1829,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1528,7 +1852,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1547,7 +1875,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1566,7 +1898,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1585,7 +1921,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1604,7 +1944,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1623,7 +1967,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] lod
 	*	int32
@@ -1642,7 +1990,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1661,7 +2013,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1680,7 +2036,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1699,7 +2059,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1718,7 +2082,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1737,7 +2105,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1756,7 +2128,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1775,7 +2151,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1794,7 +2174,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] lod
 	*	int32
@@ -1813,7 +2197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1832,7 +2220,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1851,7 +2243,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1870,7 +2266,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1889,7 +2289,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1908,7 +2312,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1927,7 +2335,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1946,7 +2358,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1965,7 +2381,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -1984,7 +2404,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2003,7 +2427,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2022,7 +2450,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2041,7 +2473,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2060,7 +2496,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2079,7 +2519,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2098,7 +2542,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2117,7 +2565,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2136,7 +2588,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -2155,7 +2611,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2174,7 +2634,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2193,7 +2657,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2212,7 +2680,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2231,7 +2703,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2250,7 +2726,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2269,7 +2749,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2288,7 +2772,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2307,7 +2795,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -2326,7 +2818,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIRgba32( ExprCache & exprCache
@@ -2340,7 +2836,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIRgba16( ExprCache & exprCache
@@ -2354,7 +2854,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIRgba8( ExprCache & exprCache
@@ -2368,7 +2872,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIRg32( ExprCache & exprCache
@@ -2382,7 +2890,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIRg16( ExprCache & exprCache
@@ -2396,7 +2908,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIRg8( ExprCache & exprCache
@@ -2410,7 +2926,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIR32( ExprCache & exprCache
@@ -2424,7 +2944,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIR16( ExprCache & exprCache
@@ -2438,7 +2962,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferIR8( ExprCache & exprCache
@@ -2452,7 +2980,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2471,7 +3003,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2490,7 +3026,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2509,7 +3049,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2528,7 +3072,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2547,7 +3095,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2566,7 +3118,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2585,7 +3141,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2604,7 +3164,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] lod
 	*	int32
@@ -2623,7 +3187,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2642,7 +3210,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2661,7 +3233,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2680,7 +3256,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2699,7 +3279,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2718,7 +3302,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2737,7 +3325,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2756,7 +3348,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2775,7 +3371,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] lod
 	*	int32
@@ -2794,7 +3394,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2813,7 +3417,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2832,7 +3440,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2851,7 +3463,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2870,7 +3486,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2889,7 +3509,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2908,7 +3532,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2927,7 +3555,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2946,7 +3578,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] lod
 	*	int32
@@ -2965,7 +3601,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -2984,7 +3624,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -3003,7 +3647,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -3022,7 +3670,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -3041,7 +3693,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -3060,7 +3716,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -3079,7 +3739,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -3098,7 +3762,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -3117,7 +3785,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] lod
 	*	int32
@@ -3136,7 +3808,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3155,7 +3831,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3174,7 +3854,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3193,7 +3877,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3212,7 +3900,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3231,7 +3923,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3250,7 +3946,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3269,7 +3969,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3288,7 +3992,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] lod
 	*	int32
@@ -3307,7 +4015,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3326,7 +4038,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3345,7 +4061,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3364,7 +4084,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3383,7 +4107,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3402,7 +4130,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3421,7 +4153,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3440,7 +4176,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3459,7 +4199,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] lod
 	*	int32
@@ -3478,7 +4222,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3497,7 +4245,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3516,7 +4268,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3535,7 +4291,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3554,7 +4314,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3573,7 +4337,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3592,7 +4360,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3611,7 +4383,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3630,7 +4406,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] lod
 	*	int32
@@ -3649,7 +4429,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferURgba32( ExprCache & exprCache
@@ -3663,7 +4447,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferURgba16( ExprCache & exprCache
@@ -3677,7 +4465,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferURgba8( ExprCache & exprCache
@@ -3691,7 +4483,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferURg32( ExprCache & exprCache
@@ -3705,7 +4501,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferURg16( ExprCache & exprCache
@@ -3719,7 +4519,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferURg8( ExprCache & exprCache
@@ -3733,7 +4537,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferUR32( ExprCache & exprCache
@@ -3747,7 +4555,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferUR16( ExprCache & exprCache
@@ -3761,7 +4573,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureSizeBufferUR8( ExprCache & exprCache
@@ -3775,7 +4591,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -3794,7 +4614,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -3813,7 +4637,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -3832,7 +4660,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -3851,7 +4683,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -3870,7 +4706,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -3889,7 +4729,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -3908,7 +4752,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -3927,7 +4775,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -3946,7 +4798,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -3965,7 +4821,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -3984,7 +4844,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -4003,7 +4867,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -4022,7 +4890,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -4041,7 +4913,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -4060,7 +4936,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -4079,7 +4959,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -4098,7 +4982,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -4117,7 +5005,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -4136,7 +5028,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -4155,7 +5051,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -4174,7 +5074,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -4193,7 +5097,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -4212,7 +5120,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -4231,7 +5143,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	float
@@ -4250,7 +5166,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	float
@@ -4269,7 +5189,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	float
@@ -4288,7 +5212,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	float
@@ -4307,7 +5235,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	float
@@ -4326,7 +5258,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	float
@@ -4345,7 +5281,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -4364,7 +5304,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -4383,7 +5327,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -4402,7 +5350,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -4421,7 +5373,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -4440,7 +5396,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -4459,7 +5419,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -4478,7 +5442,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -4497,7 +5465,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -4516,7 +5488,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -4535,7 +5511,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -4554,7 +5534,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -4573,7 +5557,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -4592,7 +5580,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -4611,7 +5603,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -4630,7 +5626,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -4649,7 +5649,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -4668,7 +5672,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -4687,7 +5695,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	float
@@ -4706,7 +5718,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	float
@@ -4725,7 +5741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -4744,7 +5764,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -4763,7 +5787,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -4782,7 +5810,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -4801,7 +5833,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4820,7 +5856,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4839,7 +5879,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4858,7 +5902,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4877,7 +5925,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4896,7 +5948,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4915,7 +5971,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4934,7 +5994,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4953,7 +6017,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -4972,7 +6040,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -4991,7 +6063,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -5010,7 +6086,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -5029,7 +6109,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -5048,7 +6132,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -5067,7 +6155,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -5086,7 +6178,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -5105,7 +6201,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -5124,7 +6224,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -5143,7 +6247,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5162,7 +6270,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5181,7 +6293,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5200,7 +6316,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5219,7 +6339,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5238,7 +6362,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5257,7 +6385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5276,7 +6408,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5295,7 +6431,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -5314,7 +6454,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5333,7 +6477,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5352,7 +6500,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5371,7 +6523,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5390,7 +6546,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5409,7 +6569,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5428,7 +6592,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5447,7 +6615,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5466,7 +6638,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -5485,7 +6661,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5504,7 +6684,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5523,7 +6707,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5542,7 +6730,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5561,7 +6753,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5580,7 +6776,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5599,7 +6799,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5618,7 +6822,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5637,7 +6845,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	float
@@ -5656,7 +6868,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5675,7 +6891,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5694,7 +6914,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5713,7 +6937,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5732,7 +6960,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5751,7 +6983,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5770,7 +7006,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5789,7 +7029,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5808,7 +7052,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -5827,7 +7075,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5846,7 +7098,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5865,7 +7121,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5884,7 +7144,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5903,7 +7167,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5922,7 +7190,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5941,7 +7213,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5960,7 +7236,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5979,7 +7259,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -5998,7 +7282,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6017,7 +7305,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6036,7 +7328,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6055,7 +7351,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6074,7 +7374,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6093,7 +7397,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6112,7 +7420,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6131,7 +7443,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6150,7 +7466,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -6169,7 +7489,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6188,7 +7512,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6207,7 +7535,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6226,7 +7558,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6245,7 +7581,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6264,7 +7604,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6283,7 +7627,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6302,7 +7650,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6321,7 +7673,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -6340,7 +7696,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6359,7 +7719,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6378,7 +7742,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6397,7 +7765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6416,7 +7788,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6435,7 +7811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6454,7 +7834,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6473,7 +7857,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6492,7 +7880,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -6511,7 +7903,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6530,7 +7926,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6549,7 +7949,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6568,7 +7972,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6587,7 +7995,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6606,7 +8018,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6625,7 +8041,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6644,7 +8064,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6663,7 +8087,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -6682,7 +8110,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6701,7 +8133,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6720,7 +8156,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6739,7 +8179,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6758,7 +8202,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6777,7 +8225,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6796,7 +8248,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6815,7 +8271,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6834,7 +8294,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	float
@@ -6853,7 +8317,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -6872,7 +8340,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -6891,7 +8363,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -6910,7 +8386,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -6929,7 +8409,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -6948,7 +8432,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -6967,7 +8455,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -6986,7 +8478,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -7005,7 +8501,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec2f
@@ -7024,7 +8524,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7043,7 +8547,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7062,7 +8570,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7081,7 +8593,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7100,7 +8616,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7119,7 +8639,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7138,7 +8662,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7157,7 +8685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7176,7 +8708,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec3f
@@ -7195,7 +8731,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DFRgba32( ExprCache & exprCache
@@ -7209,7 +8749,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DFRgba16( ExprCache & exprCache
@@ -7223,7 +8767,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DFRg32( ExprCache & exprCache
@@ -7237,7 +8785,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DFRg16( ExprCache & exprCache
@@ -7251,7 +8803,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DFR32( ExprCache & exprCache
@@ -7265,7 +8821,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DFR16( ExprCache & exprCache
@@ -7279,7 +8839,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DFRgba32( ExprCache & exprCache
@@ -7293,7 +8857,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DFRgba16( ExprCache & exprCache
@@ -7307,7 +8875,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DFRg32( ExprCache & exprCache
@@ -7321,7 +8893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DFRg16( ExprCache & exprCache
@@ -7335,7 +8911,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DFR32( ExprCache & exprCache
@@ -7349,7 +8929,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DFR16( ExprCache & exprCache
@@ -7363,7 +8947,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DFRgba32( ExprCache & exprCache
@@ -7377,7 +8965,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DFRgba16( ExprCache & exprCache
@@ -7391,7 +8983,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DFRg32( ExprCache & exprCache
@@ -7405,7 +9001,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DFRg16( ExprCache & exprCache
@@ -7419,7 +9019,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DFR32( ExprCache & exprCache
@@ -7433,7 +9037,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DFR16( ExprCache & exprCache
@@ -7447,7 +9055,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeFRgba32( ExprCache & exprCache
@@ -7461,7 +9073,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeFRgba16( ExprCache & exprCache
@@ -7475,7 +9091,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeFRg32( ExprCache & exprCache
@@ -7489,7 +9109,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeFRg16( ExprCache & exprCache
@@ -7503,7 +9127,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeFR32( ExprCache & exprCache
@@ -7517,7 +9145,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeFR16( ExprCache & exprCache
@@ -7531,7 +9163,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayFRgba32( ExprCache & exprCache
@@ -7545,7 +9181,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayFRgba16( ExprCache & exprCache
@@ -7559,7 +9199,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayFRg32( ExprCache & exprCache
@@ -7573,7 +9217,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayFRg16( ExprCache & exprCache
@@ -7587,7 +9235,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayFR32( ExprCache & exprCache
@@ -7601,7 +9253,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayFR16( ExprCache & exprCache
@@ -7615,7 +9271,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayFRgba32( ExprCache & exprCache
@@ -7629,7 +9289,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayFRgba16( ExprCache & exprCache
@@ -7643,7 +9307,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayFRg32( ExprCache & exprCache
@@ -7657,7 +9325,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayFRg16( ExprCache & exprCache
@@ -7671,7 +9343,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayFR32( ExprCache & exprCache
@@ -7685,7 +9361,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayFR16( ExprCache & exprCache
@@ -7699,7 +9379,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayFRgba32( ExprCache & exprCache
@@ -7713,7 +9397,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayFRgba16( ExprCache & exprCache
@@ -7727,7 +9415,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayFRg32( ExprCache & exprCache
@@ -7741,7 +9433,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayFRg16( ExprCache & exprCache
@@ -7755,7 +9451,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayFR32( ExprCache & exprCache
@@ -7769,7 +9469,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayFR16( ExprCache & exprCache
@@ -7783,7 +9487,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DShadowFR32( ExprCache & exprCache
@@ -7797,7 +9505,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DShadowFR16( ExprCache & exprCache
@@ -7811,7 +9523,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DShadowFR32( ExprCache & exprCache
@@ -7825,7 +9541,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DShadowFR16( ExprCache & exprCache
@@ -7839,7 +9559,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeShadowFR32( ExprCache & exprCache
@@ -7853,7 +9577,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeShadowFR16( ExprCache & exprCache
@@ -7867,7 +9595,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayShadowFR32( ExprCache & exprCache
@@ -7881,7 +9613,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayShadowFR16( ExprCache & exprCache
@@ -7895,7 +9631,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayShadowFR32( ExprCache & exprCache
@@ -7909,7 +9649,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayShadowFR16( ExprCache & exprCache
@@ -7923,7 +9667,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayShadowFR32( ExprCache & exprCache
@@ -7937,7 +9685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayShadowFR16( ExprCache & exprCache
@@ -7951,7 +9703,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIRgba32( ExprCache & exprCache
@@ -7965,7 +9721,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIRgba16( ExprCache & exprCache
@@ -7979,7 +9739,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIRgba8( ExprCache & exprCache
@@ -7993,7 +9757,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIRg32( ExprCache & exprCache
@@ -8007,7 +9775,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIRg16( ExprCache & exprCache
@@ -8021,7 +9793,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIRg8( ExprCache & exprCache
@@ -8035,7 +9811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIR32( ExprCache & exprCache
@@ -8049,7 +9829,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIR16( ExprCache & exprCache
@@ -8063,7 +9847,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DIR8( ExprCache & exprCache
@@ -8077,7 +9865,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIRgba32( ExprCache & exprCache
@@ -8091,7 +9883,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIRgba16( ExprCache & exprCache
@@ -8105,7 +9901,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIRgba8( ExprCache & exprCache
@@ -8119,7 +9919,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIRg32( ExprCache & exprCache
@@ -8133,7 +9937,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIRg16( ExprCache & exprCache
@@ -8147,7 +9955,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIRg8( ExprCache & exprCache
@@ -8161,7 +9973,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIR32( ExprCache & exprCache
@@ -8175,7 +9991,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIR16( ExprCache & exprCache
@@ -8189,7 +10009,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DIR8( ExprCache & exprCache
@@ -8203,7 +10027,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIRgba32( ExprCache & exprCache
@@ -8217,7 +10045,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIRgba16( ExprCache & exprCache
@@ -8231,7 +10063,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIRgba8( ExprCache & exprCache
@@ -8245,7 +10081,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIRg32( ExprCache & exprCache
@@ -8259,7 +10099,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIRg16( ExprCache & exprCache
@@ -8273,7 +10117,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIRg8( ExprCache & exprCache
@@ -8287,7 +10135,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIR32( ExprCache & exprCache
@@ -8301,7 +10153,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIR16( ExprCache & exprCache
@@ -8315,7 +10171,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DIR8( ExprCache & exprCache
@@ -8329,7 +10189,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIRgba32( ExprCache & exprCache
@@ -8343,7 +10207,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIRgba16( ExprCache & exprCache
@@ -8357,7 +10225,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIRgba8( ExprCache & exprCache
@@ -8371,7 +10243,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIRg32( ExprCache & exprCache
@@ -8385,7 +10261,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIRg16( ExprCache & exprCache
@@ -8399,7 +10279,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIRg8( ExprCache & exprCache
@@ -8413,7 +10297,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIR32( ExprCache & exprCache
@@ -8427,7 +10315,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIR16( ExprCache & exprCache
@@ -8441,7 +10333,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeIR8( ExprCache & exprCache
@@ -8455,7 +10351,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIRgba32( ExprCache & exprCache
@@ -8469,7 +10369,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIRgba16( ExprCache & exprCache
@@ -8483,7 +10387,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIRgba8( ExprCache & exprCache
@@ -8497,7 +10405,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIRg32( ExprCache & exprCache
@@ -8511,7 +10423,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIRg16( ExprCache & exprCache
@@ -8525,7 +10441,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIRg8( ExprCache & exprCache
@@ -8539,7 +10459,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIR32( ExprCache & exprCache
@@ -8553,7 +10477,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIR16( ExprCache & exprCache
@@ -8567,7 +10495,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayIR8( ExprCache & exprCache
@@ -8581,7 +10513,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIRgba32( ExprCache & exprCache
@@ -8595,7 +10531,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIRgba16( ExprCache & exprCache
@@ -8609,7 +10549,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIRgba8( ExprCache & exprCache
@@ -8623,7 +10567,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIRg32( ExprCache & exprCache
@@ -8637,7 +10585,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIRg16( ExprCache & exprCache
@@ -8651,7 +10603,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIRg8( ExprCache & exprCache
@@ -8665,7 +10621,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIR32( ExprCache & exprCache
@@ -8679,7 +10639,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIR16( ExprCache & exprCache
@@ -8693,7 +10657,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayIR8( ExprCache & exprCache
@@ -8707,7 +10675,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIRgba32( ExprCache & exprCache
@@ -8721,7 +10693,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIRgba16( ExprCache & exprCache
@@ -8735,7 +10711,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIRgba8( ExprCache & exprCache
@@ -8749,7 +10729,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIRg32( ExprCache & exprCache
@@ -8763,7 +10747,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIRg16( ExprCache & exprCache
@@ -8777,7 +10765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIRg8( ExprCache & exprCache
@@ -8791,7 +10783,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIR32( ExprCache & exprCache
@@ -8805,7 +10801,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIR16( ExprCache & exprCache
@@ -8819,7 +10819,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayIR8( ExprCache & exprCache
@@ -8833,7 +10837,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DURgba32( ExprCache & exprCache
@@ -8847,7 +10855,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DURgba16( ExprCache & exprCache
@@ -8861,7 +10873,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DURgba8( ExprCache & exprCache
@@ -8875,7 +10891,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DURg32( ExprCache & exprCache
@@ -8889,7 +10909,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DURg16( ExprCache & exprCache
@@ -8903,7 +10927,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DURg8( ExprCache & exprCache
@@ -8917,7 +10945,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DUR32( ExprCache & exprCache
@@ -8931,7 +10963,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DUR16( ExprCache & exprCache
@@ -8945,7 +10981,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DUR8( ExprCache & exprCache
@@ -8959,7 +10999,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DURgba32( ExprCache & exprCache
@@ -8973,7 +11017,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DURgba16( ExprCache & exprCache
@@ -8987,7 +11035,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DURgba8( ExprCache & exprCache
@@ -9001,7 +11053,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DURg32( ExprCache & exprCache
@@ -9015,7 +11071,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DURg16( ExprCache & exprCache
@@ -9029,7 +11089,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DURg8( ExprCache & exprCache
@@ -9043,7 +11107,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DUR32( ExprCache & exprCache
@@ -9057,7 +11125,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DUR16( ExprCache & exprCache
@@ -9071,7 +11143,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DUR8( ExprCache & exprCache
@@ -9085,7 +11161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DURgba32( ExprCache & exprCache
@@ -9099,7 +11179,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DURgba16( ExprCache & exprCache
@@ -9113,7 +11197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DURgba8( ExprCache & exprCache
@@ -9127,7 +11215,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DURg32( ExprCache & exprCache
@@ -9141,7 +11233,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DURg16( ExprCache & exprCache
@@ -9155,7 +11251,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DURg8( ExprCache & exprCache
@@ -9169,7 +11269,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DUR32( ExprCache & exprCache
@@ -9183,7 +11287,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DUR16( ExprCache & exprCache
@@ -9197,7 +11305,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels3DUR8( ExprCache & exprCache
@@ -9211,7 +11323,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeURgba32( ExprCache & exprCache
@@ -9225,7 +11341,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeURgba16( ExprCache & exprCache
@@ -9239,7 +11359,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeURgba8( ExprCache & exprCache
@@ -9253,7 +11377,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeURg32( ExprCache & exprCache
@@ -9267,7 +11395,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeURg16( ExprCache & exprCache
@@ -9281,7 +11413,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeURg8( ExprCache & exprCache
@@ -9295,7 +11431,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeUR32( ExprCache & exprCache
@@ -9309,7 +11449,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeUR16( ExprCache & exprCache
@@ -9323,7 +11467,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeUR8( ExprCache & exprCache
@@ -9337,7 +11485,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayURgba32( ExprCache & exprCache
@@ -9351,7 +11503,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayURgba16( ExprCache & exprCache
@@ -9365,7 +11521,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayURgba8( ExprCache & exprCache
@@ -9379,7 +11539,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayURg32( ExprCache & exprCache
@@ -9393,7 +11557,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayURg16( ExprCache & exprCache
@@ -9407,7 +11575,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayURg8( ExprCache & exprCache
@@ -9421,7 +11593,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayUR32( ExprCache & exprCache
@@ -9435,7 +11611,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayUR16( ExprCache & exprCache
@@ -9449,7 +11629,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels1DArrayUR8( ExprCache & exprCache
@@ -9463,7 +11647,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayURgba32( ExprCache & exprCache
@@ -9477,7 +11665,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayURgba16( ExprCache & exprCache
@@ -9491,7 +11683,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayURgba8( ExprCache & exprCache
@@ -9505,7 +11701,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayURg32( ExprCache & exprCache
@@ -9519,7 +11719,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayURg16( ExprCache & exprCache
@@ -9533,7 +11737,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayURg8( ExprCache & exprCache
@@ -9547,7 +11755,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayUR32( ExprCache & exprCache
@@ -9561,7 +11773,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayUR16( ExprCache & exprCache
@@ -9575,7 +11791,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevels2DArrayUR8( ExprCache & exprCache
@@ -9589,7 +11809,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayURgba32( ExprCache & exprCache
@@ -9603,7 +11827,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayURgba16( ExprCache & exprCache
@@ -9617,7 +11845,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayURgba8( ExprCache & exprCache
@@ -9631,7 +11863,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayURg32( ExprCache & exprCache
@@ -9645,7 +11881,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayURg16( ExprCache & exprCache
@@ -9659,7 +11899,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayURg8( ExprCache & exprCache
@@ -9673,7 +11917,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayUR32( ExprCache & exprCache
@@ -9687,7 +11935,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayUR16( ExprCache & exprCache
@@ -9701,7 +11953,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*/
 	inline CombinedImageAccessCallPtr makeTextureQueryLevelsCubeArrayUR8( ExprCache & exprCache
@@ -9717,7 +11973,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9736,7 +11996,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9755,7 +12019,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9774,7 +12042,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9793,7 +12065,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9812,7 +12088,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9831,7 +12111,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9855,7 +12139,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9879,7 +12167,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9903,7 +12195,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9927,7 +12223,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9951,7 +12251,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -9975,7 +12279,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -9994,7 +12302,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10013,7 +12325,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10032,7 +12348,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10051,7 +12371,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10070,7 +12394,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10089,7 +12417,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10113,7 +12445,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10137,7 +12473,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10161,7 +12501,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10185,7 +12529,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10209,7 +12557,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -10233,7 +12585,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10252,7 +12608,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10271,7 +12631,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10290,7 +12654,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10309,7 +12677,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10328,7 +12700,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10347,7 +12723,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10371,7 +12751,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10395,7 +12779,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10419,7 +12807,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10443,7 +12835,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10467,7 +12863,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -10491,7 +12891,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10510,7 +12914,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10529,7 +12937,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10548,7 +12960,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10567,7 +12983,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10586,7 +13006,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10605,7 +13029,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10629,7 +13057,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10653,7 +13085,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10677,7 +13113,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10701,7 +13141,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10725,7 +13169,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -10749,7 +13197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10768,7 +13220,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10787,7 +13243,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10806,7 +13266,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10825,7 +13289,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10844,7 +13312,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10863,7 +13335,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10887,7 +13363,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10911,7 +13391,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10935,7 +13419,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10959,7 +13447,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -10983,7 +13475,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -11007,7 +13503,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11026,7 +13526,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11045,7 +13549,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11064,7 +13572,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11083,7 +13595,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11102,7 +13618,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11121,7 +13641,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11145,7 +13669,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11169,7 +13697,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11193,7 +13725,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11217,7 +13753,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11241,7 +13781,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -11265,7 +13809,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11284,7 +13832,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11303,7 +13855,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11322,7 +13878,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11341,7 +13901,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11360,7 +13924,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11379,7 +13947,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11403,7 +13975,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11427,7 +14003,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11451,7 +14031,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11475,7 +14059,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11499,7 +14087,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -11523,7 +14115,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11542,7 +14138,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11561,7 +14161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11580,7 +14184,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11599,7 +14207,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11618,7 +14230,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11637,7 +14253,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11656,7 +14276,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11675,7 +14299,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11694,7 +14322,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11718,7 +14350,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11742,7 +14378,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11766,7 +14406,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11790,7 +14434,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11814,7 +14462,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11838,7 +14490,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11862,7 +14518,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11886,7 +14546,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -11910,7 +14574,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -11929,7 +14597,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -11948,7 +14620,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -11967,7 +14643,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -11986,7 +14666,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12005,7 +14689,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12024,7 +14712,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12043,7 +14735,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12062,7 +14758,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12081,7 +14781,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12105,7 +14809,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12129,7 +14837,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12153,7 +14865,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12177,7 +14893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12201,7 +14921,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12225,7 +14949,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12249,7 +14977,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12273,7 +15005,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -12297,7 +15033,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12316,7 +15056,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12335,7 +15079,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12354,7 +15102,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12373,7 +15125,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12392,7 +15148,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12411,7 +15171,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12430,7 +15194,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12449,7 +15217,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12468,7 +15240,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12492,7 +15268,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12516,7 +15296,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12540,7 +15324,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12564,7 +15352,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12588,7 +15380,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12612,7 +15408,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12636,7 +15436,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12660,7 +15464,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -12684,7 +15492,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12703,7 +15515,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12722,7 +15538,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12741,7 +15561,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12760,7 +15584,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12779,7 +15607,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12798,7 +15630,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12817,7 +15653,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12836,7 +15676,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12855,7 +15699,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12879,7 +15727,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12903,7 +15755,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12927,7 +15783,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12951,7 +15811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12975,7 +15839,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -12999,7 +15867,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -13023,7 +15895,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -13047,7 +15923,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -13071,7 +15951,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13090,7 +15974,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13109,7 +15997,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13128,7 +16020,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13147,7 +16043,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13166,7 +16066,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13185,7 +16089,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13204,7 +16112,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13223,7 +16135,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13242,7 +16158,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13266,7 +16186,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13290,7 +16214,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13314,7 +16242,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13338,7 +16270,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13362,7 +16298,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13386,7 +16326,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13410,7 +16354,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13434,7 +16382,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -13458,7 +16410,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13477,7 +16433,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13496,7 +16456,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13515,7 +16479,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13534,7 +16502,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13553,7 +16525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13572,7 +16548,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13591,7 +16571,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13610,7 +16594,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13629,7 +16617,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13653,7 +16645,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13677,7 +16673,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13701,7 +16701,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13725,7 +16729,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13749,7 +16757,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13773,7 +16785,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13797,7 +16813,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13821,7 +16841,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -13845,7 +16869,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -13864,7 +16892,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -13883,7 +16915,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -13902,7 +16938,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -13921,7 +16961,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -13940,7 +16984,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -13959,7 +17007,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -13978,7 +17030,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -13997,7 +17053,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14016,7 +17076,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14040,7 +17104,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14064,7 +17132,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14088,7 +17160,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14112,7 +17188,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14136,7 +17216,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14160,7 +17244,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14184,7 +17272,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14208,7 +17300,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -14232,7 +17328,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14251,7 +17351,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14270,7 +17374,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14289,7 +17397,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14308,7 +17420,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14327,7 +17443,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14346,7 +17466,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14365,7 +17489,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14384,7 +17512,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14403,7 +17535,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14427,7 +17563,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14451,7 +17591,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14475,7 +17619,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14499,7 +17647,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14523,7 +17675,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14547,7 +17703,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14571,7 +17731,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14595,7 +17759,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -14619,7 +17787,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14638,7 +17810,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14657,7 +17833,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14676,7 +17856,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14695,7 +17879,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14714,7 +17902,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14733,7 +17925,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14752,7 +17948,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14771,7 +17971,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14790,7 +17994,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14814,7 +18022,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14838,7 +18050,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14862,7 +18078,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14886,7 +18106,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14910,7 +18134,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14934,7 +18162,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14958,7 +18190,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -14982,7 +18218,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -15006,7 +18246,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15025,7 +18269,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15044,7 +18292,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15063,7 +18315,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15082,7 +18338,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15101,7 +18361,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15120,7 +18384,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15139,7 +18407,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15158,7 +18430,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15177,7 +18453,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15201,7 +18481,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15225,7 +18509,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15249,7 +18537,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15273,7 +18565,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15297,7 +18593,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15321,7 +18621,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15345,7 +18649,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15369,7 +18677,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -15393,7 +18705,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15412,7 +18728,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15431,7 +18751,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15450,7 +18774,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15469,7 +18797,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15488,7 +18820,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15507,7 +18843,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15526,7 +18866,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15545,7 +18889,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15564,7 +18912,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15588,7 +18940,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15612,7 +18968,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15636,7 +18996,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15660,7 +19024,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15684,7 +19052,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15708,7 +19080,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15732,7 +19108,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15756,7 +19136,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -15780,7 +19164,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15799,7 +19187,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15818,7 +19210,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15837,7 +19233,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15856,7 +19256,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15875,7 +19279,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15894,7 +19302,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15913,7 +19325,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15932,7 +19348,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15951,7 +19371,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15975,7 +19399,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -15999,7 +19427,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -16023,7 +19455,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -16047,7 +19483,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -16071,7 +19511,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -16095,7 +19539,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -16119,7 +19567,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -16143,7 +19595,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -16167,7 +19623,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16186,7 +19646,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16205,7 +19669,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16224,7 +19692,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16243,7 +19715,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16262,7 +19738,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16281,7 +19761,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16300,7 +19784,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16319,7 +19807,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16338,7 +19830,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16362,7 +19858,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16386,7 +19886,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16410,7 +19914,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16434,7 +19942,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16458,7 +19970,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16482,7 +19998,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16506,7 +20026,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16530,7 +20054,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -16554,7 +20082,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16573,7 +20105,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16592,7 +20128,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16611,7 +20151,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16630,7 +20174,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16649,7 +20197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16668,7 +20220,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16687,7 +20243,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16706,7 +20266,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16725,7 +20289,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16749,7 +20317,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16773,7 +20345,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16797,7 +20373,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16821,7 +20401,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16845,7 +20429,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16869,7 +20457,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16893,7 +20485,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16917,7 +20513,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -16941,7 +20541,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -16960,7 +20564,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -16979,7 +20587,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -16998,7 +20610,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17017,7 +20633,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17036,7 +20656,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17055,7 +20679,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17079,7 +20707,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17103,7 +20735,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17127,7 +20763,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17151,7 +20791,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17175,7 +20819,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -17199,7 +20847,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17218,7 +20870,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17237,7 +20893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17256,7 +20916,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17275,7 +20939,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17294,7 +20962,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17313,7 +20985,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17337,7 +21013,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17361,7 +21041,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17385,7 +21069,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17409,7 +21097,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17433,7 +21125,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -17457,7 +21153,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17476,7 +21176,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17495,7 +21199,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17514,7 +21222,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17533,7 +21245,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17552,7 +21268,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17571,7 +21291,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17595,7 +21319,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17619,7 +21347,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17643,7 +21375,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17667,7 +21403,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17691,7 +21431,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -17715,7 +21459,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17734,7 +21482,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17753,7 +21505,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17772,7 +21528,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17791,7 +21551,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17810,7 +21574,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17829,7 +21597,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17853,7 +21625,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17877,7 +21653,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17901,7 +21681,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17925,7 +21709,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17949,7 +21737,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -17973,7 +21765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -17992,7 +21788,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18011,7 +21811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18030,7 +21834,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18049,7 +21857,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18068,7 +21880,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18087,7 +21903,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18111,7 +21931,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18135,7 +21959,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18159,7 +21987,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18183,7 +22015,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18207,7 +22043,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -18231,7 +22071,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18250,7 +22094,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18269,7 +22117,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18288,7 +22140,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18307,7 +22163,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18326,7 +22186,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18345,7 +22209,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18364,7 +22232,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18383,7 +22255,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18402,7 +22278,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18426,7 +22306,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18450,7 +22334,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18474,7 +22362,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18498,7 +22390,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18522,7 +22418,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18546,7 +22446,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18570,7 +22474,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18594,7 +22502,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -18618,7 +22530,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18637,7 +22553,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18656,7 +22576,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18675,7 +22599,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18694,7 +22622,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18713,7 +22645,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18732,7 +22668,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18751,7 +22691,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18770,7 +22714,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18789,7 +22737,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18813,7 +22765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18837,7 +22793,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18861,7 +22821,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18885,7 +22849,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18909,7 +22877,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18933,7 +22905,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18957,7 +22933,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -18981,7 +22961,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -19005,7 +22989,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19024,7 +23012,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19043,7 +23035,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19062,7 +23058,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19081,7 +23081,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19100,7 +23104,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19119,7 +23127,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19138,7 +23150,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19157,7 +23173,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19176,7 +23196,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19200,7 +23224,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19224,7 +23252,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19248,7 +23280,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19272,7 +23308,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19296,7 +23336,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19320,7 +23364,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19344,7 +23392,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19368,7 +23420,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -19392,7 +23448,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19411,7 +23471,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19430,7 +23494,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19449,7 +23517,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19468,7 +23540,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19487,7 +23563,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19506,7 +23586,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19525,7 +23609,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19544,7 +23632,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19563,7 +23655,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19587,7 +23683,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19611,7 +23711,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19635,7 +23739,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19659,7 +23767,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19683,7 +23795,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19707,7 +23823,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19731,7 +23851,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19755,7 +23879,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -19779,7 +23907,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19798,7 +23930,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19817,7 +23953,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19836,7 +23976,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19855,7 +23999,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19874,7 +24022,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19893,7 +24045,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19912,7 +24068,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19931,7 +24091,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19950,7 +24114,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19974,7 +24142,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -19998,7 +24170,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -20022,7 +24198,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -20046,7 +24226,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -20070,7 +24254,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -20094,7 +24282,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -20118,7 +24310,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -20142,7 +24338,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -20166,7 +24366,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20185,7 +24389,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20204,7 +24412,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20223,7 +24435,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20242,7 +24458,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20261,7 +24481,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20280,7 +24504,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20299,7 +24527,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20318,7 +24550,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20337,7 +24573,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20361,7 +24601,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20385,7 +24629,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20409,7 +24657,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20433,7 +24685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20457,7 +24713,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20481,7 +24741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20505,7 +24769,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20529,7 +24797,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -20553,7 +24825,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20572,7 +24848,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20591,7 +24871,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20610,7 +24894,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20629,7 +24917,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20648,7 +24940,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20667,7 +24963,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20686,7 +24986,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20705,7 +25009,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20724,7 +25032,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20748,7 +25060,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20772,7 +25088,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20796,7 +25116,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20820,7 +25144,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20844,7 +25172,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20868,7 +25200,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20892,7 +25228,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20916,7 +25256,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -20940,7 +25284,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -20959,7 +25307,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -20978,7 +25330,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -20997,7 +25353,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21016,7 +25376,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21035,7 +25399,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21054,7 +25422,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21073,7 +25445,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21092,7 +25468,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21111,7 +25491,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21135,7 +25519,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21159,7 +25547,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21183,7 +25575,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21207,7 +25603,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21231,7 +25631,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21255,7 +25659,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21279,7 +25687,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21303,7 +25715,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -21327,7 +25743,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21346,7 +25766,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21365,7 +25789,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21384,7 +25812,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21403,7 +25835,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21422,7 +25858,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21441,7 +25881,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21460,7 +25904,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21479,7 +25927,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21498,7 +25950,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21522,7 +25978,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21546,7 +26006,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21570,7 +26034,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21594,7 +26062,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21618,7 +26090,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21642,7 +26118,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21666,7 +26146,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21690,7 +26174,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -21714,7 +26202,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21733,7 +26225,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21752,7 +26248,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21771,7 +26271,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21790,7 +26294,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21809,7 +26317,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21828,7 +26340,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21847,7 +26363,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21866,7 +26386,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21885,7 +26409,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21909,7 +26437,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21933,7 +26465,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21957,7 +26493,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -21981,7 +26521,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -22005,7 +26549,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -22029,7 +26577,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -22053,7 +26605,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -22077,7 +26633,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -22101,7 +26661,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -22125,7 +26689,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -22149,7 +26717,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -22173,7 +26745,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -22197,7 +26773,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -22221,7 +26801,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -22245,7 +26829,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -22269,7 +26857,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -22293,7 +26885,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -22317,7 +26913,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -22341,7 +26941,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -22365,7 +26969,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -22389,7 +26997,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -22413,7 +27025,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -22437,7 +27053,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -22461,7 +27081,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -22485,7 +27109,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -22509,7 +27137,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -22533,7 +27165,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -22557,7 +27193,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -22581,7 +27221,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -22605,7 +27249,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -22629,7 +27277,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -22653,7 +27305,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -22677,7 +27333,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -22701,7 +27361,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -22725,7 +27389,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -22749,7 +27417,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -22773,7 +27445,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -22797,7 +27473,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -22821,7 +27501,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -22845,7 +27529,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -22869,7 +27557,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -22893,7 +27585,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -22917,7 +27613,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -22941,7 +27641,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -22965,7 +27669,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -22989,7 +27697,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -23013,7 +27725,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -23037,7 +27753,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -23061,7 +27781,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -23085,7 +27809,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -23109,7 +27837,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23133,7 +27865,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23157,7 +27893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23181,7 +27921,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23205,7 +27949,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23229,7 +27977,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23253,7 +28005,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23277,7 +28033,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23301,7 +28061,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -23325,7 +28089,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23349,7 +28117,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23373,7 +28145,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23397,7 +28173,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23421,7 +28201,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23445,7 +28229,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23469,7 +28257,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23493,7 +28285,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23517,7 +28313,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -23541,7 +28341,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23565,7 +28369,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23589,7 +28397,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23613,7 +28425,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23637,7 +28453,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23661,7 +28481,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23685,7 +28509,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23709,7 +28537,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23733,7 +28565,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -23757,7 +28593,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23781,7 +28621,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23805,7 +28649,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23829,7 +28677,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23853,7 +28705,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23877,7 +28733,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23901,7 +28761,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23925,7 +28789,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23949,7 +28817,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -23973,7 +28845,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -23997,7 +28873,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -24021,7 +28901,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -24045,7 +28929,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -24069,7 +28957,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -24093,7 +28985,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -24117,7 +29013,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -24141,7 +29041,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -24165,7 +29069,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -24189,7 +29097,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24213,7 +29125,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24237,7 +29153,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24261,7 +29181,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24285,7 +29209,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24309,7 +29237,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24333,7 +29265,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24357,7 +29293,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24381,7 +29321,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -24405,7 +29349,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24429,7 +29377,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24453,7 +29405,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24477,7 +29433,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24501,7 +29461,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24525,7 +29489,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24549,7 +29517,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24573,7 +29545,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24597,7 +29573,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -24621,7 +29601,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24645,7 +29629,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24669,7 +29657,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24693,7 +29685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24717,7 +29713,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24741,7 +29741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24765,7 +29769,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24789,7 +29797,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24813,7 +29825,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -24837,7 +29853,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -24861,7 +29881,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -24885,7 +29909,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -24909,7 +29937,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -24933,7 +29965,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -24957,7 +29993,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -24981,7 +30021,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -25005,7 +30049,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -25029,7 +30077,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -25053,7 +30105,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25077,7 +30133,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25101,7 +30161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25125,7 +30189,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25149,7 +30217,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25173,7 +30245,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25197,7 +30273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25221,7 +30301,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25245,7 +30329,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -25269,7 +30357,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25293,7 +30385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25317,7 +30413,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25341,7 +30441,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25365,7 +30469,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25389,7 +30497,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25413,7 +30525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25437,7 +30553,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25461,7 +30581,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -25485,7 +30609,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25509,7 +30637,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25533,7 +30665,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25557,7 +30693,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25581,7 +30721,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25605,7 +30749,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25629,7 +30777,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25653,7 +30805,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25677,7 +30833,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -25701,7 +30861,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25725,7 +30889,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25749,7 +30917,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25773,7 +30945,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25797,7 +30973,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25821,7 +31001,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25845,7 +31029,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25869,7 +31057,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25893,7 +31085,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -25917,7 +31113,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -25941,7 +31141,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -25965,7 +31169,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -25989,7 +31197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -26013,7 +31225,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -26037,7 +31253,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -26061,7 +31281,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -26085,7 +31309,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -26109,7 +31337,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -26133,7 +31365,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26157,7 +31393,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26181,7 +31421,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26205,7 +31449,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26229,7 +31477,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26253,7 +31505,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26277,7 +31533,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26306,7 +31566,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26335,7 +31599,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26364,7 +31632,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26393,7 +31665,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26422,7 +31698,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -26451,7 +31731,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26475,7 +31759,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26499,7 +31787,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26523,7 +31815,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26547,7 +31843,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26571,7 +31871,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26595,7 +31899,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26624,7 +31932,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26653,7 +31965,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26682,7 +31998,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26711,7 +32031,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26740,7 +32064,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -26769,7 +32097,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -26793,7 +32125,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -26817,7 +32153,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -26841,7 +32181,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -26865,7 +32209,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -26889,7 +32237,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -26913,7 +32265,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -26942,7 +32298,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -26971,7 +32331,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -27000,7 +32364,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -27029,7 +32397,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -27058,7 +32430,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -27087,7 +32463,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27111,7 +32491,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27135,7 +32519,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27159,7 +32547,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27183,7 +32575,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27207,7 +32603,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27231,7 +32631,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27260,7 +32664,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27289,7 +32697,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27318,7 +32730,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27347,7 +32763,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27376,7 +32796,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -27405,7 +32829,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27429,7 +32857,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27453,7 +32885,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27477,7 +32913,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27501,7 +32941,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27525,7 +32969,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27549,7 +32997,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27578,7 +33030,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27607,7 +33063,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27636,7 +33096,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27665,7 +33129,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27694,7 +33162,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -27723,7 +33195,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27747,7 +33223,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27771,7 +33251,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27795,7 +33279,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27819,7 +33307,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27843,7 +33335,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27867,7 +33363,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27891,7 +33391,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27915,7 +33419,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27939,7 +33447,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27968,7 +33480,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -27997,7 +33513,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -28026,7 +33546,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -28055,7 +33579,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -28084,7 +33612,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -28113,7 +33645,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -28142,7 +33678,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -28171,7 +33711,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -28200,7 +33744,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28224,7 +33772,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28248,7 +33800,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28272,7 +33828,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28296,7 +33856,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28320,7 +33884,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28344,7 +33912,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28368,7 +33940,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28392,7 +33968,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28416,7 +33996,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28445,7 +34029,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28474,7 +34062,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28503,7 +34095,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28532,7 +34128,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28561,7 +34161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28590,7 +34194,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28619,7 +34227,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28648,7 +34260,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -28677,7 +34293,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28701,7 +34321,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28725,7 +34349,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28749,7 +34377,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28773,7 +34405,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28797,7 +34433,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28821,7 +34461,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28845,7 +34489,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28869,7 +34517,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28893,7 +34545,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28922,7 +34578,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28951,7 +34611,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -28980,7 +34644,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -29009,7 +34677,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -29038,7 +34710,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -29067,7 +34743,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -29096,7 +34776,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -29125,7 +34809,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -29154,7 +34842,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29178,7 +34870,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29202,7 +34898,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29226,7 +34926,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29250,7 +34954,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29274,7 +34982,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29298,7 +35010,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29322,7 +35038,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29346,7 +35066,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29370,7 +35094,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29399,7 +35127,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29428,7 +35160,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29457,7 +35193,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29486,7 +35226,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29515,7 +35259,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29544,7 +35292,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29573,7 +35325,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29602,7 +35358,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -29631,7 +35391,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29655,7 +35419,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29679,7 +35447,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29703,7 +35475,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29727,7 +35503,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29751,7 +35531,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29775,7 +35559,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29799,7 +35587,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29823,7 +35615,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29847,7 +35643,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29876,7 +35676,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29905,7 +35709,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29934,7 +35742,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29963,7 +35775,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -29992,7 +35808,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -30021,7 +35841,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -30050,7 +35874,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -30079,7 +35907,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -30108,7 +35940,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30132,7 +35968,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30156,7 +35996,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30180,7 +36024,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30204,7 +36052,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30228,7 +36080,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30252,7 +36108,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30276,7 +36136,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30300,7 +36164,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30324,7 +36192,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30353,7 +36225,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30382,7 +36258,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30411,7 +36291,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30440,7 +36324,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30469,7 +36357,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30498,7 +36390,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30527,7 +36423,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30556,7 +36456,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -30585,7 +36489,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30609,7 +36517,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30633,7 +36545,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30657,7 +36573,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30681,7 +36601,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30705,7 +36629,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30729,7 +36657,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30753,7 +36685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30777,7 +36713,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30801,7 +36741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30830,7 +36774,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30859,7 +36807,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30888,7 +36840,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30917,7 +36873,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30946,7 +36906,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -30975,7 +36939,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -31004,7 +36972,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -31033,7 +37005,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -31062,7 +37038,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31086,7 +37066,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31110,7 +37094,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31134,7 +37122,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31158,7 +37150,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31182,7 +37178,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31206,7 +37206,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31230,7 +37234,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31254,7 +37262,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31278,7 +37290,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31307,7 +37323,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31336,7 +37356,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31365,7 +37389,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31394,7 +37422,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31423,7 +37455,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31452,7 +37488,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31481,7 +37521,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31510,7 +37554,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -31539,7 +37587,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31563,7 +37615,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31587,7 +37643,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31611,7 +37671,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31635,7 +37699,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31659,7 +37727,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31683,7 +37755,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31707,7 +37783,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31731,7 +37811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31755,7 +37839,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31784,7 +37872,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31813,7 +37905,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31842,7 +37938,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31871,7 +37971,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31900,7 +38004,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31929,7 +38037,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31958,7 +38070,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -31987,7 +38103,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -32016,7 +38136,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32040,7 +38164,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32064,7 +38192,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32088,7 +38220,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32112,7 +38248,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32136,7 +38276,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32160,7 +38304,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32184,7 +38332,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32208,7 +38360,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32232,7 +38388,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32261,7 +38421,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32290,7 +38454,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32319,7 +38487,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32348,7 +38520,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32377,7 +38553,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32406,7 +38586,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32435,7 +38619,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32464,7 +38652,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -32493,7 +38685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -32517,7 +38713,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -32541,7 +38741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -32565,7 +38769,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -32589,7 +38797,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -32613,7 +38825,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -32637,7 +38853,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -32661,7 +38881,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -32685,7 +38909,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -32709,7 +38937,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -32733,7 +38965,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -32757,7 +38993,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -32781,7 +39021,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -32805,7 +39049,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -32829,7 +39077,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -32853,7 +39105,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -32877,7 +39133,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -32901,7 +39161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -32925,7 +39189,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -32949,7 +39217,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -32973,7 +39245,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -32997,7 +39273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -33021,7 +39301,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -33045,7 +39329,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -33069,7 +39357,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -33093,7 +39385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -33117,7 +39413,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -33141,7 +39441,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -33165,7 +39469,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -33189,7 +39497,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -33213,7 +39525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*@param[in] P
 	*	int32
@@ -33232,7 +39548,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*@param[in] P
 	*	int32
@@ -33251,7 +39571,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*@param[in] P
 	*	int32
@@ -33270,7 +39594,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*@param[in] P
 	*	int32
@@ -33289,7 +39617,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*@param[in] P
 	*	int32
@@ -33308,7 +39640,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Buffer>
 	*@param[in] P
 	*	int32
@@ -33327,7 +39663,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33351,7 +39691,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33375,7 +39719,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33399,7 +39747,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33423,7 +39775,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33447,7 +39803,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33471,7 +39831,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33495,7 +39859,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33519,7 +39887,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -33543,7 +39915,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33567,7 +39943,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33591,7 +39971,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33615,7 +39999,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33639,7 +40027,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33663,7 +40055,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33687,7 +40083,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33711,7 +40111,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33735,7 +40139,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -33759,7 +40167,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33783,7 +40195,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33807,7 +40223,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33831,7 +40251,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33855,7 +40279,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33879,7 +40307,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33903,7 +40335,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33927,7 +40363,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33951,7 +40391,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -33975,7 +40419,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -33999,7 +40447,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -34023,7 +40475,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -34047,7 +40503,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -34071,7 +40531,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -34095,7 +40559,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -34119,7 +40587,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -34143,7 +40615,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -34167,7 +40643,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -34191,7 +40671,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34215,7 +40699,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34239,7 +40727,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34263,7 +40755,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34287,7 +40783,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34311,7 +40811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34335,7 +40839,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34359,7 +40867,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34383,7 +40895,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -34407,7 +40923,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34426,7 +40946,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34445,7 +40969,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34464,7 +40992,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34483,7 +41015,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34502,7 +41038,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34521,7 +41061,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34540,7 +41084,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34559,7 +41107,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Buffer>
 	*@param[in] P
 	*	int32
@@ -34578,7 +41130,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34602,7 +41158,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34626,7 +41186,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34650,7 +41214,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34674,7 +41242,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34698,7 +41270,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34722,7 +41298,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34746,7 +41326,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34770,7 +41354,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -34794,7 +41382,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -34818,7 +41410,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -34842,7 +41438,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -34866,7 +41466,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -34890,7 +41494,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -34914,7 +41522,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -34938,7 +41550,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -34962,7 +41578,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -34986,7 +41606,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -35010,7 +41634,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35034,7 +41662,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35058,7 +41690,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35082,7 +41718,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35106,7 +41746,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35130,7 +41774,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35154,7 +41802,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35178,7 +41830,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35202,7 +41858,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -35226,7 +41886,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35250,7 +41914,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35274,7 +41942,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35298,7 +41970,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35322,7 +41998,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35346,7 +42026,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35370,7 +42054,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35394,7 +42082,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35418,7 +42110,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -35442,7 +42138,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35466,7 +42166,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35490,7 +42194,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35514,7 +42222,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35538,7 +42250,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35562,7 +42278,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35586,7 +42306,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35610,7 +42334,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35634,7 +42362,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -35658,7 +42390,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35677,7 +42413,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35696,7 +42436,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35715,7 +42459,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35734,7 +42482,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35753,7 +42505,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35772,7 +42528,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35791,7 +42551,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35810,7 +42574,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Buffer>
 	*@param[in] P
 	*	int32
@@ -35829,7 +42597,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -35858,7 +42630,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -35887,7 +42663,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -35916,7 +42696,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -35945,7 +42729,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -35974,7 +42762,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	int32
@@ -36003,7 +42795,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -36032,7 +42828,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -36061,7 +42861,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -36090,7 +42894,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -36119,7 +42927,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -36148,7 +42960,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -36177,7 +42993,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -36206,7 +43026,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -36235,7 +43059,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -36264,7 +43092,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -36293,7 +43125,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -36322,7 +43158,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -36351,7 +43191,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -36380,7 +43224,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -36409,7 +43257,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -36438,7 +43290,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -36467,7 +43323,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -36496,7 +43356,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -36525,7 +43389,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -36554,7 +43422,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -36583,7 +43455,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -36612,7 +43488,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -36641,7 +43521,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -36670,7 +43554,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -36699,7 +43587,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36728,7 +43620,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36757,7 +43653,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36786,7 +43686,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36815,7 +43719,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36844,7 +43752,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36873,7 +43785,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36902,7 +43818,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36931,7 +43851,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	int32
@@ -36960,7 +43884,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -36989,7 +43917,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -37018,7 +43950,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -37047,7 +43983,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -37076,7 +44016,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -37105,7 +44049,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -37134,7 +44082,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -37163,7 +44115,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -37192,7 +44148,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -37221,7 +44181,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37250,7 +44214,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37279,7 +44247,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37308,7 +44280,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37337,7 +44313,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37366,7 +44346,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37395,7 +44379,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37424,7 +44412,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37453,7 +44445,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -37482,7 +44478,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37511,7 +44511,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37540,7 +44544,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37569,7 +44577,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37598,7 +44610,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37627,7 +44643,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37656,7 +44676,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37685,7 +44709,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37714,7 +44742,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -37743,7 +44775,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -37772,7 +44808,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -37801,7 +44841,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -37830,7 +44874,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -37859,7 +44907,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -37888,7 +44940,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -37917,7 +44973,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -37946,7 +45006,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -37975,7 +45039,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -38004,7 +45072,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38033,7 +45105,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38062,7 +45138,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38091,7 +45171,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38120,7 +45204,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38149,7 +45237,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38178,7 +45270,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38207,7 +45303,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38236,7 +45336,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	int32
@@ -38265,7 +45369,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38294,7 +45402,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38323,7 +45435,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38352,7 +45468,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38381,7 +45501,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38410,7 +45534,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38439,7 +45567,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38468,7 +45600,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38497,7 +45633,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2i32
@@ -38526,7 +45666,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38555,7 +45699,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38584,7 +45732,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38613,7 +45765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38642,7 +45798,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38671,7 +45831,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38700,7 +45864,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38729,7 +45897,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38758,7 +45930,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3i32
@@ -38787,7 +45963,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -38816,7 +45996,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -38845,7 +46029,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -38874,7 +46062,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -38903,7 +46095,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -38932,7 +46128,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -38961,7 +46161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -38990,7 +46194,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -39019,7 +46227,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2i32
@@ -39048,7 +46260,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39077,7 +46293,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39106,7 +46326,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39135,7 +46359,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39164,7 +46392,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39193,7 +46425,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39222,7 +46458,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39251,7 +46491,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39280,7 +46524,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3i32
@@ -39309,7 +46557,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39333,7 +46585,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39357,7 +46613,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39381,7 +46641,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39405,7 +46669,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39429,7 +46697,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39453,7 +46725,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39482,7 +46758,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39511,7 +46791,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39540,7 +46824,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39569,7 +46857,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39598,7 +46890,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -39627,7 +46923,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39651,7 +46951,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39675,7 +46979,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39699,7 +47007,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39723,7 +47035,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39747,7 +47063,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39771,7 +47091,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39800,7 +47124,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39829,7 +47157,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39858,7 +47190,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39887,7 +47223,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39916,7 +47256,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -39945,7 +47289,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -39969,7 +47317,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -39993,7 +47345,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40017,7 +47373,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40041,7 +47401,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40065,7 +47429,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40089,7 +47457,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40118,7 +47490,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40147,7 +47523,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40176,7 +47556,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40205,7 +47589,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40234,7 +47622,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -40263,7 +47655,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40287,7 +47683,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40311,7 +47711,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40335,7 +47739,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40359,7 +47767,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40383,7 +47795,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40407,7 +47823,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40436,7 +47856,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40465,7 +47889,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40494,7 +47922,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40523,7 +47955,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40552,7 +47988,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -40581,7 +48021,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40605,7 +48049,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40629,7 +48077,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40653,7 +48105,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40677,7 +48133,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40701,7 +48161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40725,7 +48189,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40754,7 +48222,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40783,7 +48255,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40812,7 +48288,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40841,7 +48321,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40870,7 +48354,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -40899,7 +48387,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -40923,7 +48415,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -40947,7 +48443,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -40971,7 +48471,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -40995,7 +48499,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41019,7 +48527,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41043,7 +48555,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41067,7 +48583,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41091,7 +48611,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41115,7 +48639,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41144,7 +48672,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41173,7 +48705,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41202,7 +48738,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41231,7 +48771,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41260,7 +48804,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41289,7 +48837,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41318,7 +48870,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41347,7 +48903,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -41376,7 +48936,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41400,7 +48964,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41424,7 +48992,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41448,7 +49020,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41472,7 +49048,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41496,7 +49076,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41520,7 +49104,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41544,7 +49132,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41568,7 +49160,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41592,7 +49188,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41621,7 +49221,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41650,7 +49254,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41679,7 +49287,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41708,7 +49320,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41737,7 +49353,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41766,7 +49386,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41795,7 +49419,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41824,7 +49452,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -41853,7 +49485,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -41877,7 +49513,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -41901,7 +49541,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -41925,7 +49569,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -41949,7 +49597,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -41973,7 +49625,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -41997,7 +49653,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42021,7 +49681,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42045,7 +49709,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42069,7 +49737,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42098,7 +49770,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42127,7 +49803,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42156,7 +49836,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42185,7 +49869,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42214,7 +49902,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42243,7 +49935,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42272,7 +49968,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42301,7 +50001,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -42330,7 +50034,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42354,7 +50062,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42378,7 +50090,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42402,7 +50118,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42426,7 +50146,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42450,7 +50174,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42474,7 +50202,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42498,7 +50230,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42522,7 +50258,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42546,7 +50286,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42575,7 +50319,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42604,7 +50352,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42633,7 +50385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42662,7 +50418,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42691,7 +50451,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42720,7 +50484,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42749,7 +50517,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42778,7 +50550,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -42807,7 +50583,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -42831,7 +50611,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -42855,7 +50639,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -42879,7 +50667,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -42903,7 +50695,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -42927,7 +50723,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -42951,7 +50751,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -42975,7 +50779,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -42999,7 +50807,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43023,7 +50835,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43052,7 +50868,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43081,7 +50901,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43110,7 +50934,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43139,7 +50967,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43168,7 +51000,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43197,7 +51033,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43226,7 +51066,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43255,7 +51099,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -43284,7 +51132,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43308,7 +51160,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43332,7 +51188,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43356,7 +51216,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43380,7 +51244,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43404,7 +51272,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43428,7 +51300,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43452,7 +51328,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43476,7 +51356,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43500,7 +51384,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43529,7 +51417,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43558,7 +51450,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43587,7 +51483,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43616,7 +51516,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43645,7 +51549,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43674,7 +51582,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43703,7 +51615,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43732,7 +51648,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -43761,7 +51681,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43785,7 +51709,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43809,7 +51737,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43833,7 +51765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43857,7 +51793,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43881,7 +51821,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43905,7 +51849,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43929,7 +51877,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43953,7 +51905,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -43977,7 +51933,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44006,7 +51966,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44035,7 +51999,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44064,7 +52032,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44093,7 +52065,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44122,7 +52098,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44151,7 +52131,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44180,7 +52164,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44209,7 +52197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -44238,7 +52230,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44262,7 +52258,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44286,7 +52286,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44310,7 +52314,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44334,7 +52342,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44358,7 +52370,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44382,7 +52398,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44406,7 +52426,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44430,7 +52454,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44454,7 +52482,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44483,7 +52515,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44512,7 +52548,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44541,7 +52581,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44570,7 +52614,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44599,7 +52647,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44628,7 +52680,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44657,7 +52713,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44686,7 +52746,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -44715,7 +52779,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44739,7 +52807,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44763,7 +52835,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44787,7 +52863,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44811,7 +52891,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44835,7 +52919,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44859,7 +52947,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44883,7 +52975,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44907,7 +53003,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44931,7 +53031,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44960,7 +53064,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -44989,7 +53097,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -45018,7 +53130,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -45047,7 +53163,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -45076,7 +53196,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -45105,7 +53229,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -45134,7 +53262,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -45163,7 +53295,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -45192,7 +53328,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45216,7 +53356,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45240,7 +53384,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45264,7 +53412,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45288,7 +53440,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45312,7 +53468,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45336,7 +53496,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45360,7 +53524,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45384,7 +53552,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45408,7 +53580,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45437,7 +53613,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45466,7 +53646,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45495,7 +53679,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45524,7 +53712,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45553,7 +53745,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45582,7 +53778,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45611,7 +53811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45640,7 +53844,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -45669,7 +53877,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -45698,7 +53910,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -45727,7 +53943,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -45756,7 +53976,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -45785,7 +54009,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -45814,7 +54042,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -45843,7 +54075,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -45872,7 +54108,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -45901,7 +54141,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -45930,7 +54174,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -45959,7 +54207,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -45988,7 +54240,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -46017,7 +54273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -46046,7 +54306,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -46075,7 +54339,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -46104,7 +54372,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -46133,7 +54405,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -46162,7 +54438,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -46191,7 +54471,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -46220,7 +54504,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -46249,7 +54537,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -46278,7 +54570,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -46307,7 +54603,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -46336,7 +54636,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -46365,7 +54669,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -46394,7 +54702,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -46423,7 +54735,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -46452,7 +54768,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -46481,7 +54801,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -46510,7 +54834,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -46539,7 +54867,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46568,7 +54900,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46597,7 +54933,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46626,7 +54966,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46655,7 +54999,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46684,7 +55032,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46713,7 +55065,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46742,7 +55098,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46771,7 +55131,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -46800,7 +55164,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -46829,7 +55197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -46858,7 +55230,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -46887,7 +55263,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -46916,7 +55296,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -46945,7 +55329,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -46974,7 +55362,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -47003,7 +55395,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -47032,7 +55428,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -47061,7 +55461,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47090,7 +55494,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47119,7 +55527,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47148,7 +55560,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47177,7 +55593,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47206,7 +55626,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47235,7 +55659,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47264,7 +55692,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47293,7 +55725,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -47322,7 +55758,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47351,7 +55791,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47380,7 +55824,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47409,7 +55857,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47438,7 +55890,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47467,7 +55923,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47496,7 +55956,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47525,7 +55989,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47554,7 +56022,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -47583,7 +56055,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47612,7 +56088,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47641,7 +56121,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47670,7 +56154,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47699,7 +56187,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47728,7 +56220,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47757,7 +56253,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47786,7 +56286,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47815,7 +56319,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -47844,7 +56352,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -47873,7 +56385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -47902,7 +56418,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -47931,7 +56451,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -47960,7 +56484,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -47989,7 +56517,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -48018,7 +56550,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -48047,7 +56583,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -48076,7 +56616,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -48105,7 +56649,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48134,7 +56682,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48163,7 +56715,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48192,7 +56748,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48221,7 +56781,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48250,7 +56814,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48279,7 +56847,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48308,7 +56880,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48337,7 +56913,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -48366,7 +56946,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48395,7 +56979,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48424,7 +57012,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48453,7 +57045,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48482,7 +57078,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48511,7 +57111,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48540,7 +57144,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48569,7 +57177,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48598,7 +57210,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -48627,7 +57243,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48656,7 +57276,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48685,7 +57309,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48714,7 +57342,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48743,7 +57375,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48772,7 +57408,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48801,7 +57441,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48830,7 +57474,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48859,7 +57507,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -48888,7 +57540,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -48917,7 +57573,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -48946,7 +57606,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -48975,7 +57639,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -49004,7 +57672,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -49033,7 +57705,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -49062,7 +57738,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -49091,7 +57771,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -49120,7 +57804,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -49149,7 +57837,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49173,7 +57865,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49197,7 +57893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49221,7 +57921,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49245,7 +57949,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49269,7 +57977,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49293,7 +58005,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -49317,7 +58033,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -49341,7 +58061,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -49365,7 +58089,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -49389,7 +58117,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -49413,7 +58145,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -49437,7 +58173,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -49461,7 +58201,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -49485,7 +58229,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -49509,7 +58257,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -49533,7 +58285,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -49557,7 +58313,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -49581,7 +58341,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -49605,7 +58369,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -49629,7 +58397,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -49653,7 +58425,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -49677,7 +58453,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -49701,7 +58481,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -49725,7 +58509,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -49749,7 +58537,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -49773,7 +58565,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -49797,7 +58593,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -49821,7 +58621,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -49845,7 +58649,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -49869,7 +58677,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49893,7 +58705,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49917,7 +58733,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49941,7 +58761,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49965,7 +58789,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -49989,7 +58817,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -50013,7 +58845,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -50037,7 +58873,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -50061,7 +58901,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -50085,7 +58929,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50109,7 +58957,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50133,7 +58985,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50157,7 +59013,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50181,7 +59041,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50205,7 +59069,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50229,7 +59097,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50253,7 +59125,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50277,7 +59153,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -50301,7 +59181,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50325,7 +59209,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50349,7 +59237,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50373,7 +59265,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50397,7 +59293,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50421,7 +59321,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50445,7 +59349,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50469,7 +59377,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50493,7 +59405,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -50517,7 +59433,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50541,7 +59461,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50565,7 +59489,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50589,7 +59517,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50613,7 +59545,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50637,7 +59573,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50661,7 +59601,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50685,7 +59629,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50709,7 +59657,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -50733,7 +59685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50757,7 +59713,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50781,7 +59741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50805,7 +59769,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50829,7 +59797,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50853,7 +59825,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50877,7 +59853,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50901,7 +59881,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50925,7 +59909,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -50949,7 +59937,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -50973,7 +59965,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -50997,7 +59993,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -51021,7 +60021,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -51045,7 +60049,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -51069,7 +60077,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -51093,7 +60105,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -51117,7 +60133,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -51141,7 +60161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -51165,7 +60189,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51189,7 +60217,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51213,7 +60245,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51237,7 +60273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51261,7 +60301,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51285,7 +60329,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51309,7 +60357,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51333,7 +60385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51357,7 +60413,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -51381,7 +60441,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51405,7 +60469,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51429,7 +60497,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51453,7 +60525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51477,7 +60553,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51501,7 +60581,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51525,7 +60609,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51549,7 +60637,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51573,7 +60665,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -51597,7 +60693,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51621,7 +60721,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51645,7 +60749,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51669,7 +60777,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51693,7 +60805,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51717,7 +60833,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51741,7 +60861,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51765,7 +60889,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51789,7 +60917,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -51813,7 +60945,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -51837,7 +60973,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -51861,7 +61001,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -51885,7 +61029,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -51909,7 +61057,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -51933,7 +61085,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -51957,7 +61113,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -51981,7 +61141,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -52005,7 +61169,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -52029,7 +61197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52058,7 +61230,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52087,7 +61263,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52116,7 +61296,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52145,7 +61329,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52174,7 +61362,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52203,7 +61395,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -52232,7 +61428,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -52261,7 +61461,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -52290,7 +61494,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -52319,7 +61527,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -52348,7 +61560,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -52377,7 +61593,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -52406,7 +61626,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -52435,7 +61659,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -52464,7 +61692,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -52493,7 +61725,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -52522,7 +61758,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -52551,7 +61791,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -52580,7 +61824,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -52609,7 +61857,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -52638,7 +61890,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -52667,7 +61923,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -52696,7 +61956,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -52725,7 +61989,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -52754,7 +62022,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -52783,7 +62055,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -52812,7 +62088,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -52841,7 +62121,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -52870,7 +62154,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -52899,7 +62187,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52928,7 +62220,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52957,7 +62253,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -52986,7 +62286,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -53015,7 +62319,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -53044,7 +62352,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -53073,7 +62385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -53102,7 +62418,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -53131,7 +62451,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -53160,7 +62484,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53189,7 +62517,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53218,7 +62550,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53247,7 +62583,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53276,7 +62616,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53305,7 +62649,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53334,7 +62682,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53363,7 +62715,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53392,7 +62748,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -53421,7 +62781,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53450,7 +62814,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53479,7 +62847,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53508,7 +62880,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53537,7 +62913,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53566,7 +62946,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53595,7 +62979,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53624,7 +63012,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53653,7 +63045,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -53682,7 +63078,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53711,7 +63111,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53740,7 +63144,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53769,7 +63177,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53798,7 +63210,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53827,7 +63243,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53856,7 +63276,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53885,7 +63309,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53914,7 +63342,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -53943,7 +63375,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -53972,7 +63408,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -54001,7 +63441,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -54030,7 +63474,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -54059,7 +63507,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -54088,7 +63540,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -54117,7 +63573,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -54146,7 +63606,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -54175,7 +63639,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -54204,7 +63672,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54233,7 +63705,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54262,7 +63738,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54291,7 +63771,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54320,7 +63804,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54349,7 +63837,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54378,7 +63870,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54407,7 +63903,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54436,7 +63936,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -54465,7 +63969,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54494,7 +64002,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54523,7 +64035,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54552,7 +64068,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54581,7 +64101,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54610,7 +64134,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54639,7 +64167,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54668,7 +64200,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54697,7 +64233,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -54726,7 +64266,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54755,7 +64299,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54784,7 +64332,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54813,7 +64365,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54842,7 +64398,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54871,7 +64431,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54900,7 +64464,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54929,7 +64497,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54958,7 +64530,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -54987,7 +64563,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55016,7 +64596,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55045,7 +64629,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55074,7 +64662,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55103,7 +64695,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55132,7 +64728,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55161,7 +64761,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55190,7 +64794,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55219,7 +64827,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -55248,7 +64860,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55277,7 +64893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55306,7 +64926,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55335,7 +64959,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55364,7 +64992,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55393,7 +65025,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55422,7 +65058,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55451,7 +65091,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55480,7 +65124,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -55509,7 +65157,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -55538,7 +65190,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -55567,7 +65223,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -55596,7 +65256,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -55625,7 +65289,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -55654,7 +65322,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -55683,7 +65355,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -55712,7 +65388,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -55741,7 +65421,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -55770,7 +65454,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -55799,7 +65487,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -55828,7 +65520,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -55857,7 +65553,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -55886,7 +65586,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -55915,7 +65619,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -55944,7 +65652,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -55973,7 +65685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -56002,7 +65718,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -56031,7 +65751,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -56060,7 +65784,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -56089,7 +65817,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -56118,7 +65850,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -56147,7 +65883,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -56176,7 +65916,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -56205,7 +65949,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -56234,7 +65982,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -56263,7 +66015,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -56292,7 +66048,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -56321,7 +66081,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -56350,7 +66114,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -56379,7 +66147,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -56408,7 +66180,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -56437,7 +66213,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -56466,7 +66246,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -56495,7 +66279,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -56524,7 +66312,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -56553,7 +66345,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -56582,7 +66378,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -56611,7 +66411,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -56640,7 +66444,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -56669,7 +66477,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -56698,7 +66510,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -56727,7 +66543,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56756,7 +66576,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56785,7 +66609,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56814,7 +66642,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56843,7 +66675,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56872,7 +66708,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56901,7 +66741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56930,7 +66774,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56959,7 +66807,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -56988,7 +66840,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57017,7 +66873,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57046,7 +66906,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57075,7 +66939,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57104,7 +66972,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57133,7 +67005,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57162,7 +67038,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57191,7 +67071,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57220,7 +67104,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -57249,7 +67137,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57278,7 +67170,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57307,7 +67203,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57336,7 +67236,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57365,7 +67269,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57394,7 +67302,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57423,7 +67335,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57452,7 +67368,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57481,7 +67401,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -57510,7 +67434,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57539,7 +67467,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57568,7 +67500,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57597,7 +67533,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57626,7 +67566,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57655,7 +67599,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57684,7 +67632,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57713,7 +67665,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57742,7 +67698,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -57771,7 +67731,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -57800,7 +67764,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -57829,7 +67797,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -57858,7 +67830,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -57887,7 +67863,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -57916,7 +67896,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -57945,7 +67929,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -57974,7 +67962,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -58003,7 +67995,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -58032,7 +68028,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58061,7 +68061,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58090,7 +68094,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58119,7 +68127,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58148,7 +68160,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58177,7 +68193,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58206,7 +68226,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58235,7 +68259,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58264,7 +68292,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -58293,7 +68325,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58322,7 +68358,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58351,7 +68391,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58380,7 +68424,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58409,7 +68457,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58438,7 +68490,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58467,7 +68523,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58496,7 +68556,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58525,7 +68589,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -58554,7 +68622,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58583,7 +68655,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58612,7 +68688,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58641,7 +68721,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58670,7 +68754,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58699,7 +68787,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58728,7 +68820,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58757,7 +68853,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58786,7 +68886,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -58815,7 +68919,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -58844,7 +68952,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -58873,7 +68985,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -58902,7 +69018,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -58931,7 +69051,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -58960,7 +69084,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -58989,7 +69117,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -59018,7 +69150,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -59047,7 +69183,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -59076,7 +69216,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59105,7 +69249,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59134,7 +69282,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59163,7 +69315,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59192,7 +69348,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59221,7 +69381,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59250,7 +69414,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59279,7 +69447,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59308,7 +69480,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -59337,7 +69513,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59366,7 +69546,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59395,7 +69579,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59424,7 +69612,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59453,7 +69645,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59482,7 +69678,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59511,7 +69711,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59540,7 +69744,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59569,7 +69777,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -59598,7 +69810,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59627,7 +69843,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59656,7 +69876,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59685,7 +69909,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59714,7 +69942,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59743,7 +69975,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59772,7 +70008,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59801,7 +70041,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59830,7 +70074,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -59859,7 +70107,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -59888,7 +70140,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -59917,7 +70173,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -59946,7 +70206,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -59975,7 +70239,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -60004,7 +70272,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -60033,7 +70305,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -60062,7 +70338,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -60091,7 +70371,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -60120,7 +70404,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60149,7 +70437,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60178,7 +70470,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60207,7 +70503,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60236,7 +70536,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60265,7 +70569,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60294,7 +70602,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60323,7 +70635,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60352,7 +70668,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -60381,7 +70701,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -60415,7 +70739,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -60449,7 +70777,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -60483,7 +70815,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -60517,7 +70853,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -60551,7 +70891,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	float
@@ -60585,7 +70929,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -60619,7 +70967,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -60653,7 +71005,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -60687,7 +71043,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -60721,7 +71081,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -60755,7 +71119,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -60789,7 +71157,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -60823,7 +71195,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -60857,7 +71233,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -60891,7 +71271,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -60925,7 +71309,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -60959,7 +71347,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec3f
@@ -60993,7 +71385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -61027,7 +71423,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -61061,7 +71461,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -61095,7 +71499,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -61129,7 +71537,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -61163,7 +71575,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -61197,7 +71613,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -61231,7 +71651,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -61265,7 +71689,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -61299,7 +71727,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -61333,7 +71765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -61367,7 +71803,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -61401,7 +71841,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61435,7 +71879,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61469,7 +71917,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61503,7 +71955,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61537,7 +71993,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61571,7 +72031,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61605,7 +72069,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61639,7 +72107,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61673,7 +72145,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	float
@@ -61707,7 +72183,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -61741,7 +72221,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -61775,7 +72259,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -61809,7 +72297,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -61843,7 +72335,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -61877,7 +72373,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -61911,7 +72411,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -61945,7 +72449,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -61979,7 +72487,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -62013,7 +72525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62047,7 +72563,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62081,7 +72601,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62115,7 +72639,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62149,7 +72677,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62183,7 +72715,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62217,7 +72753,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62251,7 +72791,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62285,7 +72829,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec3f
@@ -62319,7 +72867,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62353,7 +72905,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62387,7 +72943,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62421,7 +72981,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62455,7 +73019,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62489,7 +73057,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62523,7 +73095,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62557,7 +73133,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62591,7 +73171,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -62625,7 +73209,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62659,7 +73247,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62693,7 +73285,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62727,7 +73323,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62761,7 +73361,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62795,7 +73399,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62829,7 +73437,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62863,7 +73475,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62897,7 +73513,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -62931,7 +73551,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -62965,7 +73589,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -62999,7 +73627,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -63033,7 +73665,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -63067,7 +73703,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -63101,7 +73741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -63135,7 +73779,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -63169,7 +73817,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -63203,7 +73855,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	float
@@ -63237,7 +73893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63271,7 +73931,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63305,7 +73969,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63339,7 +74007,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63373,7 +74045,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63407,7 +74083,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63441,7 +74121,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63475,7 +74159,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63509,7 +74197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -63543,7 +74235,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63577,7 +74273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63611,7 +74311,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63645,7 +74349,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63679,7 +74387,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63713,7 +74425,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63747,7 +74463,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63781,7 +74501,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63815,7 +74539,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec3f
@@ -63849,7 +74577,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -63883,7 +74615,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -63917,7 +74653,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -63951,7 +74691,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -63985,7 +74729,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -64019,7 +74767,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -64053,7 +74805,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -64087,7 +74843,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -64121,7 +74881,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D, Array>
 	*@param[in] P
 	*	vec2f
@@ -64155,7 +74919,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64189,7 +74957,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64223,7 +74995,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64257,7 +75033,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64291,7 +75071,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64325,7 +75109,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64359,7 +75147,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64393,7 +75185,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64427,7 +75223,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -64461,7 +75261,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -64490,7 +75294,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -64519,7 +75327,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -64548,7 +75360,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -64577,7 +75393,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -64606,7 +75426,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -64635,7 +75459,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -64664,7 +75492,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -64693,7 +75525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -64722,7 +75558,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -64751,7 +75591,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -64780,7 +75624,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -64809,7 +75657,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -64838,7 +75690,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -64867,7 +75723,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -64896,7 +75756,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -64925,7 +75789,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -64954,7 +75822,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -64983,7 +75855,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -65012,7 +75888,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -65041,7 +75921,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -65070,7 +75954,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -65099,7 +75987,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -65128,7 +76020,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -65157,7 +76053,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -65186,7 +76086,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -65215,7 +76119,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -65244,7 +76152,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -65273,7 +76185,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -65302,7 +76218,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -65331,7 +76251,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65360,7 +76284,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65389,7 +76317,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65418,7 +76350,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65447,7 +76383,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65476,7 +76416,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65505,7 +76449,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65534,7 +76482,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65563,7 +76515,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -65592,7 +76548,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65621,7 +76581,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65650,7 +76614,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65679,7 +76647,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65708,7 +76680,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65737,7 +76713,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65766,7 +76746,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65795,7 +76779,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65824,7 +76812,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -65853,7 +76845,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -65882,7 +76878,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -65911,7 +76911,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -65940,7 +76944,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -65969,7 +76977,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -65998,7 +77010,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -66027,7 +77043,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -66056,7 +77076,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -66085,7 +77109,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -66114,7 +77142,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66143,7 +77175,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66172,7 +77208,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66201,7 +77241,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66230,7 +77274,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66259,7 +77307,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66288,7 +77340,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66317,7 +77373,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66346,7 +77406,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -66375,7 +77439,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66404,7 +77472,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66433,7 +77505,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66462,7 +77538,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66491,7 +77571,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66520,7 +77604,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66549,7 +77637,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66578,7 +77670,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66607,7 +77703,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -66636,7 +77736,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66665,7 +77769,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66694,7 +77802,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66723,7 +77835,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66752,7 +77868,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66781,7 +77901,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66810,7 +77934,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66839,7 +77967,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66868,7 +78000,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -66897,7 +78033,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -66926,7 +78066,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -66955,7 +78099,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -66984,7 +78132,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -67013,7 +78165,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -67042,7 +78198,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -67071,7 +78231,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -67100,7 +78264,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -67129,7 +78297,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -67158,7 +78330,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67187,7 +78363,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67216,7 +78396,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67245,7 +78429,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67274,7 +78462,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67303,7 +78495,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67332,7 +78528,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67361,7 +78561,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67390,7 +78594,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -67419,7 +78627,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67448,7 +78660,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67477,7 +78693,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67506,7 +78726,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67535,7 +78759,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67564,7 +78792,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67593,7 +78825,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67622,7 +78858,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67651,7 +78891,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -67680,7 +78924,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67709,7 +78957,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67738,7 +78990,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67767,7 +79023,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67796,7 +79056,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67825,7 +79089,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67854,7 +79122,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67883,7 +79155,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67912,7 +79188,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -67941,7 +79221,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -67975,7 +79259,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -68009,7 +79297,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -68043,7 +79335,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -68077,7 +79373,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -68111,7 +79411,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec2f
@@ -68145,7 +79449,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -68179,7 +79487,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -68213,7 +79525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -68247,7 +79563,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -68281,7 +79601,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -68315,7 +79639,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D>
 	*@param[in] P
 	*	vec4f
@@ -68349,7 +79677,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -68383,7 +79715,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -68417,7 +79753,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -68451,7 +79791,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -68485,7 +79829,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -68519,7 +79867,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec3f
@@ -68553,7 +79905,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -68587,7 +79943,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -68621,7 +79981,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -68655,7 +80019,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -68689,7 +80057,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -68723,7 +80095,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec4f
@@ -68757,7 +80133,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -68791,7 +80171,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -68825,7 +80209,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -68859,7 +80247,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -68893,7 +80285,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -68927,7 +80323,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 3D>
 	*@param[in] P
 	*	vec4f
@@ -68961,7 +80361,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -68995,7 +80399,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -69029,7 +80437,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -69063,7 +80475,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -69097,7 +80513,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -69131,7 +80551,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -69165,7 +80589,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -69199,7 +80627,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -69233,7 +80665,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec2f
@@ -69267,7 +80703,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69301,7 +80741,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69335,7 +80779,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69369,7 +80817,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69403,7 +80855,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69437,7 +80893,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69471,7 +80931,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69505,7 +80969,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69539,7 +81007,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 1D>
 	*@param[in] P
 	*	vec4f
@@ -69573,7 +81045,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69607,7 +81083,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69641,7 +81121,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69675,7 +81159,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69709,7 +81197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69743,7 +81235,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69777,7 +81273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69811,7 +81311,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69845,7 +81349,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec3f
@@ -69879,7 +81387,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -69913,7 +81425,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -69947,7 +81463,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -69981,7 +81501,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -70015,7 +81539,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -70049,7 +81577,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -70083,7 +81615,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -70117,7 +81653,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -70151,7 +81691,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec4f
@@ -70185,7 +81729,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70219,7 +81767,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70253,7 +81805,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70287,7 +81843,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70321,7 +81881,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70355,7 +81919,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70389,7 +81957,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70423,7 +81995,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70457,7 +82033,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 3D>
 	*@param[in] P
 	*	vec4f
@@ -70491,7 +82071,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70525,7 +82109,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70559,7 +82147,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70593,7 +82185,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70627,7 +82223,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70661,7 +82261,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70695,7 +82299,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70729,7 +82337,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70763,7 +82375,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec2f
@@ -70797,7 +82413,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -70831,7 +82451,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -70865,7 +82489,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -70899,7 +82527,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -70933,7 +82565,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -70967,7 +82603,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -71001,7 +82641,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -71035,7 +82679,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -71069,7 +82717,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 1D>
 	*@param[in] P
 	*	vec4f
@@ -71103,7 +82755,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71137,7 +82793,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71171,7 +82831,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71205,7 +82869,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71239,7 +82907,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71273,7 +82945,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71307,7 +82983,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71341,7 +83021,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71375,7 +83059,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec3f
@@ -71409,7 +83097,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71443,7 +83135,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71477,7 +83173,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71511,7 +83211,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71545,7 +83249,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71579,7 +83287,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71613,7 +83325,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71647,7 +83363,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71681,7 +83401,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec4f
@@ -71715,7 +83439,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -71749,7 +83477,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -71783,7 +83515,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -71817,7 +83553,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -71851,7 +83591,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -71885,7 +83629,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -71919,7 +83667,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -71953,7 +83705,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -71987,7 +83743,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 3D>
 	*@param[in] P
 	*	vec4f
@@ -72023,7 +83783,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -72047,7 +83811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -72071,7 +83839,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -72100,7 +83872,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -72129,7 +83905,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72153,7 +83933,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72177,7 +83961,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72206,7 +83994,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72235,7 +84027,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72259,7 +84055,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72283,7 +84083,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72312,7 +84116,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72341,7 +84149,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72365,7 +84177,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72389,7 +84205,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72418,7 +84238,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72447,7 +84271,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72471,7 +84299,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72495,7 +84327,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] P
 	*	vec4f
@@ -72519,7 +84355,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] P
 	*	vec4f
@@ -72543,7 +84383,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72567,7 +84411,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72591,7 +84439,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72620,7 +84472,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72649,7 +84505,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72673,7 +84533,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72697,7 +84561,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72726,7 +84594,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72755,7 +84627,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -72784,7 +84660,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -72813,7 +84693,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72842,7 +84726,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72871,7 +84759,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72900,7 +84792,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -72929,7 +84825,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72958,7 +84858,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -72987,7 +84891,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -73016,7 +84924,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -73045,7 +84957,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] P
 	*	vec4f
@@ -73074,7 +84990,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] P
 	*	vec4f
@@ -73103,7 +85023,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -73132,7 +85056,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -73161,7 +85089,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -73195,7 +85127,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -73229,7 +85165,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73258,7 +85198,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73287,7 +85231,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73321,7 +85269,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73355,7 +85307,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73384,7 +85340,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73413,7 +85373,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -73442,7 +85406,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -73471,7 +85439,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73500,7 +85472,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73529,7 +85505,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73563,7 +85543,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73597,7 +85581,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -73626,7 +85614,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -73655,7 +85647,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -73689,7 +85685,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -73723,7 +85723,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -73757,7 +85761,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -73791,7 +85799,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73825,7 +85837,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73859,7 +85875,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73893,7 +85913,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73927,7 +85951,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73956,7 +85984,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -73985,7 +86017,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74014,7 +86050,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74043,7 +86083,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74077,7 +86121,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74111,7 +86159,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74145,7 +86197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74179,7 +86235,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -74213,7 +86273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -74247,7 +86311,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74281,7 +86349,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74315,7 +86387,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74349,7 +86425,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74383,7 +86463,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -74422,7 +86506,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	float
@@ -74461,7 +86549,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74500,7 +86592,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74539,7 +86635,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74578,7 +86678,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Array, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74617,7 +86721,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74656,7 +86764,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74695,7 +86807,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74729,7 +86845,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74763,7 +86883,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74797,7 +86921,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74831,7 +86959,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74870,7 +87002,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 1D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -74909,7 +87045,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74948,7 +87088,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -74989,7 +87133,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75013,7 +87161,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75037,7 +87189,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75061,7 +87217,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75085,7 +87245,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75109,7 +87273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75133,7 +87301,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75157,7 +87329,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75181,7 +87357,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75205,7 +87385,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75229,7 +87413,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75253,7 +87441,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75277,7 +87469,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -75301,7 +87497,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -75325,7 +87525,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -75349,7 +87553,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -75373,7 +87581,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -75397,7 +87609,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube>
 	*@param[in] P
 	*	vec3f
@@ -75421,7 +87637,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -75445,7 +87665,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -75469,7 +87693,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -75493,7 +87721,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -75517,7 +87749,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -75541,7 +87777,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -75565,7 +87805,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75589,7 +87833,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75613,7 +87861,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75637,7 +87889,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75661,7 +87917,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75685,7 +87945,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75709,7 +87973,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75733,7 +88001,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75757,7 +88029,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -75781,7 +88057,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75805,7 +88085,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75829,7 +88113,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75853,7 +88141,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75877,7 +88169,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75901,7 +88197,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75925,7 +88225,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75949,7 +88253,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75973,7 +88281,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -75997,7 +88309,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76021,7 +88337,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76045,7 +88365,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76069,7 +88393,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76093,7 +88421,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76117,7 +88449,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76141,7 +88477,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76165,7 +88505,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76189,7 +88533,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76213,7 +88561,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76237,7 +88589,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76261,7 +88617,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76285,7 +88645,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76309,7 +88673,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76333,7 +88701,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76357,7 +88729,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76381,7 +88757,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76405,7 +88785,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -76429,7 +88813,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76453,7 +88841,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76477,7 +88869,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76501,7 +88897,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76525,7 +88925,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76549,7 +88953,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76573,7 +88981,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76597,7 +89009,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76621,7 +89037,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -76645,7 +89065,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76669,7 +89093,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76693,7 +89121,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76717,7 +89149,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76741,7 +89177,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76765,7 +89205,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76789,7 +89233,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76813,7 +89261,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76837,7 +89289,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -76861,7 +89317,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76885,7 +89345,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76909,7 +89373,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76933,7 +89401,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76957,7 +89429,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -76981,7 +89457,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -77005,7 +89485,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -77029,7 +89513,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -77053,7 +89541,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube>
 	*@param[in] P
 	*	vec3f
@@ -77077,7 +89569,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77101,7 +89597,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77125,7 +89625,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77149,7 +89653,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77173,7 +89681,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77197,7 +89709,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77221,7 +89737,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77245,7 +89765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77269,7 +89793,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, Cube, Array>
 	*@param[in] P
 	*	vec4f
@@ -77293,7 +89821,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77322,7 +89854,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77351,7 +89887,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77380,7 +89920,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77409,7 +89953,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77438,7 +89986,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77467,7 +90019,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77496,7 +90052,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77525,7 +90085,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77554,7 +90118,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77583,7 +90151,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77612,7 +90184,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77641,7 +90217,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77670,7 +90250,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77699,7 +90283,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77728,7 +90316,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77757,7 +90349,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77786,7 +90382,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77815,7 +90415,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77844,7 +90448,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77873,7 +90481,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -77902,7 +90514,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77931,7 +90547,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77960,7 +90580,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -77989,7 +90613,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78018,7 +90646,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78047,7 +90679,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78076,7 +90712,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78105,7 +90745,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78134,7 +90778,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78163,7 +90811,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78192,7 +90844,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78221,7 +90877,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78250,7 +90910,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78279,7 +90943,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78308,7 +90976,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78337,7 +91009,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78366,7 +91042,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78395,7 +91075,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78424,7 +91108,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78453,7 +91141,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78482,7 +91174,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78511,7 +91207,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78540,7 +91240,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78569,7 +91273,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78598,7 +91306,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78627,7 +91339,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78656,7 +91372,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78685,7 +91405,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78715,7 +91439,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78745,7 +91473,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78775,7 +91507,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78805,7 +91541,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78835,7 +91575,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D>
 	*@param[in] P
 	*	vec2f
@@ -78865,7 +91609,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78895,7 +91643,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78925,7 +91677,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78955,7 +91711,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -78985,7 +91745,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79015,7 +91779,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79045,7 +91813,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79075,7 +91847,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79105,7 +91881,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79135,7 +91915,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79165,7 +91949,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79195,7 +91983,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79225,7 +92017,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79255,7 +92051,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79285,7 +92085,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79315,7 +92119,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79345,7 +92153,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79375,7 +92187,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79405,7 +92221,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79435,7 +92255,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79465,7 +92289,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79495,7 +92323,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79525,7 +92357,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79555,7 +92391,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Int, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79585,7 +92425,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79615,7 +92459,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79645,7 +92493,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79675,7 +92527,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79705,7 +92561,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79735,7 +92595,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79765,7 +92629,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79795,7 +92663,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79825,7 +92697,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D>
 	*@param[in] P
 	*	vec2f
@@ -79855,7 +92731,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79885,7 +92765,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79915,7 +92799,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79945,7 +92833,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -79975,7 +92867,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -80005,7 +92901,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -80035,7 +92935,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -80065,7 +92969,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -80095,7 +93003,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<UInt, 2D, Array>
 	*@param[in] P
 	*	vec3f
@@ -80127,7 +93039,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -80151,7 +93067,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -80175,7 +93095,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -80199,7 +93123,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -80223,7 +93151,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -80247,7 +93179,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -80271,7 +93207,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] P
 	*	vec4f
@@ -80295,7 +93235,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, Cube, Array, Shadow>
 	*@param[in] P
 	*	vec4f
@@ -80319,7 +93263,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -80348,7 +93296,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -80377,7 +93329,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -80406,7 +93362,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -80435,7 +93395,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -80465,7 +93429,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Shadow>
 	*@param[in] P
 	*	vec2f
@@ -80495,7 +93463,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f
@@ -80525,7 +93497,11 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
-	*@param image
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
+	*@param texture
 	*	CombinedImage<Float, 2D, Array, Shadow>
 	*@param[in] P
 	*	vec3f

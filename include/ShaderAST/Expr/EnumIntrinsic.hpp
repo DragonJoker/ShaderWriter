@@ -10,9 +10,13 @@ This file is generated, don't modify it!
 
 namespace ast::expr
 {
+	/**
+	*\brief
+	*	The Intrinsic values, generated from Intrinsic.enum.
+	*/
 	enum class Intrinsic: uint32_t
 	{
-		eUndefined,
+		eUndefined,//!< Undefined value.
 	// Angle and Trigonometry Functions
 		eDegrees1,
 		eDegrees2,
@@ -1429,8 +1433,8 @@ namespace ast::expr
 		eEndInvocationInterlock,
 
 	// Boundaries,
-		eCount,
-		eInvalid = ~( 0u ),
+		eCount,//!< Number of values.
+		eInvalid = ~( 0u ),//!< Invalid value.
 	};
 }
 

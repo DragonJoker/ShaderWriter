@@ -12,13 +12,31 @@ See LICENSE file in root folder
 
 namespace ast::type
 {
+	/**
+	*\brief
+	*	Image type (Kind::eImage), described by an ImageConfiguration.
+	*/
 	class Image
 		: public Type
 	{
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] typesCache
+		*	The types cache owning this type.
+		*\param[in] config
+		*	The image configuration.
+		*/
 		SDAST_API Image( TypesCache & typesCache
 			, ImageConfiguration config );
 
+		/**
+		*\brief
+		*	Retrieves the image configuration.
+		*\return
+		*	The configuration.
+		*/
 		ImageConfiguration const & getConfig()const
 		{
 			return m_config;

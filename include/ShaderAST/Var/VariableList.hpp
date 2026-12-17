@@ -9,6 +9,10 @@ See LICENSE file in root folder
 
 namespace ast::var
 {
+	/**
+	*\brief
+	*	A list of variables.
+	*/
 	using VariableList = std::vector< VariablePtr >;
 }
 

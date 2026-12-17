@@ -11,9 +11,13 @@ def printHeader( outs, match ):
 	outs.write( "\n" )
 	outs.write( "namespace ast::expr\n" )
 	outs.write( "{\n" )
+	outs.write( "\t/**\n" )
+	outs.write( "\t*\\brief\n" )
+	outs.write( "\t*\tThe " + enumName + " values, generated from " + enumName + ".enum.\n" )
+	outs.write( "\t*/\n" )
 	outs.write( "\tenum class " + enumName + ": uint32_t\n" )
 	outs.write( "\t{\n" )
-	outs.write( "\t\teUndefined,\n" )
+	outs.write( "\t\teUndefined,//!< Undefined value.\n" )
 	return enumName
 
 def computeName( name ):
@@ -51,8 +55,8 @@ def printValue( outs, enumName, match ):
 def printFooter( outs ):
 	outs.write( "\n" )
 	outs.write( "\t// Boundaries,\n" )
-	outs.write( "\t\teCount,\n" )
-	outs.write( "\t\teInvalid = ~( 0u ),\n" )
+	outs.write( "\t\teCount,//!< Number of values.\n" )
+	outs.write( "\t\teInvalid = ~( 0u ),//!< Invalid value.\n" )
 	outs.write( "\t};\n" )
 	outs.write( "}\n" )
 	outs.write( "\n" )

@@ -9,15 +9,39 @@ See LICENSE file in root folder
 
 namespace ast::stmt
 {
+	/**
+	*\brief
+	*	Variable declaration statement.
+	*/
 	class VariableDecl
 		: public Stmt
 	{
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] stmtCache
+		*	The statement cache that owns this statement.
+		*\param[in] variable
+		*	The declared variable.
+		*/
 		SDAST_API explicit VariableDecl( StmtCache & stmtCache
 			, var::VariablePtr variable );
 
+		/**
+		*\brief
+		*	Dispatches this statement to the matching function of the visitor.
+		*\param[in] vis
+		*	The visitor.
+		*/
 		SDAST_API void accept( VisitorPtr vis )const override;
 
+		/**
+		*\brief
+		*	Retrieves the declared variable.
+		*\return
+		*	The variable.
+		*/
 		inline var::VariablePtr getVariable()const
 		{
 			return m_variable;

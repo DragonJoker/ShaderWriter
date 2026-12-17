@@ -10,6 +10,10 @@ See LICENSE file in root folder
 namespace ast::stmt
 {
 	class If;
+	/**
+	*\brief
+	*	Else block of an If statement, created through If::createElse().
+	*/
 	class Else
 		: public Compound
 	{
@@ -20,6 +24,12 @@ namespace ast::stmt
 		SDAST_API explicit Else( StmtCache & stmtCache );
 
 	public:
+		/**
+		*\brief
+		*	Dispatches this statement to the matching function of the visitor.
+		*\param[in] vis
+		*	The visitor.
+		*/
 		SDAST_API void accept( VisitorPtr vis )const override;
 	};
 }

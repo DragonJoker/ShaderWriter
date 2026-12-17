@@ -6,12 +6,12 @@ See LICENSE file in root folder
 namespace sdw
 {
 	/**
-	*name
+	*\name
 	*	Fragment Shader.
 	*/
 	/**@{*/
 	/**
-	*name
+	*\name
 	*	Entry point declaration.
 	*/
 	/**@{*/
@@ -51,7 +51,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Blend Output declaration.
 	*/
 	/**@{*/

@@ -7,7 +7,7 @@ namespace sdw
 {
 #pragma region Input declaration
 	/**
-	*name
+	*\name
 	*	Input declaration.
 	*/
 	/**@{*/
@@ -230,7 +230,7 @@ namespace sdw
 #pragma endregion
 #pragma region Output declaration
 	/**
-	*name
+	*\name
 	*	Output declaration.
 	*/
 	/**@{*/

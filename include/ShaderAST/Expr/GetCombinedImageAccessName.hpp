@@ -18,6 +18,16 @@ This file is generated, don't modify it!
 
 namespace ast::expr
 {
+	/**
+	*\brief
+	*	Retrieves the name of the given CombinedImageAccess value.
+	*\param[in] value
+	*	The value.
+	*\return
+	*	The value's name, without its 'e' prefix.
+	*\throw Exception
+	*	If the value is not supported.
+	*/
 	inline std::string getName( CombinedImageAccess value )
 	{
 		std::string result;

@@ -9,16 +9,30 @@ See LICENSE file in root folder
 
 namespace ast::expr
 {
+	/**
+	*\brief
+	*	Describes a vector swizzle, of one to four components.
+	*/
 	struct SwizzleKind
 	{
+		/**
+		*\brief
+		*	The swizzle values.
+		*\remarks
+		*	Each component is encoded in a 4 bits nibble, the first component being in the highest nibble,
+		*	and each nibble holding one bit per source component (0x1 for x, 0x2 for y, 0x4 for z, 0x8 for w).
+		*	The values are given as component indices (\p e0 to \p e3333), then as aliases using the
+		*	\p xyzw (\p ex to \p ewwww), \p rgba (\p er to \p eaaaa) and \p stpq (\p es to \p eqqqq) naming.
+		*	The last values are masks and shifts used to extract the components.
+		*/
 		enum Value
 			: uint16_t
 		{
-			eUndefined = 0u,
-			e0 = ( 0x01 << 12 ),
-			e1 = ( 0x01 << 13 ),
-			e2 = ( 0x01 << 14 ),
-			e3 = ( 0x01 << 15 ),
+			eUndefined = 0u, //!< No swizzle.
+			e0 = ( 0x01 << 12 ), //!< First source component (x).
+			e1 = ( 0x01 << 13 ), //!< Second source component (y).
+			e2 = ( 0x01 << 14 ), //!< Third source component (z).
+			e3 = ( 0x01 << 15 ), //!< Fourth source component (w).
 			e00 = ( e0 >> 0 ) | ( e0 >> 4 ),
 			e01 = ( e0 >> 0 ) | ( e1 >> 4 ),
 			e02 = ( e0 >> 0 ) | ( e2 >> 4 ),
@@ -1375,51 +1389,163 @@ namespace ast::expr
 			eqqqt = e3331,
 			eqqqp = e3332,
 			eqqqq = e3333,
-			eMaskOneComponent = 0xF000,
-			eMaskTwoComponents = 0xFF00,
-			eMaskThreeComponents = 0xFFF0,
-			eMaskFourComponents = 0xFFFF,
-			eMaskFirstComponent = 0xF000,
-			eMaskSecondComponent = 0x0F00,
-			eMaskThirdComponent = 0x00F0,
-			eMaskFourthComponent = 0x000F,
-			eShiftFourthComponentToFirst = 12u,
-			eShiftThirdComponentToFirst = 8u,
-			eShiftSecondComponentToFirst = 4u,
+			eMaskOneComponent = 0xF000, //!< Mask of the bits used by a one component swizzle.
+			eMaskTwoComponents = 0xFF00, //!< Mask of the bits used by a two components swizzle.
+			eMaskThreeComponents = 0xFFF0, //!< Mask of the bits used by a three components swizzle.
+			eMaskFourComponents = 0xFFFF, //!< Mask of the bits used by a four components swizzle.
+			eMaskFirstComponent = 0xF000, //!< Mask of the first component bits.
+			eMaskSecondComponent = 0x0F00, //!< Mask of the second component bits.
+			eMaskThirdComponent = 0x00F0, //!< Mask of the third component bits.
+			eMaskFourthComponent = 0x000F, //!< Mask of the fourth component bits.
+			eShiftFourthComponentToFirst = 12u, //!< Shift moving the fourth component bits to the first component position.
+			eShiftThirdComponentToFirst = 8u, //!< Shift moving the third component bits to the first component position.
+			eShiftSecondComponentToFirst = 4u, //!< Shift moving the second component bits to the first component position.
 		};
 
+		/**
+		*\brief
+		*	Constructor (asserts that \p value is undefined or a valid swizzle).
+		*\param[in] value
+		*	The swizzle value.
+		*/
 		SDAST_API explicit SwizzleKind( Value value = eUndefined );
 
+		/**
+		*\brief
+		*	Creates a single component swizzle.
+		*\param[in] offset
+		*	The component index, in [0, 3].
+		*\return
+		*	The swizzle.
+		*/
 		SDAST_API static SwizzleKind fromOffset( uint32_t offset );
 
+		/**
+		*\brief
+		*	Retrieves the number of components of the swizzle.
+		*\return
+		*	The components count, in [1, 4].
+		*/
 		SDAST_API uint32_t getComponentsCount()const;
+		/**
+		*\brief
+		*	Tells if the swizzle has one component.
+		*\return
+		*	\p true if getComponentsCount() is 1.
+		*/
 		SDAST_API bool isOneComponent()const;
+		/**
+		*\brief
+		*	Tells if the swizzle has two components.
+		*\return
+		*	\p true if getComponentsCount() is 2.
+		*/
 		SDAST_API bool isTwoComponents()const;
+		/**
+		*\brief
+		*	Tells if the swizzle has three components.
+		*\return
+		*	\p true if getComponentsCount() is 3.
+		*/
 		SDAST_API bool isThreeComponents()const;
+		/**
+		*\brief
+		*	Tells if the swizzle has four components.
+		*\return
+		*	\p true if getComponentsCount() is 4.
+		*/
 		SDAST_API bool isFourComponents()const;
 
+		/**
+		*\brief
+		*	Retrieves the first component.
+		*\return
+		*	The first component, as a single component value (e0 to e3).
+		*/
 		SDAST_API Value getFirstValue()const;
+		/**
+		*\brief
+		*	Retrieves the second component (asserts the swizzle has at least two components).
+		*\return
+		*	The second component, as a single component value (e0 to e3).
+		*/
 		SDAST_API Value getSecondValue()const;
+		/**
+		*\brief
+		*	Retrieves the third component (asserts the swizzle has at least three components).
+		*\return
+		*	The third component, as a single component value (e0 to e3).
+		*/
 		SDAST_API Value getThirdValue()const;
+		/**
+		*\brief
+		*	Retrieves the fourth component (asserts the swizzle has four components).
+		*\return
+		*	The fourth component, as a single component value (e0 to e3).
+		*/
 		SDAST_API Value getFourthValue()const;
 
+		/**
+		*\brief
+		*	Retrieves the component index of a single component swizzle (asserts the swizzle has one component).
+		*\return
+		*	The component index, in [0, 3].
+		*/
 		SDAST_API uint32_t toIndex()const;
 
+		/**
+		*\brief
+		*	Retrieves a component of the swizzle (asserts \p index is lower than the components count).
+		*\param[in] index
+		*	The component index in the swizzle.
+		*\return
+		*	The component, as a single component swizzle.
+		*/
 		SDAST_API SwizzleKind operator[]( uint32_t index )const;
 
+		/**
+		*\brief
+		*	Combines the bits of another swizzle into this one (asserts the result is valid).
+		*\param[in] rhs
+		*	The other swizzle.
+		*\return
+		*	A reference to this swizzle.
+		*/
 		SDAST_API SwizzleKind & operator|=( SwizzleKind const & rhs );
 
+		/**
+		*\brief
+		*	Assignment from a swizzle value.
+		*\param[in] rhs
+		*	The swizzle value.
+		*\return
+		*	A reference to this swizzle.
+		*/
 		SwizzleKind & operator=( Value const & rhs )noexcept
 		{
 			m_value = rhs;
 			return *this;
 		}
 
+		/**
+		*\brief
+		*	Equality comparison with a swizzle value.
+		*\param[in] rhs
+		*	The swizzle value.
+		*\return
+		*	\p true if the values are equal.
+		*/
 		bool operator==( Value const & rhs )const noexcept
 		{
 			return m_value == rhs;
 		}
 
+		/**
+		*\brief
+		*	Retrieves the swizzle value.
+		*\return
+		*	The swizzle value.
+		*/
 		Value getValue()const noexcept
 		{
 			return m_value;
@@ -1470,6 +1596,14 @@ namespace ast::expr
 		Value m_value;
 	};
 
+	/**
+	*\brief
+	*	Retrieves the name of a swizzle, using the \p xyzw naming (for example \p "xy").
+	*\param[in] kind
+	*	The swizzle.
+	*\return
+	*	The swizzle name.
+	*/
 	SDAST_API std::string getName( SwizzleKind kind );
 }
 

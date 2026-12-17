@@ -8,12 +8,12 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	Task Shader.
 	*/
 	/**@{*/
 	/**
-	*name
+	*\name
 	*	Entry point declaration.
 	*/
 	/**@{*/
@@ -55,7 +55,7 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	Mesh Shader.
 	*/
 	/**@{*/
@@ -90,7 +90,7 @@ namespace sdw
 		( void )implementFunction< Void >( "mainMesh"
 			, getEntryPointFlags( ast::EntryPoint::eMeshNV ) | uint32_t( ast::stmt::FunctionFlag::eMeshEntryPointNV )
 			, function
-			, makeInParam( MeshInEXT{ *this, numGroups, 1u, 1u } )
+			, makeInParam( MeshInNV{ *this, numGroups, 1u, 1u } )
 			, makeInParam( std::move( payloadIn ) )
 			, makeOutParam( std::move( verticesOut ) )
 			, makeOutParam( std::move( primitivesOut ) ) );
@@ -160,7 +160,7 @@ namespace sdw
 		( void )implementFunction< Void >( "mainMesh"
 			, getEntryPointFlags( ast::EntryPoint::eMeshNV ) | uint32_t( ast::stmt::FunctionFlag::eMeshEntryPointNV )
 			, function
-			, makeInParam( MeshInEXT{ *this, numGroups, 1u, 1u } )
+			, makeInParam( MeshInNV{ *this, numGroups, 1u, 1u } )
 			, makeInParam( std::move( payloadIn ) )
 			, makeOutParam( std::move( verticesOut ) )
 			, makeOutParam( std::move( primitivesOut ) ) );
@@ -230,7 +230,7 @@ namespace sdw
 		( void )implementFunction< Void >( "mainMesh"
 			, getEntryPointFlags( ast::EntryPoint::eMeshNV ) | uint32_t( ast::stmt::FunctionFlag::eMeshEntryPointNV )
 			, function
-			, makeInParam( MeshInEXT{ *this, numGroups, 1u, 1u } )
+			, makeInParam( MeshInNV{ *this, numGroups, 1u, 1u } )
 			, makeInParam( std::move( payloadIn ) )
 			, makeOutParam( std::move( verticesOut ) )
 			, makeOutParam( std::move( primitivesOut ) ) );

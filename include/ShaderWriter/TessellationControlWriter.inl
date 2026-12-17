@@ -165,7 +165,7 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	Patch routine declaration.
 	*/
 	/**@{*/
@@ -263,7 +263,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Entry point declaration.
 	*/
 	/**@{*/
