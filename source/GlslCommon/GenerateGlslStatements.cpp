@@ -2979,12 +2979,13 @@ namespace glsl
 				{
 					if ( m_config.flipVertY )
 					{
-						preEndText += "gl_Position.y = -gl_Position.y";
+						preEndText += "gl_Position.y = -gl_Position.y;";
 					}
 
 					if ( m_config.fixupClipDepth )
 					{
-						preEndText += "gl_Position.z = (gl_Position.z + gl_Position.w) * 0.5";
+						preEndText += "gl_Position.z = (gl_Position.z + gl_Position.w) * 0.5;";
+
 					}
 				}
 

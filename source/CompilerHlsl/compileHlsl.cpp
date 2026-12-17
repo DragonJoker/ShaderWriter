@@ -262,8 +262,8 @@ namespace hlsl
 		, ast::SpecialisationInfo const & specialisation
 		, HlslConfig const & writerConfig )
 	{
-		ast::stmt::StmtCache compileStmtCache{ shader.getAllocator() };
-		ast::expr::ExprCache compileExprCache{ shader.getAllocator() };
+		ast::stmt::StmtCache compileStmtCache{ allocator };
+		ast::expr::ExprCache compileExprCache{ allocator };
 		auto entryPoints = ast::listEntryPoints( *shader.getStatements() );
 		auto it = std::find_if( entryPoints.begin()
 			, entryPoints.end()

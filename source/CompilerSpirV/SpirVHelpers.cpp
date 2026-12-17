@@ -1630,12 +1630,12 @@ namespace spirv
 			{
 				throw UnsupportedExtensionException{ "SPIR-V specification version (" + hlp::printSpvVersion( spirvConfig.specVersion )
 					+ ") doesn't support [" + extension.name
-					+ "] (required version: " + hlp::printSpvVersion( extension.specVersion ) + ")" };
+					+ "] (required version: " + hlp::printSpvVersion( extension.reqVersion ) + ")" };
 			}
 
 			throw UnsupportedExtensionException{ "SPIR-V specification version (" + hlp::printSpvVersion( spirvConfig.specVersion )
 				+ ") doesn't support extension [" + extension.name
-				+ "] (required version: " + hlp::printSpvVersion( extension.specVersion ) + ")" };
+				+ "] (required version: " + hlp::printSpvVersion( extension.reqVersion ) + ")" };
 		}
 
 		if ( spirvConfig.availableExtensions

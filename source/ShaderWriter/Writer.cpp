@@ -251,7 +251,7 @@ namespace sdw
 	ShaderWriter & ShaderWriter::elseIfStmt( sdw::Boolean const condition
 		, std::function< void() > const & function )
 	{
-		return ifStmt( makeCondition( condition ), function );
+		return elseIfStmt( makeCondition( condition ), function );
 	}
 
 	ShaderWriter & ShaderWriter::elseStmt( std::function< void() > const & function )
