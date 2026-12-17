@@ -383,7 +383,7 @@ namespace sdw
 		, SetT set
 		, bool enabled )
 	{
-		return declSampler< false >( std::move( name, binding, set, enabled ) );
+		return declSampler< false >( std::move( name ), binding, set, enabled );
 	}
 
 	template< bool ComparisonT, typename BindingT, typename SetT >
@@ -2361,7 +2361,7 @@ namespace sdw
 		auto var = registerLocale( std::move( name )
 			, type );
 
-		if ( !enabled )
+		if ( enabled )
 		{
 			addStmt( makeVariableDecl( getStmtCache(), var ) );
 		}
@@ -2620,7 +2620,7 @@ namespace sdw
 			, type
 			, uint64_t( ast::var::Flag::eStatic ) );
 
-		if ( !enabled )
+		if ( enabled )
 		{
 			addGlobalStmt( sdw::makeVariableDecl( getStmtCache(), var ) );
 		}

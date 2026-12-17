@@ -395,7 +395,7 @@ namespace glsl
 			result = getTypeName( static_cast< ast::type::TessellationControlOutput * >( type )->getType() );
 			break;
 		case ast::type::Kind::eTessellationEvaluationInput:
-			result = getTypeName( static_cast< ast::type::TessellationControlOutput * >( type )->getType() );
+			result = getTypeName( static_cast< ast::type::TessellationEvaluationInput * >( type )->getType() );
 			break;
 		case ast::type::Kind::eTaskPayloadNV:
 			result = getTypeName( static_cast< ast::type::TaskPayloadNV * >( type )->getType() );

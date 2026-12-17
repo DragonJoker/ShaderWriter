@@ -1061,7 +1061,7 @@ namespace ast::type
 		, uint32_t mbrIndex )
 	{
 		size_t result = std::hash< TypePtr >{}( type );
-		result = hashCombineT( result, &parent );
+		result = hashCombineT( result, parent );
 		result = hashCombineT( result, mbrIndex );
 		return result;
 	}
@@ -1282,7 +1282,7 @@ namespace ast::type
 			}
 			else if ( type->getRawKind() == type::Kind::eTessellationEvaluationInput )
 			{
-				type = static_cast< type::TessellationControlInput const & >( *type ).getType();
+				type = static_cast< type::TessellationEvaluationInput const & >( *type ).getType();
 			}
 			else if ( type->getRawKind() == type::Kind::eMeshVertexOutput )
 			{

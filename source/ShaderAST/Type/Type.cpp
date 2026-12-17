@@ -676,7 +676,7 @@ namespace ast::type
 
 	bool isHitAttributeType( Kind kind )
 	{
-		return kind == Kind::eRayPayload;
+		return kind == Kind::eHitAttribute;
 	}
 
 	bool isHitAttributeType( Type const & type )

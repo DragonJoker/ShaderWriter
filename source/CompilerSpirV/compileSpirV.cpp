@@ -395,7 +395,7 @@ namespace spirv
 			}
 		}
 
-		for ( auto const & instruction : shaderModule.executionModes )
+		for ( auto const & instruction : shaderModule.decorations )
 		{
 			switch ( instruction->op.getOp() )
 			{
