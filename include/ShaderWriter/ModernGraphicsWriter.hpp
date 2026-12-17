@@ -20,11 +20,11 @@ See LICENSE file in root folder
 namespace sdw
 {
 #if SDW_PreferredMeshShadingExtension == SDW_MeshShadingEXT
-	using ModernGraphicsWriter = ModernGraphicsWriterEXT;
-	static constexpr ast::ShaderStage ModernGraphicsStage = ast::ShaderStage::eModernGraphicsEXT;
+	using ModernGraphicsWriter = ModernGraphicsWriterEXT;	//!< The preferred modern graphics pipeline writer (ModernGraphicsWriterEXT).
+	static constexpr ast::ShaderStage ModernGraphicsStage = ast::ShaderStage::eModernGraphicsEXT;	//!< The preferred modern graphics pipeline shader stage.
 #else
-	using ModernGraphicsWriter = ModernGraphicsWriterNV;
-	static constexpr ast::ShaderStage ModernGraphicsStage = ast::ShaderStage::eModernGraphicsNV;
+	using ModernGraphicsWriter = ModernGraphicsWriterNV;	//!< The preferred modern graphics pipeline writer (ModernGraphicsWriterNV).
+	static constexpr ast::ShaderStage ModernGraphicsStage = ast::ShaderStage::eModernGraphicsNV;	//!< The preferred modern graphics pipeline shader stage.
 #endif
 }
 

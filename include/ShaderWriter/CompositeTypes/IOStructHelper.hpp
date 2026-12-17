@@ -10,6 +10,14 @@ See LICENSE file in root folder
 
 namespace sdw
 {
+	/**
+	*\brief
+	*	Helper to declare shader input/output structures, as a MixedStructHelperT with C memory layout.
+	*\tparam StructT
+	*	The base class providing the declMember/getMember/end functions.
+	*\tparam FieldsT
+	*	The structure fields (IOStructFieldT, IOStructFieldArrayT...).
+	*/
 	template< typename StructT
 		, typename... FieldsT >
 	class IOStructHelperT
@@ -29,6 +37,12 @@ namespace sdw
 		using MyHelper::getFieldByName;
 
 	protected:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] params
+		*	The parameters forwarded to MixedStructHelperT's constructor.
+		*/
 		template< typename ... ParamsT >
 		explicit IOStructHelperT( ParamsT && ... params )
 			: MyHelper{ std::forward< ParamsT >( params )... }

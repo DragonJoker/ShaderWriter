@@ -11,13 +11,31 @@ See LICENSE file in root folder
 
 namespace ast::type
 {
+	/**
+	*\brief
+	*	Sampler type (Kind::eSampler).
+	*/
 	class Sampler
 		: public Type
 	{
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] typesCache
+		*	The types cache owning this type.
+		*\param[in] comparison
+		*	Tells if it is a comparison (depth) sampler.
+		*/
 		SDAST_API Sampler( TypesCache & typesCache
 			, bool comparison );
 
+		/**
+		*\brief
+		*	Tells if it is a comparison sampler.
+		*\return
+		*	\p true for a comparison sampler.
+		*/
 		bool isComparison()const
 		{
 			return m_comparison;

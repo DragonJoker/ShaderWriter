@@ -10,9 +10,13 @@ This file is generated, don't modify it!
 
 namespace ast::expr
 {
+	/**
+	*\brief
+	*	The StorageImageAccess values, generated from StorageImageAccess.enum.
+	*/
 	enum class StorageImageAccess: uint32_t
 	{
-		eUndefined,
+		eUndefined,//!< Undefined value.
 	// Image Query Functions
 		eImageSize1DF,
 		eImageSize2DF,
@@ -298,8 +302,8 @@ namespace ast::expr
 		eImageAtomicCompSwap2DMSArrayI,
 
 	// Boundaries,
-		eCount,
-		eInvalid = ~( 0u ),
+		eCount,//!< Number of values.
+		eInvalid = ~( 0u ),//!< Invalid value.
 	};
 }
 

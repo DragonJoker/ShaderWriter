@@ -143,7 +143,7 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	Entry point declaration.
 	*/
 	/**@{*/
@@ -169,7 +169,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Stream Output declaration.
 	*/
 	/**@{*/

@@ -11,6 +11,17 @@ See LICENSE file in root folder
 
 namespace sdw
 {
+	/**
+	*\brief
+	*	Helper to declare shader input/output structure instances,
+	*	as a MixedStructInstanceHelperT with C memory layout.
+	*\tparam FlagT
+	*	The shader input/output flag.
+	*\tparam StructNameT
+	*	The structure type name.
+	*\tparam FieldsT
+	*	The structure fields.
+	*/
 	template< ast::var::Flag FlagT
 		, StringLiteralT StructNameT
 		, typename... FieldsT >
@@ -26,6 +37,16 @@ namespace sdw
 			, FieldsT... >;
 
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] expr
+		*	The instance expression.
+		*\param[in] enabled
+		*	Tells if the instance is enabled.
+		*/
 		IOStructInstanceHelperT( ShaderWriter & writer
 			, ast::expr::ExprPtr expr
 			, bool enabled = true )

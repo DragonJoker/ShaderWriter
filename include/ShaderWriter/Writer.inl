@@ -17,7 +17,7 @@ namespace sdw
 {
 #pragma region Type registration
 	/**
-	*name
+	*\name
 	*	Type registration
 	*/
 	/**@{*/
@@ -33,7 +33,7 @@ namespace sdw
 #pragma endregion
 #pragma region Functions
 	/**
-	*name
+	*\name
 	*	Functions
 	*/
 	/**@{*/
@@ -126,7 +126,7 @@ namespace sdw
 #pragma endregion
 #pragma region Cast
 	/**
-	*name
+	*\name
 	*	Cast.
 	*/
 	/**@{*/
@@ -206,7 +206,7 @@ namespace sdw
 #pragma endregion
 #pragma region Control statements
 	/**
-	*name
+	*\name
 	*	Control statements.
 	*/
 	/**@{*/
@@ -293,7 +293,7 @@ namespace sdw
 #pragma endregion
 #pragma region Constant declaration
 	/**
-	*name
+	*\name
 	*	Constant declaration.
 	*/
 	/**@{*/
@@ -373,7 +373,7 @@ namespace sdw
 #pragma endregion
 #pragma region Sampler declaration
 	/**
-	*name
+	*\name
 	*	Sampler declaration.
 	*/
 	/**@{*/
@@ -596,7 +596,7 @@ namespace sdw
 #pragma endregion
 #pragma region Sampled Image declaration
 	/**
-	*name
+	*\name
 	*	Sampled Image declaration.
 	*/
 	/**@{*/
@@ -830,7 +830,7 @@ namespace sdw
 #pragma endregion
 #pragma region Combined Sampler and Image declaration
 	/**
-	*name
+	*\name
 	*	Combined Sampler and Image declaration.
 	*/
 	/**@{*/
@@ -1114,7 +1114,7 @@ namespace sdw
 #pragma endregion
 #pragma region Image declaration
 	/**
-	*name
+	*\name
 	*	Image declaration.
 	*/
 	/**@{*/
@@ -1358,7 +1358,7 @@ namespace sdw
 #pragma endregion
 #pragma region Shared variables declaration
 	/**
-	*name
+	*\name
 	*	Shared variables declaration.
 	*/
 	/**@{*/
@@ -1423,7 +1423,7 @@ namespace sdw
 #pragma endregion
 #pragma region Ray tracing variables declaration
 	/**
-	*name
+	*\name
 	*	Ray tracing variables declaration.
 	*/
 	/**@{*/
@@ -1616,7 +1616,7 @@ namespace sdw
 #pragma endregion
 #pragma region Uniform buffer declaration
 	/**
-	*name
+	*\name
 	*	Uniform buffer declaration.
 	*/
 	/**@{*/
@@ -1720,7 +1720,7 @@ namespace sdw
 #pragma endregion
 #pragma region Shader storage buffer declaration
 	/**
-	*name
+	*\name
 	*	Shader storage buffer declaration.
 	*/
 	/**@{*/
@@ -2214,7 +2214,7 @@ namespace sdw
 #pragma endregion
 #pragma region Buffer reference declaration
 	/**
-	*name
+	*\name
 	*	Buffer reference declaration.
 	*/
 	/**@{*/
@@ -2236,7 +2236,7 @@ namespace sdw
 #pragma endregion
 #pragma region Push constants buffer declaration
 	/**
-	*name
+	*\name
 	*	Push constants buffer declaration.
 	*/
 	/**@{*/
@@ -2256,7 +2256,7 @@ namespace sdw
 #pragma endregion
 #pragma region Struct declaration
 	/**
-	*name
+	*\name
 	*	Struct declaration.
 	*/
 	/**@{*/
@@ -2274,7 +2274,7 @@ namespace sdw
 #pragma endregion
 #pragma region Locale declaration
 	/**
-	*name
+	*\name
 	*	Locale declaration.
 	*/
 	/**@{*/
@@ -2529,7 +2529,7 @@ namespace sdw
 #pragma endregion
 #pragma region Global variables declaration
 	/**
-	*name
+	*\name
 	*	Global variables declaration.
 	*/
 	/**@{*/
@@ -2830,7 +2830,7 @@ namespace sdw
 		}
 	}
 	/**
-	*name
+	*\name
 	*	Already declared variable getters.
 	*/
 	/**@{*/

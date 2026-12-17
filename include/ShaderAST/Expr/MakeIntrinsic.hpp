@@ -19,6 +19,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] radians
 	*	float
 	*/
@@ -34,6 +38,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] radians
 	*	vec2f
 	*/
@@ -49,6 +57,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] radians
 	*	vec3f
 	*/
@@ -64,6 +76,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] radians
 	*	vec4f
 	*/
@@ -79,6 +95,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] degrees
 	*	float
 	*/
@@ -94,6 +114,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] degrees
 	*	vec2f
 	*/
@@ -109,6 +133,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] degrees
 	*	vec3f
 	*/
@@ -124,6 +152,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] degrees
 	*	vec4f
 	*/
@@ -139,6 +171,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -154,6 +190,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -169,6 +209,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -184,6 +228,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -199,6 +247,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -214,6 +266,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -229,6 +285,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -244,6 +304,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -259,6 +323,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -274,6 +342,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -289,6 +361,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -304,6 +380,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -319,6 +399,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -334,6 +418,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -349,6 +437,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -364,6 +456,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -379,6 +475,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -394,6 +494,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -409,6 +513,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -424,6 +532,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -439,6 +551,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -454,6 +570,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -469,6 +589,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -484,6 +608,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -499,6 +627,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -514,6 +646,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -529,6 +665,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -544,6 +684,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -559,6 +703,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -574,6 +722,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -589,6 +741,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -604,6 +760,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -619,6 +779,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] y_over_x
 	*	float
 	*/
@@ -634,6 +798,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] y_over_x
 	*	vec2f
 	*/
@@ -649,6 +817,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] y_over_x
 	*	vec3f
 	*/
@@ -664,6 +836,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] y_over_x
 	*	vec4f
 	*/
@@ -679,6 +855,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] y
 	*	float
 	*@param[in] x
@@ -699,6 +879,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] y
 	*	vec2f
 	*@param[in] x
@@ -719,6 +903,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] y
 	*	vec3f
 	*@param[in] x
@@ -739,6 +927,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] y
 	*	vec4f
 	*@param[in] x
@@ -759,6 +951,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -774,6 +970,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -789,6 +989,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -804,6 +1008,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -819,6 +1027,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -834,6 +1046,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -849,6 +1065,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -864,6 +1084,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -879,6 +1103,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -894,6 +1122,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -909,6 +1141,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -924,6 +1160,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -941,6 +1181,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] y
@@ -961,6 +1205,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -981,6 +1229,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -1001,6 +1253,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -1021,6 +1277,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1036,6 +1296,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1051,6 +1315,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1066,6 +1334,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1081,6 +1353,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1096,6 +1372,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1111,6 +1391,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1126,6 +1410,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1141,6 +1429,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1156,6 +1448,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1171,6 +1467,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1186,6 +1486,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1201,6 +1505,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1216,6 +1524,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1231,6 +1543,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1246,6 +1562,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1261,6 +1581,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1276,6 +1600,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1291,6 +1619,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1306,6 +1638,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1321,6 +1657,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -1336,6 +1676,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -1351,6 +1695,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -1366,6 +1714,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -1381,6 +1733,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1396,6 +1752,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1411,6 +1771,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1426,6 +1790,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1441,6 +1809,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -1456,6 +1828,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -1471,6 +1847,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -1486,6 +1866,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -1503,6 +1887,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1518,6 +1906,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1533,6 +1925,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1548,6 +1944,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1563,6 +1963,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	int32
 	*/
@@ -1578,6 +1982,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*/
@@ -1593,6 +2001,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*/
@@ -1608,6 +2020,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*/
@@ -1623,6 +2039,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -1638,6 +2058,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -1653,6 +2077,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -1668,6 +2096,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -1683,6 +2115,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1698,6 +2134,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1713,6 +2153,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1728,6 +2172,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1743,6 +2191,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	int32
 	*/
@@ -1758,6 +2210,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*/
@@ -1773,6 +2229,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*/
@@ -1788,6 +2248,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*/
@@ -1803,6 +2267,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -1818,6 +2286,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -1833,6 +2305,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -1848,6 +2324,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -1863,6 +2343,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1878,6 +2362,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -1893,6 +2381,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -1908,6 +2400,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -1923,6 +2419,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -1938,6 +2438,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -1953,6 +2457,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -1968,6 +2476,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -1983,6 +2495,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -1998,6 +2514,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -2013,6 +2533,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -2028,6 +2552,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -2043,6 +2571,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -2058,6 +2590,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -2073,6 +2609,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -2088,6 +2628,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -2103,6 +2647,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -2118,6 +2666,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -2133,6 +2685,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -2148,6 +2704,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -2163,6 +2723,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -2178,6 +2742,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -2193,6 +2761,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -2208,6 +2780,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -2223,6 +2799,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -2238,6 +2818,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -2253,6 +2837,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -2268,6 +2856,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -2283,6 +2875,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -2298,6 +2894,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -2313,6 +2913,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -2328,6 +2932,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -2343,6 +2951,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -2358,6 +2970,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -2373,6 +2989,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -2388,6 +3008,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -2403,6 +3027,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -2418,6 +3046,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -2433,6 +3065,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -2448,6 +3084,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -2463,6 +3103,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -2478,6 +3122,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -2493,6 +3141,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -2508,6 +3160,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -2523,6 +3179,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -2538,6 +3198,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -2553,6 +3217,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -2568,6 +3236,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -2583,6 +3255,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] y
@@ -2603,6 +3279,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -2623,6 +3303,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -2643,6 +3327,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -2663,6 +3351,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[in] y
@@ -2683,6 +3375,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -2703,6 +3399,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -2723,6 +3423,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -2743,6 +3447,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] i
@@ -2763,6 +3471,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] i
@@ -2783,6 +3495,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] i
@@ -2803,6 +3519,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] i
@@ -2823,6 +3543,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[in] i
@@ -2843,6 +3567,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] i
@@ -2863,6 +3591,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] i
@@ -2883,6 +3615,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] i
@@ -2903,6 +3639,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] y
@@ -2923,6 +3663,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -2943,6 +3687,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -2963,6 +3711,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -2983,6 +3735,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[in] y
@@ -3003,6 +3759,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -3023,6 +3783,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -3043,6 +3807,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -3063,6 +3831,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	int32
 	*@param[in] y
@@ -3083,6 +3855,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -3103,6 +3879,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -3123,6 +3903,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -3143,6 +3927,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	uint32
 	*@param[in] y
@@ -3163,6 +3951,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -3183,6 +3975,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -3203,6 +3999,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -3223,6 +4023,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] y
@@ -3243,6 +4047,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -3263,6 +4071,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -3283,6 +4095,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -3303,6 +4119,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[in] y
@@ -3323,6 +4143,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -3343,6 +4167,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -3363,6 +4191,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -3383,6 +4215,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	int32
 	*@param[in] y
@@ -3403,6 +4239,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -3423,6 +4263,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -3443,6 +4287,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -3463,6 +4311,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	uint32
 	*@param[in] y
@@ -3483,6 +4335,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -3503,6 +4359,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -3523,6 +4383,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -3543,6 +4407,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] minVal
@@ -3568,6 +4436,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] minVal
@@ -3593,6 +4465,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] minVal
@@ -3618,6 +4494,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] minVal
@@ -3643,6 +4523,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[in] minVal
@@ -3668,6 +4552,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] minVal
@@ -3693,6 +4581,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] minVal
@@ -3718,6 +4610,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] minVal
@@ -3743,6 +4639,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	int32
 	*@param[in] minVal
@@ -3768,6 +4668,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] minVal
@@ -3793,6 +4697,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] minVal
@@ -3818,6 +4726,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] minVal
@@ -3843,6 +4755,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	uint32
 	*@param[in] minVal
@@ -3868,6 +4784,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] minVal
@@ -3893,6 +4813,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] minVal
@@ -3918,6 +4842,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] minVal
@@ -3943,6 +4871,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] y
@@ -3968,6 +4900,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -3993,6 +4929,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -4018,6 +4958,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -4043,6 +4987,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[in] y
@@ -4068,6 +5016,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -4093,6 +5045,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -4118,6 +5074,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -4143,6 +5103,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge
 	*	float
 	*@param[in] x
@@ -4163,6 +5127,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge
 	*	vec2f
 	*@param[in] x
@@ -4183,6 +5151,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge
 	*	vec3f
 	*@param[in] x
@@ -4203,6 +5175,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge
 	*	vec4f
 	*@param[in] x
@@ -4223,6 +5199,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge
 	*	double
 	*@param[in] x
@@ -4243,6 +5223,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge
 	*	vec2d
 	*@param[in] x
@@ -4263,6 +5247,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge
 	*	vec3d
 	*@param[in] x
@@ -4283,6 +5271,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge
 	*	vec4d
 	*@param[in] x
@@ -4303,6 +5295,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge0
 	*	float
 	*@param[in] edge1
@@ -4328,6 +5324,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge0
 	*	vec2f
 	*@param[in] edge1
@@ -4353,6 +5353,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge0
 	*	vec3f
 	*@param[in] edge1
@@ -4378,6 +5382,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge0
 	*	vec4f
 	*@param[in] edge1
@@ -4403,6 +5411,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge0
 	*	double
 	*@param[in] edge1
@@ -4428,6 +5440,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge0
 	*	vec2d
 	*@param[in] edge1
@@ -4453,6 +5469,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge0
 	*	vec3d
 	*@param[in] edge1
@@ -4478,6 +5498,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] edge0
 	*	vec4d
 	*@param[in] edge1
@@ -4503,6 +5527,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -4518,6 +5546,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -4533,6 +5565,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -4548,6 +5584,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -4563,6 +5603,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -4578,6 +5622,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -4593,6 +5641,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -4608,6 +5660,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -4623,6 +5679,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -4638,6 +5698,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -4653,6 +5717,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -4668,6 +5736,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -4683,6 +5755,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -4698,6 +5774,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -4713,6 +5793,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -4728,6 +5812,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -4743,6 +5831,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -4758,6 +5850,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -4773,6 +5869,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -4788,6 +5888,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -4803,6 +5907,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -4818,6 +5926,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -4833,6 +5945,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -4848,6 +5964,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -4863,6 +5983,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	int32
 	*/
@@ -4878,6 +6002,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*/
@@ -4893,6 +6021,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*/
@@ -4908,6 +6040,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*/
@@ -4923,6 +6059,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	uint32
 	*/
@@ -4938,6 +6078,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*/
@@ -4953,6 +6097,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*/
@@ -4968,6 +6116,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*/
@@ -4983,6 +6135,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] a
 	*	float
 	*@param[in] b
@@ -5008,6 +6164,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] a
 	*	vec2f
 	*@param[in] b
@@ -5033,6 +6193,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] a
 	*	vec3f
 	*@param[in] b
@@ -5058,6 +6222,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] a
 	*	vec4f
 	*@param[in] b
@@ -5083,6 +6251,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] a
 	*	double
 	*@param[in] b
@@ -5108,6 +6280,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] a
 	*	vec2d
 	*@param[in] b
@@ -5133,6 +6309,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] a
 	*	vec3d
 	*@param[in] b
@@ -5158,6 +6338,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] a
 	*	vec4d
 	*@param[in] b
@@ -5183,6 +6367,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[out] exp
@@ -5203,6 +6391,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[out] exp
@@ -5223,6 +6415,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[out] exp
@@ -5243,6 +6439,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[out] exp
@@ -5263,6 +6463,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[out] exp
@@ -5283,6 +6487,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[out] exp
@@ -5303,6 +6511,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[out] exp
@@ -5323,6 +6535,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[out] exp
@@ -5343,6 +6559,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] exp
@@ -5363,6 +6583,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] exp
@@ -5383,6 +6607,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] exp
@@ -5403,6 +6631,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] exp
@@ -5423,6 +6655,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[in] exp
@@ -5443,6 +6679,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] exp
@@ -5463,6 +6703,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] exp
@@ -5483,6 +6727,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] exp
@@ -5505,6 +6753,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] v
 	*	vec2u32
 	*/
@@ -5520,6 +6772,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] v
 	*	vec2f
 	*/
@@ -5535,6 +6791,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] v
 	*	vec2f
 	*/
@@ -5550,6 +6810,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] v
 	*	vec4f
 	*/
@@ -5565,6 +6829,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] v
 	*	vec2f
 	*/
@@ -5580,6 +6848,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] v
 	*	vec4f
 	*/
@@ -5595,6 +6867,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] d
 	*	double
 	*/
@@ -5610,6 +6886,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] v
 	*	uint32
 	*/
@@ -5625,6 +6905,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	uint32
 	*/
@@ -5640,6 +6924,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	uint32
 	*/
@@ -5655,6 +6943,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	uint32
 	*/
@@ -5670,6 +6962,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	uint32
 	*/
@@ -5687,6 +6983,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -5702,6 +7002,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -5717,6 +7021,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -5732,6 +7040,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -5747,6 +7059,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -5762,6 +7078,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -5777,6 +7097,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -5792,6 +7116,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -5807,6 +7135,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p0
 	*	float
 	*@param[in] p1
@@ -5827,6 +7159,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p0
 	*	vec2f
 	*@param[in] p1
@@ -5847,6 +7183,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p0
 	*	vec3f
 	*@param[in] p1
@@ -5867,6 +7207,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p0
 	*	vec4f
 	*@param[in] p1
@@ -5887,6 +7231,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p0
 	*	double
 	*@param[in] p1
@@ -5907,6 +7255,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p0
 	*	vec2d
 	*@param[in] p1
@@ -5927,6 +7279,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p0
 	*	vec3d
 	*@param[in] p1
@@ -5947,6 +7303,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p0
 	*	vec4d
 	*@param[in] p1
@@ -5967,6 +7327,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*@param[in] y
@@ -5987,6 +7351,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -6007,6 +7375,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -6027,6 +7399,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -6047,6 +7423,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*@param[in] y
@@ -6067,6 +7447,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -6087,6 +7471,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -6107,6 +7495,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -6127,6 +7519,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -6147,6 +7543,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -6167,6 +7567,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -6182,6 +7586,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -6197,6 +7605,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -6212,6 +7624,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -6227,6 +7643,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	double
 	*/
@@ -6242,6 +7662,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*/
@@ -6257,6 +7681,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*/
@@ -6272,6 +7700,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*/
@@ -6287,6 +7719,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] N
 	*	float
 	*@param[in] I
@@ -6312,6 +7748,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] N
 	*	vec2f
 	*@param[in] I
@@ -6337,6 +7777,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] N
 	*	vec3f
 	*@param[in] I
@@ -6362,6 +7806,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] N
 	*	vec4f
 	*@param[in] I
@@ -6387,6 +7835,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] N
 	*	double
 	*@param[in] I
@@ -6412,6 +7864,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] N
 	*	vec2d
 	*@param[in] I
@@ -6437,6 +7893,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] N
 	*	vec3d
 	*@param[in] I
@@ -6462,6 +7922,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] N
 	*	vec4d
 	*@param[in] I
@@ -6487,6 +7951,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	float
 	*@param[in] N
@@ -6507,6 +7975,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec2f
 	*@param[in] N
@@ -6527,6 +7999,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec3f
 	*@param[in] N
@@ -6547,6 +8023,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec4f
 	*@param[in] N
@@ -6567,6 +8047,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	double
 	*@param[in] N
@@ -6587,6 +8071,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec2d
 	*@param[in] N
@@ -6607,6 +8095,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec3d
 	*@param[in] N
@@ -6627,6 +8119,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec4d
 	*@param[in] N
@@ -6647,6 +8143,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	float
 	*@param[in] N
@@ -6672,6 +8172,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec2f
 	*@param[in] N
@@ -6697,6 +8201,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec3f
 	*@param[in] N
@@ -6722,6 +8230,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec4f
 	*@param[in] N
@@ -6747,6 +8259,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	double
 	*@param[in] N
@@ -6772,6 +8288,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec2d
 	*@param[in] N
@@ -6797,6 +8317,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec3d
 	*@param[in] N
@@ -6822,6 +8346,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] I
 	*	vec4d
 	*@param[in] N
@@ -6849,6 +8377,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x2f
 	*@param[in] y
@@ -6869,6 +8401,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x3f
 	*@param[in] y
@@ -6889,6 +8425,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x4f
 	*@param[in] y
@@ -6909,6 +8449,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x2f
 	*@param[in] y
@@ -6929,6 +8473,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x3f
 	*@param[in] y
@@ -6949,6 +8497,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x4f
 	*@param[in] y
@@ -6969,6 +8521,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x2f
 	*@param[in] y
@@ -6989,6 +8545,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x3f
 	*@param[in] y
@@ -7009,6 +8569,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x4f
 	*@param[in] y
@@ -7029,6 +8593,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x2d
 	*@param[in] y
@@ -7049,6 +8617,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x3d
 	*@param[in] y
@@ -7069,6 +8641,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x4d
 	*@param[in] y
@@ -7089,6 +8665,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x2d
 	*@param[in] y
@@ -7109,6 +8689,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x3d
 	*@param[in] y
@@ -7129,6 +8713,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x4d
 	*@param[in] y
@@ -7149,6 +8737,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x2d
 	*@param[in] y
@@ -7169,6 +8761,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x3d
 	*@param[in] y
@@ -7189,6 +8785,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x4d
 	*@param[in] y
@@ -7209,6 +8809,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec2f
 	*@param[in] r
@@ -7229,6 +8833,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec3f
 	*@param[in] r
@@ -7249,6 +8857,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec4f
 	*@param[in] r
@@ -7269,6 +8881,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec3f
 	*@param[in] r
@@ -7289,6 +8905,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec2f
 	*@param[in] r
@@ -7309,6 +8929,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec4f
 	*@param[in] r
@@ -7329,6 +8953,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec2f
 	*@param[in] r
@@ -7349,6 +8977,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec4f
 	*@param[in] r
@@ -7369,6 +9001,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec3f
 	*@param[in] r
@@ -7389,6 +9025,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec2d
 	*@param[in] r
@@ -7409,6 +9049,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec3d
 	*@param[in] r
@@ -7429,6 +9073,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec4d
 	*@param[in] r
@@ -7449,6 +9097,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec3d
 	*@param[in] r
@@ -7469,6 +9121,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec2d
 	*@param[in] r
@@ -7489,6 +9145,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec4d
 	*@param[in] r
@@ -7509,6 +9169,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec2d
 	*@param[in] r
@@ -7529,6 +9193,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec4d
 	*@param[in] r
@@ -7549,6 +9217,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] c
 	*	vec3d
 	*@param[in] r
@@ -7569,6 +9241,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x2f
 	*/
@@ -7584,6 +9260,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x3f
 	*/
@@ -7599,6 +9279,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x4f
 	*/
@@ -7614,6 +9298,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x2f
 	*/
@@ -7629,6 +9317,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x3f
 	*/
@@ -7644,6 +9336,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x4f
 	*/
@@ -7659,6 +9355,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x2f
 	*/
@@ -7674,6 +9374,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x3f
 	*/
@@ -7689,6 +9393,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x4f
 	*/
@@ -7704,6 +9412,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x2d
 	*/
@@ -7719,6 +9431,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x3d
 	*/
@@ -7734,6 +9450,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat2x4d
 	*/
@@ -7749,6 +9469,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x2d
 	*/
@@ -7764,6 +9488,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x3d
 	*/
@@ -7779,6 +9507,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat3x4d
 	*/
@@ -7794,6 +9526,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x2d
 	*/
@@ -7809,6 +9545,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x3d
 	*/
@@ -7824,6 +9564,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	mat4x4d
 	*/
@@ -7839,6 +9583,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat2x2f
 	*/
@@ -7854,6 +9602,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat3x3f
 	*/
@@ -7869,6 +9621,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat4x4f
 	*/
@@ -7884,6 +9640,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat2x2d
 	*/
@@ -7899,6 +9659,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat3x3d
 	*/
@@ -7914,6 +9678,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat4x4d
 	*/
@@ -7929,6 +9697,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat2x2f
 	*/
@@ -7944,6 +9716,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat3x3f
 	*/
@@ -7959,6 +9735,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat4x4f
 	*/
@@ -7974,6 +9754,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat2x2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat2x2d
 	*/
@@ -7989,6 +9773,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat3x3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat3x3d
 	*/
@@ -8004,6 +9792,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] m
 	*	mat4x4d
 	*/
@@ -8021,6 +9813,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -8041,6 +9837,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -8061,6 +9861,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -8081,6 +9885,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -8101,6 +9909,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -8121,6 +9933,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -8141,6 +9957,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -8161,6 +9981,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -8181,6 +10005,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -8201,6 +10029,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -8221,6 +10053,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -8241,6 +10077,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -8261,6 +10101,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -8281,6 +10125,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -8301,6 +10149,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -8321,6 +10173,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -8341,6 +10197,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -8361,6 +10221,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -8381,6 +10245,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -8401,6 +10269,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -8421,6 +10293,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -8441,6 +10317,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -8461,6 +10341,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -8481,6 +10365,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -8501,6 +10389,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -8521,6 +10413,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -8541,6 +10437,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -8561,6 +10461,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -8581,6 +10485,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -8601,6 +10509,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -8621,6 +10533,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -8641,6 +10557,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -8661,6 +10581,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -8681,6 +10605,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -8701,6 +10629,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -8721,6 +10653,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -8741,6 +10677,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -8761,6 +10701,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -8781,6 +10725,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -8801,6 +10749,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -8821,6 +10773,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -8841,6 +10797,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -8861,6 +10821,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -8881,6 +10845,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -8901,6 +10869,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -8921,6 +10893,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -8941,6 +10917,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -8961,6 +10941,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -8981,6 +10965,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -9001,6 +10989,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -9021,6 +11013,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -9041,6 +11037,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -9061,6 +11061,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -9081,6 +11085,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -9101,6 +11109,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -9121,6 +11133,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -9141,6 +11157,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -9161,6 +11181,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -9181,6 +11205,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -9201,6 +11229,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -9221,6 +11253,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*@param[in] y
@@ -9241,6 +11277,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*@param[in] y
@@ -9261,6 +11301,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*@param[in] y
@@ -9281,6 +11325,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2d
 	*@param[in] y
@@ -9301,6 +11349,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3d
 	*@param[in] y
@@ -9321,6 +11373,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4d
 	*@param[in] y
@@ -9341,6 +11397,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -9361,6 +11421,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -9381,6 +11445,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -9401,6 +11469,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -9421,6 +11493,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -9441,6 +11517,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -9461,6 +11541,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2b
 	*/
@@ -9476,6 +11560,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3b
 	*/
@@ -9491,6 +11579,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4b
 	*/
@@ -9506,6 +11598,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2b
 	*/
@@ -9521,6 +11617,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3b
 	*/
@@ -9536,6 +11636,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4b
 	*/
@@ -9551,6 +11655,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2b
 	*/
@@ -9566,6 +11674,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3b
 	*/
@@ -9581,6 +11693,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4b
 	*/
@@ -9598,6 +11714,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	uint32
 	*@param[in] y
@@ -9623,6 +11743,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -9648,6 +11772,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -9673,6 +11801,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -9698,6 +11830,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	uint32
 	*@param[in] y
@@ -9723,6 +11859,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -9748,6 +11888,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -9773,6 +11917,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -9798,6 +11946,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	uint32
 	*@param[in] y
@@ -9828,6 +11980,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2u32
 	*@param[in] y
@@ -9858,6 +12014,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3u32
 	*@param[in] y
@@ -9888,6 +12048,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4u32
 	*@param[in] y
@@ -9918,6 +12082,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	int32
 	*@param[in] y
@@ -9948,6 +12116,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2i32
 	*@param[in] y
@@ -9978,6 +12150,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3i32
 	*@param[in] y
@@ -10008,6 +12184,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4i32
 	*@param[in] y
@@ -10038,6 +12218,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] offset
@@ -10063,6 +12247,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] offset
@@ -10088,6 +12276,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] offset
@@ -10113,6 +12305,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] offset
@@ -10138,6 +12334,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] offset
@@ -10163,6 +12363,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] offset
@@ -10188,6 +12392,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] offset
@@ -10213,6 +12421,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] offset
@@ -10238,6 +12450,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] base
 	*	int32
 	*@param[in] insert
@@ -10268,6 +12484,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] base
 	*	vec2i32
 	*@param[in] insert
@@ -10298,6 +12518,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] base
 	*	vec3i32
 	*@param[in] insert
@@ -10328,6 +12552,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] base
 	*	vec4i32
 	*@param[in] insert
@@ -10358,6 +12586,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] base
 	*	uint32
 	*@param[in] insert
@@ -10388,6 +12620,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] base
 	*	vec2u32
 	*@param[in] insert
@@ -10418,6 +12654,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] base
 	*	vec3u32
 	*@param[in] insert
@@ -10448,6 +12688,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] base
 	*	vec4u32
 	*@param[in] insert
@@ -10478,6 +12722,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -10493,6 +12741,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -10508,6 +12760,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -10523,6 +12779,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -10538,6 +12798,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -10553,6 +12817,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -10568,6 +12836,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -10583,6 +12855,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -10598,6 +12874,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -10613,6 +12893,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -10628,6 +12912,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -10643,6 +12931,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -10658,6 +12950,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -10673,6 +12969,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -10688,6 +12988,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -10703,6 +13007,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -10718,6 +13026,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -10733,6 +13045,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -10748,6 +13064,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -10763,6 +13083,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -10778,6 +13102,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -10793,6 +13121,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -10808,6 +13140,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -10823,6 +13159,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -10838,6 +13178,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -10853,6 +13197,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -10868,6 +13216,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -10883,6 +13235,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -10898,6 +13254,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -10913,6 +13273,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -10928,6 +13292,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -10943,6 +13311,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -10960,6 +13332,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	int32
 	*@param[in] data
@@ -10980,6 +13356,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	uint32
 	*@param[in] data
@@ -11000,6 +13380,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	float
 	*@param[in] data
@@ -11020,6 +13404,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	vec2h
 	*@param[in] data
@@ -11040,6 +13428,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	vec4h
 	*@param[in] data
@@ -11060,6 +13452,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	int32
 	*@param[in] data
@@ -11080,6 +13476,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	uint32
 	*@param[in] data
@@ -11100,6 +13500,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	int32
 	*@param[in] data
@@ -11120,6 +13524,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	uint32
 	*@param[in] data
@@ -11140,6 +13548,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	int32
 	*@param[in] data
@@ -11160,6 +13572,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	uint32
 	*@param[in] data
@@ -11180,6 +13596,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	int32
 	*@param[in] data
@@ -11200,6 +13620,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	uint32
 	*@param[in] data
@@ -11220,6 +13644,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	int32
 	*@param[in] data
@@ -11240,6 +13668,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	uint32
 	*@param[in] data
@@ -11260,6 +13692,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	int32
 	*@param[in] data
@@ -11280,6 +13716,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	uint32
 	*@param[in] data
@@ -11300,6 +13740,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	float
 	*@param[in] data
@@ -11320,6 +13764,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	vec2h
 	*@param[in] data
@@ -11340,6 +13788,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	vec4h
 	*@param[in] data
@@ -11360,6 +13812,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	int32
 	*@param[in] compare
@@ -11385,6 +13841,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] mem
 	*	uint32
 	*@param[in] compare
@@ -11412,6 +13872,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	float
 	*/
@@ -11427,6 +13891,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec2f
 	*/
@@ -11442,6 +13910,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec3f
 	*/
@@ -11457,6 +13929,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec4f
 	*/
@@ -11472,6 +13948,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	float
 	*/
@@ -11487,6 +13967,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec2f
 	*/
@@ -11502,6 +13986,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec3f
 	*/
@@ -11517,6 +14005,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec4f
 	*/
@@ -11532,6 +14024,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	float
 	*/
@@ -11547,6 +14043,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec2f
 	*/
@@ -11562,6 +14062,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec3f
 	*/
@@ -11577,6 +14081,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec4f
 	*/
@@ -11592,6 +14100,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	float
 	*/
@@ -11607,6 +14119,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec2f
 	*/
@@ -11622,6 +14138,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec3f
 	*/
@@ -11637,6 +14157,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec4f
 	*/
@@ -11652,6 +14176,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	float
 	*/
@@ -11667,6 +14195,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec2f
 	*/
@@ -11682,6 +14214,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec3f
 	*/
@@ -11697,6 +14233,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec4f
 	*/
@@ -11712,6 +14252,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	float
 	*/
@@ -11727,6 +14271,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec2f
 	*/
@@ -11742,6 +14290,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec3f
 	*/
@@ -11757,6 +14309,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec4f
 	*/
@@ -11772,6 +14328,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	float
 	*/
@@ -11787,6 +14347,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec2f
 	*/
@@ -11802,6 +14366,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec3f
 	*/
@@ -11817,6 +14385,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] p
 	*	vec4f
 	*/
@@ -11834,6 +14406,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	float
 	*/
@@ -11849,6 +14425,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec2f
 	*/
@@ -11864,6 +14444,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec3f
 	*/
@@ -11879,6 +14463,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] x
 	*	vec4f
 	*/
@@ -11894,6 +14482,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] interpolant
 	*	float
 	*@param[in] sample
@@ -11914,6 +14506,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] interpolant
 	*	vec2f
 	*@param[in] sample
@@ -11934,6 +14530,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] interpolant
 	*	vec3f
 	*@param[in] sample
@@ -11954,6 +14554,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] interpolant
 	*	vec4f
 	*@param[in] sample
@@ -11974,6 +14578,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] interpolant
 	*	float
 	*@param[in] offset
@@ -11994,6 +14602,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] interpolant
 	*	vec2f
 	*@param[in] offset
@@ -12014,6 +14626,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] interpolant
 	*	vec3f
 	*@param[in] offset
@@ -12034,6 +14650,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] interpolant
 	*	vec4f
 	*@param[in] offset
@@ -12056,6 +14676,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] stream
 	*	int32
 	*/
@@ -12071,6 +14695,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] stream
 	*	int32
 	*/
@@ -12086,6 +14714,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*/
 	inline IntrinsicCallPtr makeEmitVertex( ExprCache & exprCache
 		, type::TypesCache & typesCache )
@@ -12096,6 +14728,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*/
 	inline IntrinsicCallPtr makeEndPrimitive( ExprCache & exprCache
 		, type::TypesCache & typesCache )
@@ -12108,6 +14744,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*/
 	inline IntrinsicCallPtr makeHelperInvocation( ExprCache & exprCache
 		, type::TypesCache & typesCache )
@@ -12122,6 +14762,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] topLevel
 	*	accelerationstructure
 	*@param[in] rayFlags
@@ -12172,6 +14816,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] hitT
 	*	float
 	*@param[in] hitKind
@@ -12197,6 +14845,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] sbtRecordIndex
 	*	uint32
 	*@param[in] callable
@@ -12219,6 +14871,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*@param[in] topLevel
@@ -12254,6 +14910,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12269,6 +14929,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12284,6 +14948,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12299,6 +14967,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12314,6 +14986,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12329,6 +15005,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*@param[in] t
@@ -12349,6 +15029,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12364,6 +15048,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12379,6 +15067,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12394,6 +15086,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12409,6 +15105,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12424,6 +15124,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12439,6 +15143,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12454,6 +15162,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12469,6 +15181,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12484,6 +15200,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12499,6 +15219,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12514,6 +15238,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12529,6 +15257,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12544,6 +15276,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12559,6 +15295,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12574,6 +15314,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12589,6 +15333,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12604,6 +15352,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12619,6 +15371,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12634,6 +15390,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12649,6 +15409,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12664,6 +15428,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12679,6 +15447,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12694,6 +15466,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12709,6 +15485,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	mat4x3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12724,6 +15504,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12739,6 +15523,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12754,6 +15542,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12769,6 +15561,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] rayQuery
 	*	rayquery
 	*/
@@ -12787,6 +15583,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] numVertices
 	*	uint32
 	*@param[in] numPrimitives
@@ -12807,6 +15607,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] payload
 	*	taskpayloadnv
 	*@param[in] numTasks
@@ -12827,6 +15631,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] indexOffset
 	*	uint32
 	*@param[in] packedIndices
@@ -12849,6 +15657,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] numVertices
 	*	uint32
 	*@param[in] numPrimitives
@@ -12871,6 +15683,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*/
 	inline IntrinsicCallPtr makeSubgroupElect( ExprCache & exprCache
 		, type::TypesCache & typesCache )
@@ -12881,6 +15697,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -12896,6 +15716,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -12911,6 +15735,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -12926,6 +15754,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -12941,6 +15773,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -12956,6 +15792,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -12971,6 +15811,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -12986,6 +15830,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -13001,6 +15849,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -13016,6 +15868,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -13031,6 +15887,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -13046,6 +15906,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -13061,6 +15925,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -13076,6 +15944,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -13091,6 +15963,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -13106,6 +15982,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -13121,6 +16001,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -13136,6 +16020,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -13151,6 +16039,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -13166,6 +16058,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -13181,6 +16077,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -13196,6 +16096,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -13211,6 +16115,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] id
@@ -13231,6 +16139,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] id
@@ -13251,6 +16163,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] id
@@ -13271,6 +16187,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] id
@@ -13291,6 +16211,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] id
@@ -13311,6 +16235,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] id
@@ -13331,6 +16259,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] id
@@ -13351,6 +16283,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] id
@@ -13371,6 +16307,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] id
@@ -13391,6 +16331,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] id
@@ -13411,6 +16355,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] id
@@ -13431,6 +16379,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] id
@@ -13451,6 +16403,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] id
@@ -13471,6 +16427,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] id
@@ -13491,6 +16451,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] id
@@ -13511,6 +16475,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] id
@@ -13531,6 +16499,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] id
@@ -13551,6 +16523,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] id
@@ -13571,6 +16547,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] id
@@ -13591,6 +16571,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] id
@@ -13611,6 +16595,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -13626,6 +16614,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -13641,6 +16633,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -13656,6 +16652,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -13671,6 +16671,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -13686,6 +16690,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -13701,6 +16709,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -13716,6 +16728,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -13731,6 +16747,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -13746,6 +16766,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -13761,6 +16785,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -13776,6 +16804,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -13791,6 +16823,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -13806,6 +16842,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -13821,6 +16861,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -13836,6 +16880,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -13851,6 +16899,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -13866,6 +16918,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -13881,6 +16937,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -13896,6 +16956,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -13911,6 +16975,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -13926,6 +16994,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -13941,6 +17013,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] index
@@ -13961,6 +17037,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -13976,6 +17056,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -13991,6 +17075,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -14006,6 +17094,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -14021,6 +17113,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -14036,6 +17132,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] id
@@ -14056,6 +17156,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] id
@@ -14076,6 +17180,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] id
@@ -14096,6 +17204,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] id
@@ -14116,6 +17228,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] id
@@ -14136,6 +17252,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] id
@@ -14156,6 +17276,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] id
@@ -14176,6 +17300,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] id
@@ -14196,6 +17324,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] id
@@ -14216,6 +17348,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] id
@@ -14236,6 +17372,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] id
@@ -14256,6 +17396,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] id
@@ -14276,6 +17420,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] id
@@ -14296,6 +17444,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] id
@@ -14316,6 +17468,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] id
@@ -14336,6 +17492,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] id
@@ -14356,6 +17516,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] id
@@ -14376,6 +17540,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] id
@@ -14396,6 +17564,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] id
@@ -14416,6 +17588,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] id
@@ -14436,6 +17612,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] mask
@@ -14456,6 +17636,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] mask
@@ -14476,6 +17660,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] mask
@@ -14496,6 +17684,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] mask
@@ -14516,6 +17708,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] mask
@@ -14536,6 +17732,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] mask
@@ -14556,6 +17756,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] mask
@@ -14576,6 +17780,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] mask
@@ -14596,6 +17804,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] mask
@@ -14616,6 +17828,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] mask
@@ -14636,6 +17852,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] mask
@@ -14656,6 +17876,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] mask
@@ -14676,6 +17900,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] mask
@@ -14696,6 +17924,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] mask
@@ -14716,6 +17948,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] mask
@@ -14736,6 +17972,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] mask
@@ -14756,6 +17996,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] mask
@@ -14776,6 +18020,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] mask
@@ -14796,6 +18044,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] mask
@@ -14816,6 +18068,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] mask
@@ -14836,6 +18092,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] delta
@@ -14856,6 +18116,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] delta
@@ -14876,6 +18140,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] delta
@@ -14896,6 +18164,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] delta
@@ -14916,6 +18188,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] delta
@@ -14936,6 +18212,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] delta
@@ -14956,6 +18236,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] delta
@@ -14976,6 +18260,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] delta
@@ -14996,6 +18284,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] delta
@@ -15016,6 +18308,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] delta
@@ -15036,6 +18332,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] delta
@@ -15056,6 +18356,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] delta
@@ -15076,6 +18380,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] delta
@@ -15096,6 +18404,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] delta
@@ -15116,6 +18428,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] delta
@@ -15136,6 +18452,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] delta
@@ -15156,6 +18476,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] delta
@@ -15176,6 +18500,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] delta
@@ -15196,6 +18524,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] delta
@@ -15216,6 +18548,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] delta
@@ -15236,6 +18572,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] delta
@@ -15256,6 +18596,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] delta
@@ -15276,6 +18620,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] delta
@@ -15296,6 +18644,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] delta
@@ -15316,6 +18668,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] delta
@@ -15336,6 +18692,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] delta
@@ -15356,6 +18716,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] delta
@@ -15376,6 +18740,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] delta
@@ -15396,6 +18764,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] delta
@@ -15416,6 +18788,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] delta
@@ -15436,6 +18812,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] delta
@@ -15456,6 +18836,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] delta
@@ -15476,6 +18860,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] delta
@@ -15496,6 +18884,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] delta
@@ -15516,6 +18908,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] delta
@@ -15536,6 +18932,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] delta
@@ -15556,6 +18956,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] delta
@@ -15576,6 +18980,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] delta
@@ -15596,6 +19004,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] delta
@@ -15616,6 +19028,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] delta
@@ -15636,6 +19052,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -15651,6 +19071,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -15666,6 +19090,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -15681,6 +19109,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -15696,6 +19128,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -15711,6 +19147,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -15726,6 +19166,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -15741,6 +19185,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -15756,6 +19204,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -15771,6 +19223,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -15786,6 +19242,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -15801,6 +19261,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -15816,6 +19280,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -15831,6 +19299,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -15846,6 +19318,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -15861,6 +19337,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -15876,6 +19356,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -15891,6 +19375,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -15906,6 +19394,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -15921,6 +19413,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -15936,6 +19432,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -15951,6 +19451,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -15966,6 +19470,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -15981,6 +19489,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -15996,6 +19508,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -16011,6 +19527,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -16026,6 +19546,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -16041,6 +19565,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -16056,6 +19584,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -16071,6 +19603,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -16086,6 +19622,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -16101,6 +19641,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -16116,6 +19660,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -16131,6 +19679,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -16146,6 +19698,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -16161,6 +19717,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -16176,6 +19736,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -16191,6 +19755,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -16206,6 +19774,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -16221,6 +19793,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -16236,6 +19812,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -16251,6 +19831,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -16266,6 +19850,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -16281,6 +19869,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -16296,6 +19888,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -16311,6 +19907,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -16326,6 +19926,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -16341,6 +19945,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -16356,6 +19964,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -16371,6 +19983,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -16386,6 +20002,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -16401,6 +20021,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -16416,6 +20040,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -16431,6 +20059,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -16446,6 +20078,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -16461,6 +20097,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -16476,6 +20116,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -16491,6 +20135,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -16506,6 +20154,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -16521,6 +20173,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -16536,6 +20192,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -16551,6 +20211,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -16566,6 +20230,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -16581,6 +20249,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -16596,6 +20268,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -16611,6 +20287,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -16626,6 +20306,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -16641,6 +20325,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -16656,6 +20344,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -16671,6 +20363,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -16686,6 +20382,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -16701,6 +20401,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -16716,6 +20420,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -16731,6 +20439,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -16746,6 +20458,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -16761,6 +20477,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -16776,6 +20496,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -16791,6 +20515,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -16806,6 +20534,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -16821,6 +20553,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -16836,6 +20572,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -16851,6 +20591,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -16866,6 +20610,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -16881,6 +20629,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -16896,6 +20648,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -16911,6 +20667,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -16926,6 +20686,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -16941,6 +20705,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -16956,6 +20724,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -16971,6 +20743,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -16986,6 +20762,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -17001,6 +20781,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -17016,6 +20800,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -17031,6 +20819,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -17046,6 +20838,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -17061,6 +20857,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -17076,6 +20876,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -17091,6 +20895,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -17106,6 +20914,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -17121,6 +20933,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -17136,6 +20952,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -17151,6 +20971,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -17166,6 +20990,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -17181,6 +21009,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -17196,6 +21028,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -17211,6 +21047,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -17226,6 +21066,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -17241,6 +21085,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -17256,6 +21104,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -17271,6 +21123,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -17286,6 +21142,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -17301,6 +21161,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -17316,6 +21180,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -17331,6 +21199,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -17346,6 +21218,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -17361,6 +21237,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -17376,6 +21256,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -17391,6 +21275,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -17406,6 +21294,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -17421,6 +21313,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -17436,6 +21332,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -17451,6 +21351,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -17466,6 +21370,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -17481,6 +21389,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -17496,6 +21408,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -17511,6 +21427,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -17526,6 +21446,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -17541,6 +21465,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -17556,6 +21484,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -17571,6 +21503,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -17586,6 +21522,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -17601,6 +21541,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -17616,6 +21560,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -17631,6 +21579,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -17646,6 +21598,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -17661,6 +21617,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -17676,6 +21636,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -17691,6 +21655,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -17706,6 +21674,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -17721,6 +21693,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -17736,6 +21712,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -17751,6 +21731,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -17766,6 +21750,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -17781,6 +21769,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -17796,6 +21788,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -17811,6 +21807,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -17826,6 +21826,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -17841,6 +21845,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -17856,6 +21864,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -17871,6 +21883,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -17886,6 +21902,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -17901,6 +21921,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -17916,6 +21940,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -17931,6 +21959,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -17946,6 +21978,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -17961,6 +21997,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -17976,6 +22016,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -17991,6 +22035,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -18006,6 +22054,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -18021,6 +22073,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -18036,6 +22092,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -18051,6 +22111,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -18066,6 +22130,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -18081,6 +22149,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -18096,6 +22168,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -18111,6 +22187,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -18126,6 +22206,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -18141,6 +22225,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -18156,6 +22244,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -18171,6 +22263,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -18186,6 +22282,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -18201,6 +22301,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -18216,6 +22320,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -18231,6 +22339,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -18246,6 +22358,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -18261,6 +22377,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -18276,6 +22396,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -18291,6 +22415,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -18306,6 +22434,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -18321,6 +22453,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -18336,6 +22472,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -18351,6 +22491,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -18366,6 +22510,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -18381,6 +22529,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -18396,6 +22548,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -18411,6 +22567,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -18426,6 +22586,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -18441,6 +22605,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -18456,6 +22624,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -18471,6 +22643,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -18486,6 +22662,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -18501,6 +22681,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -18516,6 +22700,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -18531,6 +22719,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -18546,6 +22738,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -18561,6 +22757,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -18576,6 +22776,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -18591,6 +22795,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -18606,6 +22814,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -18621,6 +22833,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -18636,6 +22852,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -18651,6 +22871,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -18666,6 +22890,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -18681,6 +22909,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -18696,6 +22928,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -18711,6 +22947,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -18726,6 +22966,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -18741,6 +22985,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -18756,6 +23004,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -18771,6 +23023,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -18786,6 +23042,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -18801,6 +23061,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -18816,6 +23080,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -18831,6 +23099,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -18846,6 +23118,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -18861,6 +23137,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -18876,6 +23156,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -18891,6 +23175,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -18906,6 +23194,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -18921,6 +23213,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -18936,6 +23232,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -18951,6 +23251,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -18966,6 +23270,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -18981,6 +23289,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -18996,6 +23308,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -19011,6 +23327,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -19026,6 +23346,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -19041,6 +23365,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -19056,6 +23384,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -19071,6 +23403,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -19086,6 +23422,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -19101,6 +23441,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -19116,6 +23460,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -19131,6 +23479,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -19146,6 +23498,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -19161,6 +23517,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -19176,6 +23536,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -19191,6 +23555,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -19206,6 +23574,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -19221,6 +23593,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -19236,6 +23612,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -19251,6 +23631,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -19266,6 +23650,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -19281,6 +23669,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -19296,6 +23688,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -19311,6 +23707,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -19326,6 +23726,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -19341,6 +23745,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -19356,6 +23764,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -19371,6 +23783,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -19386,6 +23802,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -19401,6 +23821,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -19416,6 +23840,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -19431,6 +23859,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -19446,6 +23878,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -19461,6 +23897,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -19476,6 +23916,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -19491,6 +23935,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -19506,6 +23954,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -19521,6 +23973,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -19536,6 +23992,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -19551,6 +24011,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -19566,6 +24030,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -19581,6 +24049,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -19596,6 +24068,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -19611,6 +24087,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -19626,6 +24106,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -19641,6 +24125,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -19656,6 +24144,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -19671,6 +24163,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -19686,6 +24182,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -19701,6 +24201,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -19716,6 +24220,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -19731,6 +24239,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -19746,6 +24258,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -19761,6 +24277,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -19776,6 +24296,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -19791,6 +24315,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -19806,6 +24334,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -19821,6 +24353,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -19836,6 +24372,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -19851,6 +24391,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -19866,6 +24410,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -19881,6 +24429,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -19896,6 +24448,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -19911,6 +24467,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -19926,6 +24486,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -19941,6 +24505,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -19956,6 +24524,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -19971,6 +24543,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -19986,6 +24562,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -20001,6 +24581,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -20016,6 +24600,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -20031,6 +24619,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -20046,6 +24638,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -20061,6 +24657,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -20076,6 +24676,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -20091,6 +24695,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -20106,6 +24714,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -20121,6 +24733,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -20136,6 +24752,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] clusterSize
@@ -20156,6 +24776,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] clusterSize
@@ -20176,6 +24800,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] clusterSize
@@ -20196,6 +24824,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] clusterSize
@@ -20216,6 +24848,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] clusterSize
@@ -20236,6 +24872,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] clusterSize
@@ -20256,6 +24896,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] clusterSize
@@ -20276,6 +24920,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] clusterSize
@@ -20296,6 +24944,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] clusterSize
@@ -20316,6 +24968,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] clusterSize
@@ -20336,6 +24992,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] clusterSize
@@ -20356,6 +25016,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] clusterSize
@@ -20376,6 +25040,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] clusterSize
@@ -20396,6 +25064,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] clusterSize
@@ -20416,6 +25088,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] clusterSize
@@ -20436,6 +25112,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] clusterSize
@@ -20456,6 +25136,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] clusterSize
@@ -20476,6 +25160,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] clusterSize
@@ -20496,6 +25184,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] clusterSize
@@ -20516,6 +25208,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] clusterSize
@@ -20536,6 +25232,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] clusterSize
@@ -20556,6 +25256,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] clusterSize
@@ -20576,6 +25280,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] clusterSize
@@ -20596,6 +25304,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] clusterSize
@@ -20616,6 +25328,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] clusterSize
@@ -20636,6 +25352,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] clusterSize
@@ -20656,6 +25376,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] clusterSize
@@ -20676,6 +25400,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] clusterSize
@@ -20696,6 +25424,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] clusterSize
@@ -20716,6 +25448,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] clusterSize
@@ -20736,6 +25472,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] clusterSize
@@ -20756,6 +25496,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] clusterSize
@@ -20776,6 +25520,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] clusterSize
@@ -20796,6 +25544,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] clusterSize
@@ -20816,6 +25568,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] clusterSize
@@ -20836,6 +25592,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] clusterSize
@@ -20856,6 +25616,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] clusterSize
@@ -20876,6 +25640,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] clusterSize
@@ -20896,6 +25664,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] clusterSize
@@ -20916,6 +25688,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] clusterSize
@@ -20936,6 +25712,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] clusterSize
@@ -20956,6 +25736,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] clusterSize
@@ -20976,6 +25760,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] clusterSize
@@ -20996,6 +25784,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] clusterSize
@@ -21016,6 +25808,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] clusterSize
@@ -21036,6 +25832,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] clusterSize
@@ -21056,6 +25856,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] clusterSize
@@ -21076,6 +25880,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] clusterSize
@@ -21096,6 +25904,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] clusterSize
@@ -21116,6 +25928,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] clusterSize
@@ -21136,6 +25952,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] clusterSize
@@ -21156,6 +25976,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] clusterSize
@@ -21176,6 +26000,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] clusterSize
@@ -21196,6 +26024,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] clusterSize
@@ -21216,6 +26048,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] clusterSize
@@ -21236,6 +26072,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] clusterSize
@@ -21256,6 +26096,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] clusterSize
@@ -21276,6 +26120,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] clusterSize
@@ -21296,6 +26144,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] clusterSize
@@ -21316,6 +26168,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] clusterSize
@@ -21336,6 +26192,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] clusterSize
@@ -21356,6 +26216,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] clusterSize
@@ -21376,6 +26240,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] clusterSize
@@ -21396,6 +26264,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] clusterSize
@@ -21416,6 +26288,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] clusterSize
@@ -21436,6 +26312,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] clusterSize
@@ -21456,6 +26336,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] clusterSize
@@ -21476,6 +26360,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] clusterSize
@@ -21496,6 +26384,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] clusterSize
@@ -21516,6 +26408,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] clusterSize
@@ -21536,6 +26432,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] clusterSize
@@ -21556,6 +26456,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] clusterSize
@@ -21576,6 +26480,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] clusterSize
@@ -21596,6 +26504,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] clusterSize
@@ -21616,6 +26528,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] clusterSize
@@ -21636,6 +26552,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] clusterSize
@@ -21656,6 +26576,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] clusterSize
@@ -21676,6 +26600,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] clusterSize
@@ -21696,6 +26624,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] clusterSize
@@ -21716,6 +26648,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] clusterSize
@@ -21736,6 +26672,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] clusterSize
@@ -21756,6 +26696,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] clusterSize
@@ -21776,6 +26720,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] clusterSize
@@ -21796,6 +26744,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] clusterSize
@@ -21816,6 +26768,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] clusterSize
@@ -21836,6 +26792,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] clusterSize
@@ -21856,6 +26816,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] clusterSize
@@ -21876,6 +26840,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] clusterSize
@@ -21896,6 +26864,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] clusterSize
@@ -21916,6 +26888,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] clusterSize
@@ -21936,6 +26912,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] clusterSize
@@ -21956,6 +26936,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] clusterSize
@@ -21976,6 +26960,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] clusterSize
@@ -21996,6 +26984,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] clusterSize
@@ -22016,6 +27008,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] clusterSize
@@ -22036,6 +27032,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] clusterSize
@@ -22056,6 +27056,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] clusterSize
@@ -22076,6 +27080,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] clusterSize
@@ -22096,6 +27104,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] clusterSize
@@ -22116,6 +27128,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] clusterSize
@@ -22136,6 +27152,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] id
@@ -22156,6 +27176,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] id
@@ -22176,6 +27200,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] id
@@ -22196,6 +27224,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] id
@@ -22216,6 +27248,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] id
@@ -22236,6 +27272,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] id
@@ -22256,6 +27296,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] id
@@ -22276,6 +27320,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] id
@@ -22296,6 +27344,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] id
@@ -22316,6 +27368,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] id
@@ -22336,6 +27392,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] id
@@ -22356,6 +27416,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] id
@@ -22376,6 +27440,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*@param[in] id
@@ -22396,6 +27464,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*@param[in] id
@@ -22416,6 +27488,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*@param[in] id
@@ -22436,6 +27512,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*@param[in] id
@@ -22456,6 +27536,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] id
@@ -22476,6 +27560,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] id
@@ -22496,6 +27584,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] id
@@ -22516,6 +27608,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] id
@@ -22536,6 +27632,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -22551,6 +27651,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -22566,6 +27670,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -22581,6 +27689,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -22596,6 +27708,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -22611,6 +27727,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -22626,6 +27746,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -22641,6 +27765,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -22656,6 +27784,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -22671,6 +27803,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -22686,6 +27822,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -22701,6 +27841,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -22716,6 +27860,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -22731,6 +27879,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -22746,6 +27898,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -22761,6 +27917,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -22776,6 +27936,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -22791,6 +27955,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -22806,6 +27974,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -22821,6 +27993,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -22836,6 +28012,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -22851,6 +28031,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -22866,6 +28050,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -22881,6 +28069,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -22896,6 +28088,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -22911,6 +28107,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -22926,6 +28126,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -22941,6 +28145,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -22956,6 +28164,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -22971,6 +28183,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -22986,6 +28202,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -23001,6 +28221,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -23016,6 +28240,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -23031,6 +28259,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -23046,6 +28278,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -23061,6 +28297,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -23076,6 +28316,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -23091,6 +28335,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -23106,6 +28354,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -23121,6 +28373,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -23136,6 +28392,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -23151,6 +28411,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -23166,6 +28430,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -23181,6 +28449,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -23196,6 +28468,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -23211,6 +28487,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -23226,6 +28506,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -23241,6 +28525,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -23256,6 +28544,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -23271,6 +28563,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -23286,6 +28582,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -23301,6 +28601,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -23316,6 +28620,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -23331,6 +28639,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2b
 	*/
@@ -23346,6 +28658,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3b
 	*/
@@ -23361,6 +28677,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4b
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4b
 	*/
@@ -23376,6 +28696,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -23391,6 +28715,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -23406,6 +28734,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -23421,6 +28753,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -23436,6 +28772,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -23451,6 +28791,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	boolean
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	boolean
 	*/
@@ -23468,6 +28812,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*@param[in] invocationIndex
@@ -23488,6 +28836,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*@param[in] invocationIndex
@@ -23508,6 +28860,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*@param[in] invocationIndex
@@ -23528,6 +28884,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*@param[in] invocationIndex
@@ -23548,6 +28908,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*@param[in] invocationIndex
@@ -23568,6 +28932,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*@param[in] invocationIndex
@@ -23588,6 +28956,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*@param[in] invocationIndex
@@ -23608,6 +28980,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*@param[in] invocationIndex
@@ -23628,6 +29004,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*@param[in] invocationIndex
@@ -23648,6 +29028,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*@param[in] invocationIndex
@@ -23668,6 +29052,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*@param[in] invocationIndex
@@ -23688,6 +29076,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*@param[in] invocationIndex
@@ -23708,6 +29100,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*@param[in] invocationIndex
@@ -23728,6 +29124,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*@param[in] invocationIndex
@@ -23748,6 +29148,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*@param[in] invocationIndex
@@ -23768,6 +29172,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*@param[in] invocationIndex
@@ -23788,6 +29196,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	float
 	*/
@@ -23803,6 +29215,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2f
 	*/
@@ -23818,6 +29234,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3f
 	*/
@@ -23833,6 +29253,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4f
 	*/
@@ -23848,6 +29272,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	int32
 	*/
@@ -23863,6 +29291,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2i32
 	*/
@@ -23878,6 +29310,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3i32
 	*/
@@ -23893,6 +29329,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4i32
 	*/
@@ -23908,6 +29348,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	uint32
 	*/
@@ -23923,6 +29367,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2u32
 	*/
@@ -23938,6 +29386,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3u32
 	*/
@@ -23953,6 +29405,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4u32
 	*/
@@ -23968,6 +29424,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	double
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	double
 	*/
@@ -23983,6 +29443,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec2d
 	*/
@@ -23998,6 +29462,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec3d
 	*/
@@ -24013,6 +29481,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4d
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param[in] value
 	*	vec4d
 	*/
@@ -24030,6 +29502,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*/
 	inline IntrinsicCallPtr makeBeginInvocationInterlock( ExprCache & exprCache
 		, type::TypesCache & typesCache )
@@ -24040,6 +29516,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	void
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*/
 	inline IntrinsicCallPtr makeEndInvocationInterlock( ExprCache & exprCache
 		, type::TypesCache & typesCache )

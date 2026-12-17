@@ -13,6 +13,10 @@ namespace ast::stmt
 {
 	class Switch;
 
+	/**
+	*\brief
+	*	Case block of a Switch statement, created through Switch::createCase() or Switch::createDefault().
+	*/
 	class SwitchCase
 		: public Compound
 	{
@@ -25,8 +29,20 @@ namespace ast::stmt
 		SDAST_API explicit SwitchCase( StmtCache & stmtCache );
 
 	public:
+		/**
+		*\brief
+		*	Dispatches this statement to the matching function of the visitor.
+		*\param[in] vis
+		*	The visitor.
+		*/
 		SDAST_API void accept( VisitorPtr vis )const override;
 
+		/**
+		*\brief
+		*	Retrieves the case label.
+		*\return
+		*	The case label, \p nullptr for the default case.
+		*/
 		inline expr::SwitchCase * getCaseExpr()const
 		{
 			return m_caseExpr.get();

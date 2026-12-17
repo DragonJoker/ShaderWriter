@@ -321,8 +321,12 @@ def printTextureFunctionDoc( outs, enumName, returnGroup, functionGroup, paramsG
 	outs.write( "\n\t/**" )
 	outs.write( "\n\t*@return" )
 	outs.write( "\n\t*\t" + typeKindToGlslType( returnGroup ) )
+	outs.write( "\n\t*@param exprCache" )
+	outs.write( "\n\t*\tThe expressions cache" )
+	outs.write( "\n\t*@param typesCache" )
+	outs.write( "\n\t*\tThe types cache" )
 	if enumName == "CombinedImageAccess":
-		outs.write( "\n\t*@param image" )
+		outs.write( "\n\t*@param texture" )
 		outs.write( "\n\t*\t" + computeImageFullType( "CombinedImage", functionGroup ) )
 		outs.write( computeParamsDoc( paramsGroup ) )
 	elif enumName == "SampledImageAccess":
@@ -341,8 +345,12 @@ def printTextureFunctionDoc( outs, enumName, returnGroup, functionGroup, paramsG
 
 def printTextureFunctionDocExNR( outs, enumName, lastGroup, functionGroup, paramsGroup ):
 	outs.write( "\n\t/**" )
+	outs.write( "\n\t*@param exprCache" )
+	outs.write( "\n\t*\tThe expressions cache" )
+	outs.write( "\n\t*@param typesCache" )
+	outs.write( "\n\t*\tThe types cache" )
 	if enumName == "CombinedImageAccess":
-		outs.write( "\n\t*@param image" )
+		outs.write( "\n\t*@param texture" )
 		outs.write( "\n\t*\t" + computeImageFullType( "CombinedImage", functionGroup ) )
 		outs.write( computeParamsDoc( paramsGroup ) )
 	elif enumName == "SampledImageAccess":
@@ -363,8 +371,12 @@ def printTextureFunctionDocEx( outs, enumName, returnGroup, functionGroup, param
 	outs.write( "\n\t/**" )
 	outs.write( "\n\t*@return" )
 	outs.write( "\n\t*\t" + typeKindToGlslType( returnGroup ) )
+	outs.write( "\n\t*@param exprCache" )
+	outs.write( "\n\t*\tThe expressions cache" )
+	outs.write( "\n\t*@param typesCache" )
+	outs.write( "\n\t*\tThe types cache" )
 	if enumName == "CombinedImageAccess":
-		outs.write( "\n\t*@param image" )
+		outs.write( "\n\t*@param texture" )
 		outs.write( "\n\t*\t" + computeImageFullType( "CombinedImage", functionGroup ) )
 		outs.write( computeParamsDoc( paramsGroup ) )
 	elif enumName == "SampledImageAccess":
@@ -504,8 +516,12 @@ def printIntrinsicDoc( outs, enumName, returnGroup, functionGroup, paramsGroup )
 	outs.write( "\n\t/**" )
 	outs.write( "\n\t*@return" )
 	outs.write( "\n\t*\t" + typeKindToGlslType( returnGroup ) )
+	outs.write( "\n\t*@param exprCache" )
+	outs.write( "\n\t*\tThe expressions cache" )
+	outs.write( "\n\t*@param typesCache" )
+	outs.write( "\n\t*\tThe types cache" )
 	if enumName == "CombinedImageAccess":
-		outs.write( "\n\t*@param image" )
+		outs.write( "\n\t*@param texture" )
 		outs.write( "\n\t*\t" + computeImageFullType( "CombinedImage", functionGroup ) )
 		outs.write( computeParamsDoc( paramsGroup ) )
 	elif enumName == "SampledImageAccess":

@@ -146,7 +146,7 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	I/O layout declaration.
 	*/
 	/**@{*/
@@ -186,7 +186,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Blend Output declaration.
 	*/
 	/**@{*/

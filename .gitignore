@@ -5,6 +5,8 @@
 /setup
 /doc/*coverage*
 /doc/*Coverage*
+/doc/ShaderAST/v*/
+/doc/ShaderWriter/v*/
 /doc/ShaderWriterCoverage.xml
 /doc/x86
 /doc/x64

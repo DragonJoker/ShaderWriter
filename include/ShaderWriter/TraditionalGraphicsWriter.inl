@@ -8,12 +8,12 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	Vertex Shader.
 	*/
 	/**@{*/
 	/**
-	*name
+	*\name
 	*	Entry point declaration.
 	*/
 	/**@{*/
@@ -44,12 +44,12 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	Geometry Shader.
 	*/
 	/**@{*/
 	/**
-	*name
+	*\name
 	*	Entry point declaration.
 	*/
 	/**@{*/
@@ -75,7 +75,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Stream Output declaration.
 	*/
 	/**@{*/
@@ -183,12 +183,12 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	Tessellation Control Shader.
 	*/
 	/**@{*/
 	/**
-	*name
+	*\name
 	*	Patch routine declaration.
 	*/
 	/**@{*/
@@ -286,7 +286,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Entry point declaration.
 	*/
 	/**@{*/
@@ -400,12 +400,12 @@ namespace sdw
 	//*************************************************************************
 
 	/**
-	*name
+	*\name
 	*	Tessellation Evaluation Shader.
 	*/
 	/**@{*/
 	/**
-	*name
+	*\name
 	*	Entry point declaration.
 	*/
 	/**@{*/

@@ -9,27 +9,67 @@ See LICENSE file in root folder
 
 namespace ast::stmt
 {
+	/**
+	*\brief
+	*	Declaration of a sampler variable, bound to a descriptor binding point and set.
+	*/
 	class SamplerDecl
 		: public Stmt
 	{
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] stmtCache
+		*	The statement cache that owns this statement.
+		*\param[in] variable
+		*	The declared variable.
+		*\param[in] bindingPoint
+		*	The binding point.
+		*\param[in] bindingSet
+		*	The descriptor set.
+		*/
 		SDAST_API SamplerDecl( StmtCache & stmtCache
 			, var::VariablePtr variable
 			, uint32_t bindingPoint
 			, uint32_t bindingSet );
 
+		/**
+		*\brief
+		*	Dispatches this statement to the matching function of the visitor.
+		*\param[in] vis
+		*	The visitor.
+		*/
 		SDAST_API void accept( VisitorPtr vis )const override;
 
+		/**
+		*\brief
+		*	Retrieves the declared variable.
+		*\return
+		*	The variable.
+		*/
 		inline var::VariablePtr getVariable()const
 		{
 			return m_variable;
 		}
 
+		/**
+		*\brief
+		*	Retrieves the binding point.
+		*\return
+		*	The binding point.
+		*/
 		inline uint32_t getBindingPoint()const
 		{
 			return m_bindingPoint;
 		}
 
+		/**
+		*\brief
+		*	Retrieves the descriptor set.
+		*\return
+		*	The descriptor set.
+		*/
 		inline uint32_t getDescriptorSet()const
 		{
 			return m_bindingSet;

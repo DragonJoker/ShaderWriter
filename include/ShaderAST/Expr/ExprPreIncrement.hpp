@@ -9,14 +9,34 @@ See LICENSE file in root folder
 
 namespace ast::expr
 {
+	/**
+	*\brief
+	*	Pre-increment expression (<tt>++operand</tt>).
+	*/
 	class PreIncrement
 		: public Unary
 	{
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] exprCache
+		*	The expressions cache.
+		*\param[in] type
+		*	The expression type.
+		*\param[in] operand
+		*	The operand.
+		*/
 		SDAST_API PreIncrement( ExprCache & exprCache
 			, type::TypePtr type
 			, ExprPtr operand );
 
+		/**
+		*\brief
+		*	Calls the visitor's visitPreIncrementExpr function on this expression.
+		*\param[in] vis
+		*	The visitor.
+		*/
 		SDAST_API void accept( VisitorPtr vis )const override;
 	};
 }

@@ -6,7 +6,7 @@ See LICENSE file in root folder
 namespace sdw
 {
 	/**
-	*name
+	*\name
 	*	Callable.
 	*/
 	/**@{*/
@@ -30,7 +30,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Ray Any Hit.
 	*/
 	/**@{*/
@@ -57,7 +57,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Ray Closest Hit.
 	*/
 	/**@{*/
@@ -84,7 +84,7 @@ namespace sdw
 	}
 	/**@}*/
 	/**
-	*name
+	*\name
 	*	Ray Miss.
 	*/
 	/**@{*/

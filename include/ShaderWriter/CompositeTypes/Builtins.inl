@@ -10,7 +10,7 @@ namespace sdw
 {
 #pragma region I/O
 	/**
-	*name
+	*\name
 	*	I/O.
 	*/
 	/**@{*/

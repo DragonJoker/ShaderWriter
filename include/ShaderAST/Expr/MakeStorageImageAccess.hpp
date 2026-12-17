@@ -19,6 +19,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*/
@@ -33,6 +37,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*/
@@ -47,6 +55,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*/
@@ -61,6 +73,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*/
@@ -75,6 +91,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*/
@@ -89,6 +109,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*/
@@ -103,6 +127,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*/
@@ -117,6 +145,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*/
@@ -131,6 +163,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*/
@@ -145,6 +181,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*/
@@ -159,6 +199,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*/
@@ -173,6 +217,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*/
@@ -187,6 +235,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*/
@@ -201,6 +253,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*/
@@ -215,6 +271,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*/
@@ -229,6 +289,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*/
@@ -243,6 +307,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*/
@@ -257,6 +325,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*/
@@ -271,6 +343,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*/
@@ -285,6 +361,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*/
@@ -299,6 +379,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*/
@@ -313,6 +397,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*/
@@ -327,6 +415,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*/
@@ -341,6 +433,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*/
@@ -355,6 +451,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*/
@@ -369,6 +469,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*/
@@ -383,6 +487,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*/
@@ -397,6 +505,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*/
@@ -411,6 +523,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*/
@@ -425,6 +541,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*/
@@ -439,6 +559,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*/
@@ -453,6 +577,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*/
@@ -467,6 +595,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*/
@@ -481,6 +613,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*/
@@ -495,6 +631,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*/
@@ -509,6 +649,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*/
@@ -523,6 +667,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*/
@@ -537,6 +685,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*/
@@ -551,6 +703,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*/
@@ -565,6 +721,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*/
@@ -579,6 +739,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*/
@@ -593,6 +757,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*/
@@ -607,6 +775,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*/
@@ -621,6 +793,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*/
@@ -635,6 +811,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*/
@@ -649,6 +829,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*/
@@ -663,6 +847,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*/
@@ -677,6 +865,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*/
@@ -691,6 +883,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -705,6 +901,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -719,6 +919,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -733,6 +937,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -747,6 +955,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -761,6 +973,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -775,6 +991,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -789,6 +1009,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -803,6 +1027,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -817,6 +1045,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -831,6 +1063,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -845,6 +1081,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -859,6 +1099,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -873,6 +1117,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -887,6 +1135,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -901,6 +1153,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -915,6 +1171,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -929,6 +1189,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -943,6 +1207,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -957,6 +1225,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -971,6 +1243,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*/
@@ -985,6 +1261,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -999,6 +1279,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -1013,6 +1297,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -1027,6 +1315,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -1041,6 +1333,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -1055,6 +1351,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -1069,6 +1369,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -1083,6 +1387,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -1097,6 +1405,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*/
@@ -1111,6 +1423,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1125,6 +1441,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1139,6 +1459,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1153,6 +1477,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1167,6 +1495,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1181,6 +1513,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1195,6 +1531,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1209,6 +1549,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1223,6 +1567,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*/
@@ -1237,6 +1585,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1251,6 +1603,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1265,6 +1621,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1279,6 +1639,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1293,6 +1657,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1307,6 +1675,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1321,6 +1693,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1335,6 +1711,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1349,6 +1729,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*/
@@ -1363,6 +1747,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1377,6 +1765,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1391,6 +1783,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1405,6 +1801,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1419,6 +1819,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1433,6 +1837,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1447,6 +1855,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1461,6 +1873,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1475,6 +1891,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*/
@@ -1489,6 +1909,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1503,6 +1927,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1517,6 +1945,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1531,6 +1963,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1545,6 +1981,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1559,6 +1999,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1573,6 +2017,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1587,6 +2035,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1601,6 +2053,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*/
@@ -1615,6 +2071,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1629,6 +2089,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1643,6 +2107,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1657,6 +2125,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1671,6 +2143,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1685,6 +2161,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1699,6 +2179,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1713,6 +2197,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1727,6 +2215,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*/
@@ -1741,6 +2233,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1755,6 +2251,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1769,6 +2269,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1783,6 +2287,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1797,6 +2305,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1811,6 +2323,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1825,6 +2341,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1839,6 +2359,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1853,6 +2377,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*/
@@ -1867,6 +2395,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1881,6 +2413,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1895,6 +2431,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1909,6 +2449,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1923,6 +2467,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1937,6 +2485,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1951,6 +2503,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1965,6 +2521,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1979,6 +2539,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -1993,6 +2557,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2007,6 +2575,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2021,6 +2593,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2035,6 +2611,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2049,6 +2629,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2063,6 +2647,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2077,6 +2665,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2091,6 +2683,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2105,6 +2701,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -2119,6 +2719,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2133,6 +2737,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2147,6 +2755,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2161,6 +2773,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2175,6 +2791,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2189,6 +2809,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2203,6 +2827,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2217,6 +2845,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2231,6 +2863,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*/
@@ -2245,6 +2881,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2259,6 +2899,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2273,6 +2917,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2287,6 +2935,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2301,6 +2953,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2315,6 +2971,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2329,6 +2989,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2343,6 +3007,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2357,6 +3025,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*/
@@ -2371,6 +3043,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2385,6 +3061,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2399,6 +3079,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2413,6 +3097,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2427,6 +3115,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2441,6 +3133,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2455,6 +3151,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2469,6 +3169,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2483,6 +3187,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*/
@@ -2497,6 +3205,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2511,6 +3223,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2525,6 +3241,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2539,6 +3259,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2553,6 +3277,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2567,6 +3295,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2581,6 +3313,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2595,6 +3331,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2609,6 +3349,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*/
@@ -2623,6 +3367,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2637,6 +3385,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2651,6 +3403,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2665,6 +3421,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2679,6 +3439,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2693,6 +3457,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2707,6 +3475,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2721,6 +3493,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2735,6 +3511,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*/
@@ -2749,6 +3529,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2763,6 +3547,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2777,6 +3565,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2791,6 +3583,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2805,6 +3601,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2819,6 +3619,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2833,6 +3637,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2847,6 +3655,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2861,6 +3673,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*/
@@ -2875,6 +3691,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -2889,6 +3709,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -2903,6 +3727,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -2917,6 +3745,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -2931,6 +3763,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -2945,6 +3781,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -2959,6 +3799,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -2973,6 +3817,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -2987,6 +3835,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*/
@@ -3001,6 +3853,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3015,6 +3871,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3029,6 +3889,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3043,6 +3907,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3057,6 +3925,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3071,6 +3943,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3085,6 +3961,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3099,6 +3979,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3113,6 +3997,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*/
@@ -3127,6 +4015,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3141,6 +4033,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3155,6 +4051,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3169,6 +4069,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3183,6 +4087,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3197,6 +4105,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3211,6 +4123,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3225,6 +4141,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3239,6 +4159,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3253,6 +4177,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3267,6 +4195,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3281,6 +4213,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3295,6 +4231,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3309,6 +4249,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3323,6 +4267,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3337,6 +4285,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3351,6 +4303,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3365,6 +4321,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec3i32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3379,6 +4339,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -3393,6 +4357,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -3407,6 +4375,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -3421,6 +4393,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -3435,6 +4411,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -3449,6 +4429,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*/
@@ -3463,6 +4447,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -3477,6 +4465,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -3491,6 +4483,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -3505,6 +4501,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -3519,6 +4519,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -3533,6 +4537,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*/
@@ -3547,6 +4555,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3561,6 +4573,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3575,6 +4591,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3589,6 +4609,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3603,6 +4627,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3617,6 +4645,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3631,6 +4663,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3645,6 +4681,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3659,6 +4699,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*/
@@ -3673,6 +4717,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3687,6 +4735,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3701,6 +4753,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3715,6 +4771,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3729,6 +4789,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3743,6 +4807,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3757,6 +4825,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3771,6 +4843,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3785,6 +4861,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*/
@@ -3799,6 +4879,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3813,6 +4897,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3827,6 +4915,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3841,6 +4933,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3855,6 +4951,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3869,6 +4969,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3883,6 +4987,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3897,6 +5005,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3911,6 +5023,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*/
@@ -3925,6 +5041,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3939,6 +5059,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3953,6 +5077,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3967,6 +5095,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3981,6 +5113,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -3995,6 +5131,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -4009,6 +5149,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -4023,6 +5167,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -4037,6 +5185,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int32
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*/
@@ -4053,6 +5205,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -4072,6 +5228,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -4091,6 +5251,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -4110,6 +5274,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -4129,6 +5297,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -4148,6 +5320,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -4167,6 +5343,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -4186,6 +5366,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -4205,6 +5389,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -4224,6 +5412,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -4243,6 +5435,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -4262,6 +5458,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -4281,6 +5481,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -4300,6 +5504,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -4319,6 +5527,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -4338,6 +5550,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -4357,6 +5573,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -4376,6 +5596,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -4395,6 +5619,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -4414,6 +5642,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -4433,6 +5665,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -4452,6 +5688,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -4471,6 +5711,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -4490,6 +5734,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -4509,6 +5757,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -4528,6 +5780,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -4547,6 +5803,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -4566,6 +5826,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -4585,6 +5849,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -4604,6 +5872,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -4623,6 +5895,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -4642,6 +5918,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -4661,6 +5941,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -4680,6 +5964,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -4699,6 +5987,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -4718,6 +6010,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -4737,6 +6033,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -4756,6 +6056,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -4775,6 +6079,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -4794,6 +6102,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -4813,6 +6125,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -4832,6 +6148,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -4851,6 +6171,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -4870,6 +6194,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -4889,6 +6217,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -4908,6 +6240,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -4927,6 +6263,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -4946,6 +6286,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -4965,6 +6309,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -4989,6 +6337,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -5013,6 +6365,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -5037,6 +6393,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -5061,6 +6421,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -5085,6 +6449,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -5109,6 +6477,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -5133,6 +6505,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -5157,6 +6533,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2f
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -5181,6 +6561,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -5205,6 +6589,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -5229,6 +6617,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	half
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -5253,6 +6645,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5272,6 +6668,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5291,6 +6691,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5310,6 +6714,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5329,6 +6737,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5348,6 +6760,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5367,6 +6783,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5386,6 +6806,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5405,6 +6829,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -5424,6 +6852,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5443,6 +6875,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5462,6 +6898,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5481,6 +6921,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5500,6 +6944,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5519,6 +6967,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5538,6 +6990,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5557,6 +7013,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5576,6 +7036,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -5595,6 +7059,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5614,6 +7082,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5633,6 +7105,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5652,6 +7128,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5671,6 +7151,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5690,6 +7174,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5709,6 +7197,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5728,6 +7220,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5747,6 +7243,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -5766,6 +7266,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5785,6 +7289,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5804,6 +7312,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5823,6 +7335,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5842,6 +7358,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5861,6 +7381,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5880,6 +7404,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5899,6 +7427,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5918,6 +7450,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -5937,6 +7473,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -5956,6 +7496,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -5975,6 +7519,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -5994,6 +7542,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -6013,6 +7565,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -6032,6 +7588,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -6051,6 +7611,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -6070,6 +7634,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -6089,6 +7657,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -6108,6 +7680,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6127,6 +7703,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6146,6 +7726,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6165,6 +7749,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6184,6 +7772,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6203,6 +7795,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6222,6 +7818,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6241,6 +7841,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6260,6 +7864,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -6279,6 +7887,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6298,6 +7910,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6317,6 +7933,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6336,6 +7956,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6355,6 +7979,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6374,6 +8002,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6393,6 +8025,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6412,6 +8048,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6431,6 +8071,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -6450,6 +8094,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6469,6 +8117,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6488,6 +8140,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6507,6 +8163,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6526,6 +8186,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6545,6 +8209,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6564,6 +8232,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6583,6 +8255,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6602,6 +8278,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -6621,6 +8301,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6645,6 +8329,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6669,6 +8357,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6693,6 +8385,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6717,6 +8413,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6741,6 +8441,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6765,6 +8469,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6789,6 +8497,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6813,6 +8525,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -6837,6 +8553,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -6861,6 +8581,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -6885,6 +8609,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -6909,6 +8637,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -6933,6 +8665,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -6957,6 +8693,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2i
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -6981,6 +8721,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -7005,6 +8749,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -7029,6 +8777,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -7053,6 +8805,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7072,6 +8828,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7091,6 +8851,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7110,6 +8874,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7129,6 +8897,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7148,6 +8920,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7167,6 +8943,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7186,6 +8966,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7205,6 +8989,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -7224,6 +9012,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7243,6 +9035,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7262,6 +9058,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7281,6 +9081,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7300,6 +9104,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7319,6 +9127,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7338,6 +9150,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7357,6 +9173,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7376,6 +9196,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -7395,6 +9219,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7414,6 +9242,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7433,6 +9265,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7452,6 +9288,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7471,6 +9311,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7490,6 +9334,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7509,6 +9357,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7528,6 +9380,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7547,6 +9403,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -7566,6 +9426,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7585,6 +9449,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7604,6 +9472,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7623,6 +9495,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7642,6 +9518,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7661,6 +9541,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7680,6 +9564,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7699,6 +9587,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7718,6 +9610,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -7737,6 +9633,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7756,6 +9656,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7775,6 +9679,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7794,6 +9702,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7813,6 +9725,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7832,6 +9748,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7851,6 +9771,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7870,6 +9794,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7889,6 +9817,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -7908,6 +9840,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -7927,6 +9863,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -7946,6 +9886,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -7965,6 +9909,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -7984,6 +9932,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -8003,6 +9955,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -8022,6 +9978,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -8041,6 +10001,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -8060,6 +10024,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -8079,6 +10047,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8098,6 +10070,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8117,6 +10093,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8136,6 +10116,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8155,6 +10139,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8174,6 +10162,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8193,6 +10185,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8212,6 +10208,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8231,6 +10231,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -8250,6 +10254,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8269,6 +10277,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8288,6 +10300,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8307,6 +10323,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8326,6 +10346,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8345,6 +10369,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8364,6 +10392,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8383,6 +10415,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8402,6 +10438,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -8421,6 +10461,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8445,6 +10489,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8469,6 +10517,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8493,6 +10545,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8517,6 +10573,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8541,6 +10601,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8565,6 +10629,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8589,6 +10657,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8613,6 +10685,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -8637,6 +10713,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8661,6 +10741,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8685,6 +10769,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8709,6 +10797,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8733,6 +10825,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8757,6 +10853,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2u
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8781,6 +10881,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8805,6 +10909,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8829,6 +10937,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -8853,6 +10965,10 @@ namespace ast::expr
 	// Image texel store
 
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -8875,6 +10991,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -8897,6 +11017,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -8919,6 +11043,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -8941,6 +11069,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -8963,6 +11095,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D>
 	*@param[in] P
@@ -8985,6 +11121,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -9007,6 +11147,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -9029,6 +11173,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -9051,6 +11199,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -9073,6 +11225,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -9095,6 +11251,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D>
 	*@param[in] P
@@ -9117,6 +11277,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -9139,6 +11303,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -9161,6 +11329,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -9183,6 +11355,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -9205,6 +11381,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -9227,6 +11407,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 3D>
 	*@param[in] P
@@ -9249,6 +11433,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -9271,6 +11459,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -9293,6 +11485,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -9315,6 +11511,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -9337,6 +11537,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -9359,6 +11563,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube>
 	*@param[in] P
@@ -9381,6 +11589,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -9403,6 +11615,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -9425,6 +11641,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -9447,6 +11667,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -9469,6 +11693,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -9491,6 +11719,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Buffer>
 	*@param[in] P
@@ -9513,6 +11745,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -9535,6 +11771,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -9557,6 +11797,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -9579,6 +11823,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -9601,6 +11849,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -9623,6 +11875,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 1D, Array>
 	*@param[in] P
@@ -9645,6 +11901,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -9667,6 +11927,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -9689,6 +11953,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -9711,6 +11979,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -9733,6 +12005,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -9755,6 +12031,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, Array>
 	*@param[in] P
@@ -9777,6 +12057,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -9799,6 +12083,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -9821,6 +12109,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -9843,6 +12135,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -9865,6 +12161,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -9887,6 +12187,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, Cube, Array>
 	*@param[in] P
@@ -9909,6 +12213,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -9936,6 +12244,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -9963,6 +12275,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -9990,6 +12306,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -10017,6 +12337,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -10044,6 +12368,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS>
 	*@param[in] P
@@ -10071,6 +12399,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -10098,6 +12430,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -10125,6 +12461,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -10152,6 +12492,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -10179,6 +12523,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -10206,6 +12554,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Float, 2D, MS, Array>
 	*@param[in] P
@@ -10233,6 +12585,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10255,6 +12611,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10277,6 +12637,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10299,6 +12663,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10321,6 +12689,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10343,6 +12715,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10365,6 +12741,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10387,6 +12767,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10409,6 +12793,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D>
 	*@param[in] P
@@ -10431,6 +12819,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10453,6 +12845,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10475,6 +12871,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10497,6 +12897,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10519,6 +12923,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10541,6 +12949,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10563,6 +12975,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10585,6 +13001,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10607,6 +13027,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D>
 	*@param[in] P
@@ -10629,6 +13053,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10651,6 +13079,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10673,6 +13105,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10695,6 +13131,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10717,6 +13157,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10739,6 +13183,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10761,6 +13209,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10783,6 +13235,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10805,6 +13261,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 3D>
 	*@param[in] P
@@ -10827,6 +13287,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -10849,6 +13313,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -10871,6 +13339,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -10893,6 +13365,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -10915,6 +13391,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -10937,6 +13417,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -10959,6 +13443,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -10981,6 +13469,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -11003,6 +13495,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube>
 	*@param[in] P
@@ -11025,6 +13521,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11047,6 +13547,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11069,6 +13573,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11091,6 +13599,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11113,6 +13625,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11135,6 +13651,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11157,6 +13677,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11179,6 +13703,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11201,6 +13729,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Buffer>
 	*@param[in] P
@@ -11223,6 +13755,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11245,6 +13781,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11267,6 +13807,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11289,6 +13833,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11311,6 +13859,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11333,6 +13885,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11355,6 +13911,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11377,6 +13937,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11399,6 +13963,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 1D, Array>
 	*@param[in] P
@@ -11421,6 +13989,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11443,6 +14015,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11465,6 +14041,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11487,6 +14067,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11509,6 +14093,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11531,6 +14119,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11553,6 +14145,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11575,6 +14171,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11597,6 +14197,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, Array>
 	*@param[in] P
@@ -11619,6 +14223,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11641,6 +14249,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11663,6 +14275,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11685,6 +14301,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11707,6 +14327,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11729,6 +14353,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11751,6 +14379,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11773,6 +14405,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11795,6 +14431,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, Cube, Array>
 	*@param[in] P
@@ -11817,6 +14457,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -11844,6 +14488,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -11871,6 +14519,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -11898,6 +14550,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -11925,6 +14581,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -11952,6 +14612,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -11979,6 +14643,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -12006,6 +14674,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -12033,6 +14705,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS>
 	*@param[in] P
@@ -12060,6 +14736,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12087,6 +14767,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12114,6 +14798,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12141,6 +14829,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12168,6 +14860,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12195,6 +14891,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12222,6 +14922,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12249,6 +14953,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12276,6 +14984,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<Int, 2D, MS, Array>
 	*@param[in] P
@@ -12303,6 +15015,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12325,6 +15041,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12347,6 +15067,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12369,6 +15093,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12391,6 +15119,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12413,6 +15145,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12435,6 +15171,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12457,6 +15197,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12479,6 +15223,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D>
 	*@param[in] P
@@ -12501,6 +15249,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12523,6 +15275,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12545,6 +15301,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12567,6 +15327,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12589,6 +15353,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12611,6 +15379,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12633,6 +15405,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12655,6 +15431,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12677,6 +15457,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D>
 	*@param[in] P
@@ -12699,6 +15483,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12721,6 +15509,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12743,6 +15535,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12765,6 +15561,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12787,6 +15587,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12809,6 +15613,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12831,6 +15639,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12853,6 +15665,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12875,6 +15691,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 3D>
 	*@param[in] P
@@ -12897,6 +15717,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -12919,6 +15743,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -12941,6 +15769,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -12963,6 +15795,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -12985,6 +15821,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -13007,6 +15847,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -13029,6 +15873,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -13051,6 +15899,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -13073,6 +15925,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube>
 	*@param[in] P
@@ -13095,6 +15951,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13117,6 +15977,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13139,6 +16003,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13161,6 +16029,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13183,6 +16055,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13205,6 +16081,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13227,6 +16107,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13249,6 +16133,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13271,6 +16159,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Buffer>
 	*@param[in] P
@@ -13293,6 +16185,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13315,6 +16211,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13337,6 +16237,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13359,6 +16263,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13381,6 +16289,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13403,6 +16315,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13425,6 +16341,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13447,6 +16367,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13469,6 +16393,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 1D, Array>
 	*@param[in] P
@@ -13491,6 +16419,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13513,6 +16445,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13535,6 +16471,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13557,6 +16497,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13579,6 +16523,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13601,6 +16549,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13623,6 +16575,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13645,6 +16601,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13667,6 +16627,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, Array>
 	*@param[in] P
@@ -13689,6 +16653,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13711,6 +16679,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13733,6 +16705,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13755,6 +16731,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13777,6 +16757,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13799,6 +16783,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13821,6 +16809,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13843,6 +16835,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13865,6 +16861,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, Cube, Array>
 	*@param[in] P
@@ -13887,6 +16887,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -13914,6 +16918,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -13941,6 +16949,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -13968,6 +16980,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -13995,6 +17011,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -14022,6 +17042,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -14049,6 +17073,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -14076,6 +17104,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -14103,6 +17135,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS>
 	*@param[in] P
@@ -14130,6 +17166,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14157,6 +17197,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14184,6 +17228,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14211,6 +17259,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14238,6 +17290,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14265,6 +17321,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14292,6 +17352,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14319,6 +17383,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14346,6 +17414,10 @@ namespace ast::expr
 			, std::move( data ) );
 	}
 	/**
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	StorageImage<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14377,6 +17449,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D>
 	*@param[in] P
@@ -14401,6 +17477,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D>
 	*@param[in] P
@@ -14425,6 +17505,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 3D>
 	*@param[in] P
@@ -14449,6 +17533,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube>
 	*@param[in] P
@@ -14473,6 +17561,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Buffer>
 	*@param[in] P
@@ -14497,6 +17589,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D, Array>
 	*@param[in] P
@@ -14521,6 +17617,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, Array>
 	*@param[in] P
@@ -14545,6 +17645,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube, Array>
 	*@param[in] P
@@ -14569,6 +17673,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS>
 	*@param[in] P
@@ -14598,6 +17706,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -14627,6 +17739,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D>
 	*@param[in] P
@@ -14651,6 +17767,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D>
 	*@param[in] P
@@ -14675,6 +17795,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 3D>
 	*@param[in] P
@@ -14699,6 +17823,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube>
 	*@param[in] P
@@ -14723,6 +17851,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Buffer>
 	*@param[in] P
@@ -14747,6 +17879,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D, Array>
 	*@param[in] P
@@ -14771,6 +17907,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, Array>
 	*@param[in] P
@@ -14795,6 +17935,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube, Array>
 	*@param[in] P
@@ -14819,6 +17963,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS>
 	*@param[in] P
@@ -14848,6 +17996,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS, Array>
 	*@param[in] P
@@ -14877,6 +18029,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D>
 	*@param[in] P
@@ -14901,6 +18057,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D>
 	*@param[in] P
@@ -14925,6 +18085,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D>
 	*@param[in] P
@@ -14949,6 +18113,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D>
 	*@param[in] P
@@ -14973,6 +18141,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D>
 	*@param[in] P
@@ -14997,6 +18169,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D>
 	*@param[in] P
@@ -15021,6 +18197,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 3D>
 	*@param[in] P
@@ -15045,6 +18225,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 3D>
 	*@param[in] P
@@ -15069,6 +18253,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 3D>
 	*@param[in] P
@@ -15093,6 +18281,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube>
 	*@param[in] P
@@ -15117,6 +18309,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube>
 	*@param[in] P
@@ -15141,6 +18337,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube>
 	*@param[in] P
@@ -15165,6 +18365,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Buffer>
 	*@param[in] P
@@ -15189,6 +18393,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Buffer>
 	*@param[in] P
@@ -15213,6 +18421,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Buffer>
 	*@param[in] P
@@ -15237,6 +18449,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D, Array>
 	*@param[in] P
@@ -15261,6 +18477,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D, Array>
 	*@param[in] P
@@ -15285,6 +18505,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D, Array>
 	*@param[in] P
@@ -15309,6 +18533,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, Array>
 	*@param[in] P
@@ -15333,6 +18561,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, Array>
 	*@param[in] P
@@ -15357,6 +18589,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, Array>
 	*@param[in] P
@@ -15381,6 +18617,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube, Array>
 	*@param[in] P
@@ -15405,6 +18645,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube, Array>
 	*@param[in] P
@@ -15429,6 +18673,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube, Array>
 	*@param[in] P
@@ -15453,6 +18701,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS>
 	*@param[in] P
@@ -15482,6 +18734,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS>
 	*@param[in] P
@@ -15511,6 +18767,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS>
 	*@param[in] P
@@ -15540,6 +18800,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS, Array>
 	*@param[in] P
@@ -15569,6 +18833,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS, Array>
 	*@param[in] P
@@ -15598,6 +18866,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS, Array>
 	*@param[in] P
@@ -15627,6 +18899,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D>
 	*@param[in] P
@@ -15651,6 +18927,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D>
 	*@param[in] P
@@ -15675,6 +18955,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 3D>
 	*@param[in] P
@@ -15699,6 +18983,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube>
 	*@param[in] P
@@ -15723,6 +19011,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Buffer>
 	*@param[in] P
@@ -15747,6 +19039,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D, Array>
 	*@param[in] P
@@ -15771,6 +19067,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, Array>
 	*@param[in] P
@@ -15795,6 +19095,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube, Array>
 	*@param[in] P
@@ -15819,6 +19123,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS>
 	*@param[in] P
@@ -15848,6 +19156,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -15877,6 +19189,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D>
 	*@param[in] P
@@ -15901,6 +19217,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D>
 	*@param[in] P
@@ -15925,6 +19245,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 3D>
 	*@param[in] P
@@ -15949,6 +19273,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube>
 	*@param[in] P
@@ -15973,6 +19301,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Buffer>
 	*@param[in] P
@@ -15997,6 +19329,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D, Array>
 	*@param[in] P
@@ -16021,6 +19357,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, Array>
 	*@param[in] P
@@ -16045,6 +19385,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube, Array>
 	*@param[in] P
@@ -16069,6 +19413,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS>
 	*@param[in] P
@@ -16098,6 +19446,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS, Array>
 	*@param[in] P
@@ -16127,6 +19479,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D>
 	*@param[in] P
@@ -16151,6 +19507,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D>
 	*@param[in] P
@@ -16175,6 +19535,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 3D>
 	*@param[in] P
@@ -16199,6 +19563,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube>
 	*@param[in] P
@@ -16223,6 +19591,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Buffer>
 	*@param[in] P
@@ -16247,6 +19619,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D, Array>
 	*@param[in] P
@@ -16271,6 +19647,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, Array>
 	*@param[in] P
@@ -16295,6 +19675,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube, Array>
 	*@param[in] P
@@ -16319,6 +19703,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS>
 	*@param[in] P
@@ -16348,6 +19736,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -16377,6 +19769,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D>
 	*@param[in] P
@@ -16401,6 +19797,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D>
 	*@param[in] P
@@ -16425,6 +19825,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 3D>
 	*@param[in] P
@@ -16449,6 +19853,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube>
 	*@param[in] P
@@ -16473,6 +19881,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Buffer>
 	*@param[in] P
@@ -16497,6 +19909,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D, Array>
 	*@param[in] P
@@ -16521,6 +19937,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, Array>
 	*@param[in] P
@@ -16545,6 +19965,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube, Array>
 	*@param[in] P
@@ -16569,6 +19993,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS>
 	*@param[in] P
@@ -16598,6 +20026,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS, Array>
 	*@param[in] P
@@ -16627,6 +20059,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D>
 	*@param[in] P
@@ -16651,6 +20087,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D>
 	*@param[in] P
@@ -16675,6 +20115,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 3D>
 	*@param[in] P
@@ -16699,6 +20143,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube>
 	*@param[in] P
@@ -16723,6 +20171,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Buffer>
 	*@param[in] P
@@ -16747,6 +20199,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D, Array>
 	*@param[in] P
@@ -16771,6 +20227,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, Array>
 	*@param[in] P
@@ -16795,6 +20255,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube, Array>
 	*@param[in] P
@@ -16819,6 +20283,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS>
 	*@param[in] P
@@ -16848,6 +20316,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -16877,6 +20349,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D>
 	*@param[in] P
@@ -16901,6 +20377,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D>
 	*@param[in] P
@@ -16925,6 +20405,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 3D>
 	*@param[in] P
@@ -16949,6 +20433,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube>
 	*@param[in] P
@@ -16973,6 +20461,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Buffer>
 	*@param[in] P
@@ -16997,6 +20489,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D, Array>
 	*@param[in] P
@@ -17021,6 +20517,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, Array>
 	*@param[in] P
@@ -17045,6 +20545,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube, Array>
 	*@param[in] P
@@ -17069,6 +20573,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS>
 	*@param[in] P
@@ -17098,6 +20606,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS, Array>
 	*@param[in] P
@@ -17127,6 +20639,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D>
 	*@param[in] P
@@ -17151,6 +20667,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D>
 	*@param[in] P
@@ -17175,6 +20695,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 3D>
 	*@param[in] P
@@ -17199,6 +20723,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube>
 	*@param[in] P
@@ -17223,6 +20751,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Buffer>
 	*@param[in] P
@@ -17247,6 +20779,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D, Array>
 	*@param[in] P
@@ -17271,6 +20807,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, Array>
 	*@param[in] P
@@ -17295,6 +20835,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube, Array>
 	*@param[in] P
@@ -17319,6 +20863,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS>
 	*@param[in] P
@@ -17348,6 +20896,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -17377,6 +20929,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D>
 	*@param[in] P
@@ -17401,6 +20957,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D>
 	*@param[in] P
@@ -17425,6 +20985,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 3D>
 	*@param[in] P
@@ -17449,6 +21013,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube>
 	*@param[in] P
@@ -17473,6 +21041,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Buffer>
 	*@param[in] P
@@ -17497,6 +21069,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D, Array>
 	*@param[in] P
@@ -17521,6 +21097,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, Array>
 	*@param[in] P
@@ -17545,6 +21125,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube, Array>
 	*@param[in] P
@@ -17569,6 +21153,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS>
 	*@param[in] P
@@ -17598,6 +21186,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS, Array>
 	*@param[in] P
@@ -17627,6 +21219,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D>
 	*@param[in] P
@@ -17651,6 +21247,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D>
 	*@param[in] P
@@ -17675,6 +21275,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 3D>
 	*@param[in] P
@@ -17699,6 +21303,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube>
 	*@param[in] P
@@ -17723,6 +21331,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Buffer>
 	*@param[in] P
@@ -17747,6 +21359,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D, Array>
 	*@param[in] P
@@ -17771,6 +21387,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, Array>
 	*@param[in] P
@@ -17795,6 +21415,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube, Array>
 	*@param[in] P
@@ -17819,6 +21443,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS>
 	*@param[in] P
@@ -17848,6 +21476,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -17877,6 +21509,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D>
 	*@param[in] P
@@ -17901,6 +21537,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D>
 	*@param[in] P
@@ -17925,6 +21565,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 3D>
 	*@param[in] P
@@ -17949,6 +21593,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube>
 	*@param[in] P
@@ -17973,6 +21621,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Buffer>
 	*@param[in] P
@@ -17997,6 +21649,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D, Array>
 	*@param[in] P
@@ -18021,6 +21677,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, Array>
 	*@param[in] P
@@ -18045,6 +21705,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube, Array>
 	*@param[in] P
@@ -18069,6 +21733,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS>
 	*@param[in] P
@@ -18098,6 +21766,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS, Array>
 	*@param[in] P
@@ -18127,6 +21799,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D>
 	*@param[in] P
@@ -18151,6 +21827,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D>
 	*@param[in] P
@@ -18175,6 +21855,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 3D>
 	*@param[in] P
@@ -18199,6 +21883,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube>
 	*@param[in] P
@@ -18223,6 +21911,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Buffer>
 	*@param[in] P
@@ -18247,6 +21939,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D, Array>
 	*@param[in] P
@@ -18271,6 +21967,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, Array>
 	*@param[in] P
@@ -18295,6 +21995,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube, Array>
 	*@param[in] P
@@ -18319,6 +22023,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS>
 	*@param[in] P
@@ -18348,6 +22056,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -18377,6 +22089,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D>
 	*@param[in] P
@@ -18401,6 +22117,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D>
 	*@param[in] P
@@ -18425,6 +22145,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 3D>
 	*@param[in] P
@@ -18449,6 +22173,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube>
 	*@param[in] P
@@ -18473,6 +22201,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Buffer>
 	*@param[in] P
@@ -18497,6 +22229,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D, Array>
 	*@param[in] P
@@ -18521,6 +22257,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, Array>
 	*@param[in] P
@@ -18545,6 +22285,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube, Array>
 	*@param[in] P
@@ -18569,6 +22313,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS>
 	*@param[in] P
@@ -18598,6 +22346,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS, Array>
 	*@param[in] P
@@ -18627,6 +22379,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D>
 	*@param[in] P
@@ -18651,6 +22407,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D>
 	*@param[in] P
@@ -18675,6 +22435,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D>
 	*@param[in] P
@@ -18699,6 +22463,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D>
 	*@param[in] P
@@ -18723,6 +22491,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D>
 	*@param[in] P
@@ -18747,6 +22519,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D>
 	*@param[in] P
@@ -18771,6 +22547,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 3D>
 	*@param[in] P
@@ -18795,6 +22575,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 3D>
 	*@param[in] P
@@ -18819,6 +22603,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 3D>
 	*@param[in] P
@@ -18843,6 +22631,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube>
 	*@param[in] P
@@ -18867,6 +22659,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube>
 	*@param[in] P
@@ -18891,6 +22687,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube>
 	*@param[in] P
@@ -18915,6 +22715,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Buffer>
 	*@param[in] P
@@ -18939,6 +22743,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Buffer>
 	*@param[in] P
@@ -18963,6 +22771,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Buffer>
 	*@param[in] P
@@ -18987,6 +22799,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D, Array>
 	*@param[in] P
@@ -19011,6 +22827,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D, Array>
 	*@param[in] P
@@ -19035,6 +22855,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 1D, Array>
 	*@param[in] P
@@ -19059,6 +22883,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, Array>
 	*@param[in] P
@@ -19083,6 +22911,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, Array>
 	*@param[in] P
@@ -19107,6 +22939,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, Array>
 	*@param[in] P
@@ -19131,6 +22967,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube, Array>
 	*@param[in] P
@@ -19155,6 +22995,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube, Array>
 	*@param[in] P
@@ -19179,6 +23023,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, Cube, Array>
 	*@param[in] P
@@ -19203,6 +23051,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS>
 	*@param[in] P
@@ -19232,6 +23084,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS>
 	*@param[in] P
@@ -19261,6 +23117,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS>
 	*@param[in] P
@@ -19290,6 +23150,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec4h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS, Array>
 	*@param[in] P
@@ -19319,6 +23183,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	vec2h
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS, Array>
 	*@param[in] P
@@ -19348,6 +23216,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	float
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Float, 2D, MS, Array>
 	*@param[in] P
@@ -19377,6 +23249,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D>
 	*@param[in] P
@@ -19406,6 +23282,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D>
 	*@param[in] P
@@ -19435,6 +23315,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 3D>
 	*@param[in] P
@@ -19464,6 +23348,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube>
 	*@param[in] P
@@ -19493,6 +23381,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Buffer>
 	*@param[in] P
@@ -19522,6 +23414,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 1D, Array>
 	*@param[in] P
@@ -19551,6 +23447,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, Array>
 	*@param[in] P
@@ -19580,6 +23480,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, Cube, Array>
 	*@param[in] P
@@ -19609,6 +23513,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS>
 	*@param[in] P
@@ -19643,6 +23551,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	uint
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<UInt, 2D, MS, Array>
 	*@param[in] P
@@ -19677,6 +23589,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D>
 	*@param[in] P
@@ -19706,6 +23622,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D>
 	*@param[in] P
@@ -19735,6 +23655,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 3D>
 	*@param[in] P
@@ -19764,6 +23688,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube>
 	*@param[in] P
@@ -19793,6 +23721,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Buffer>
 	*@param[in] P
@@ -19822,6 +23754,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 1D, Array>
 	*@param[in] P
@@ -19851,6 +23787,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, Array>
 	*@param[in] P
@@ -19880,6 +23820,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, Cube, Array>
 	*@param[in] P
@@ -19909,6 +23853,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS>
 	*@param[in] P
@@ -19943,6 +23891,10 @@ namespace ast::expr
 	/**
 	*@return
 	*	int
+	*@param exprCache
+	*	The expressions cache
+	*@param typesCache
+	*	The types cache
 	*@param image
 	*	Image<Int, 2D, MS, Array>
 	*@param[in] P

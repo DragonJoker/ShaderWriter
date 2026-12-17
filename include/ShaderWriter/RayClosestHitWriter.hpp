@@ -13,7 +13,7 @@ See LICENSE file in root folder
 namespace sdw
 {
 	/**
-	*name
+	*\name
 	*	RayClosestHit.
 	*/
 	/**@{*/
@@ -23,94 +23,194 @@ namespace sdw
 	struct RayClosestHitIn
 		: StructInstance
 	{
-		static constexpr ast::var::Flag FlagT = ast::var::Flag::eShaderInput;
+		static constexpr ast::var::Flag FlagT = ast::var::Flag::eShaderInput;	//!< The variable flag of this I/O structure.
 
+		/**
+		*\brief
+		*	Constructor, registers the ray closest hit input variable in the shader.
+		*\param[in] writer
+		*	The shader writer.
+		*/
 		SDW_API explicit RayClosestHitIn( ShaderWriter & writer );
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] writer
+		*	The shader writer.
+		*\param[in] expr
+		*	The expression holding the ray closest hit input variable.
+		*\param[in] enabled
+		*	Tells if the variable is enabled.
+		*/
 		SDW_API RayClosestHitIn( ShaderWriter & writer
 			, ast::expr::ExprPtr expr
 			, bool enabled = true );
 
+		/**
+		*\brief
+		*	Creates the ray closest hit input struct type, adding the builtin members if they are not already present.
+		*\param[in] cache
+		*	The types cache.
+		*\return
+		*	The type.
+		*/
 		SDW_API static ast::type::StructPtr makeType( ast::type::TypesCache & cache );
 
 		// Work dimensions
 		//in uvec3 gl_LaunchIDEXT;
-		U32Vec3 launchID;
+		U32Vec3 launchID;	//!< in uvec3 gl_LaunchIDEXT.
 		//in uvec3 gl_LaunchSizeEXT;
-		U32Vec3 launchSize;
+		U32Vec3 launchSize;	//!< in uvec3 gl_LaunchSizeEXT.
 
 		// Geometry instance ids
 		//in int gl_PrimitiveID;
-		Int32 primitiveID;
+		Int32 primitiveID;	//!< in int gl_PrimitiveID.
 		//in int gl_InstanceID;
-		Int32 instanceID;
+		Int32 instanceID;	//!< in int gl_InstanceID.
 		//in int gl_InstanceCustomIndexEXT;
-		Int32 instanceCustomIndex;
+		Int32 instanceCustomIndex;	//!< in int gl_InstanceCustomIndexEXT.
 		//in int gl_GeometryIndexEXT;
-		Int32 geometryIndex;
+		Int32 geometryIndex;	//!< in int gl_GeometryIndexEXT.
 
 		// World space parameters
 		//in vec3 gl_WorldRayOriginEXT;
-		Vec3 worldRayOrigin;
+		Vec3 worldRayOrigin;	//!< in vec3 gl_WorldRayOriginEXT.
 		//in vec3 gl_WorldRayDirectionEXT;
-		Vec3 worldRayDirection;
+		Vec3 worldRayDirection;	//!< in vec3 gl_WorldRayDirectionEXT.
 		//in vec3 gl_ObjectRayOriginEXT;
-		Vec3 objectRayOrigin;
+		Vec3 objectRayOrigin;	//!< in vec3 gl_ObjectRayOriginEXT.
 		//in vec3 gl_ObjectRayDirectionEXT;
-		Vec3 objectRayDirection;
+		Vec3 objectRayDirection;	//!< in vec3 gl_ObjectRayDirectionEXT.
 
 		// Ray parameters
 		//in float gl_RayTminEXT;
-		Float rayTmin;
+		Float rayTmin;	//!< in float gl_RayTminEXT.
 		//in float gl_RayTmaxEXT;
-		Float rayTmax;
+		Float rayTmax;	//!< in float gl_RayTmaxEXT.
 		//in uint gl_IncomingRayFlagsEXT;
-		UInt32 incomingRayFlags;
+		UInt32 incomingRayFlags;	//!< in uint gl_IncomingRayFlagsEXT.
 
 		// Ray hit info
 		//in uint gl_HitKindEXT;
-		UInt32 hitKind;
+		UInt32 hitKind;	//!< in uint gl_HitKindEXT.
 
 		// Transform matrices
 		//in mat4x3 gl_ObjectToWorldEXT;
-		Mat4x3 objectToWorld;
+		Mat4x3 objectToWorld;	//!< in mat4x3 gl_ObjectToWorldEXT.
 		//in mat4x3 gl_WorldToObjectEXT;
-		Mat4x3 worldToObject;
+		Mat4x3 worldToObject;	//!< in mat4x3 gl_WorldToObjectEXT.
 
-		Float hitT;
+		Float hitT;	//!< in float gl_HitTEXT (same builtin as rayTmax).
 	};
 
+	/**
+	*\brief
+	*	The ray closest hit shader main function signature.
+	*\tparam PayloadT
+	*	The ray payload data type.
+	*\tparam AttrT
+	*	The hit attribute data type.
+	*/
 	template< typename PayloadT, typename AttrT >
 	using RayClosestHitMainFuncT = std::function< void( RayClosestHitIn, RayPayloadInT< PayloadT >, HitAttributeT< AttrT > ) >;
 
+	/**
+	*\brief
+	*	Shader writer for ray tracing closest hit shaders.
+	*/
 	class RayClosestHitWriter
 		: public EntryPointWriter
 	{
 	public:
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] flags
+		*	The entry point function flags (combination of ast::stmt::FunctionFlag).
+		*\param[in] allocator
+		*	The allocator used by the shader.
+		*/
 		SDW_API explicit RayClosestHitWriter( uint32_t flags
 			, ShaderAllocator * allocator = nullptr );
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] builder
+		*	The shader builder to use (must be a ray closest hit or ray trace builder, otherwise an ast::Exception is thrown).
+		*\param[in] flags
+		*	The entry point function flags (combination of ast::stmt::FunctionFlag).
+		*/
 		SDW_API explicit RayClosestHitWriter( ShaderBuilder & builder
 			, uint32_t flags = 0 );
 
+		/**
+		*\brief
+		*	Constructor, without entry point function flags.
+		*\param[in] allocator
+		*	The allocator used by the shader.
+		*/
 		explicit RayClosestHitWriter( ShaderAllocator * allocator = nullptr )
 			: RayClosestHitWriter{ uint32_t( 0u ), allocator }
 		{
 		}
 
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] flag
+		*	The entry point function flag.
+		*\param[in] allocator
+		*	The allocator used by the shader.
+		*/
 		explicit RayClosestHitWriter( ast::stmt::FunctionFlag flag
 			, ShaderAllocator * allocator = nullptr )
 			: RayClosestHitWriter{ uint32_t( flag ), allocator }
 		{
 		}
 
+		/**
+		*\brief
+		*	Constructor.
+		*\param[in] builder
+		*	The shader builder to use (must be a ray closest hit or ray trace builder).
+		*\param[in] flag
+		*	The entry point function flag.
+		*/
 		RayClosestHitWriter( ShaderBuilder & builder
 			, ast::stmt::FunctionFlag flag )
 			: RayClosestHitWriter{ builder, uint32_t( flag ) }
 		{
 		}
 
+		/**
+		*\brief
+		*	Implements the ray closest hit shader's main function.
+		*\tparam PayloadT
+		*	The ray payload data type.
+		*\tparam AttrT
+		*	The hit attribute data type.
+		*\param[in] payloadLocation
+		*	The location of the incoming ray payload.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< typename PayloadT, typename AttrT >
 		void implementMainT( uint32_t payloadLocation
 			, RayClosestHitMainFuncT< PayloadT, AttrT > const & function );
+		/**
+		*\brief
+		*	Implements the ray closest hit shader's main function.
+		*\tparam PayloadT
+		*	The ray payload data type.
+		*\tparam AttrT
+		*	The hit attribute data type.
+		*\param[in] payload
+		*	The incoming ray payload.
+		*\param[in] attribute
+		*	The hit attribute.
+		*\param[in] function
+		*	The function holding the shader's main code.
+		*/
 		template< typename PayloadT, typename AttrT >
 		void implementMainT( RayPayloadInT< PayloadT > payload
 			, HitAttributeT< AttrT > attribute

@@ -10,9 +10,13 @@ This file is generated, don't modify it!
 
 namespace ast::expr
 {
+	/**
+	*\brief
+	*	The CombinedImageAccess values, generated from CombinedImageAccess.enum.
+	*/
 	enum class CombinedImageAccess: uint32_t
 	{
-		eUndefined,
+		eUndefined,//!< Undefined value.
 	// Texture Query Functions
 		eTextureSize1DF,
 		eTextureSize2DF,
@@ -485,8 +489,8 @@ namespace ast::expr
 		eTextureGatherOffsets2DArrayShadowF,
 
 	// Boundaries,
-		eCount,
-		eInvalid = ~( 0u ),
+		eCount,//!< Number of values.
+		eInvalid = ~( 0u ),//!< Invalid value.
 	};
 }
 

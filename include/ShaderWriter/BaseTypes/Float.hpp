@@ -7,6 +7,14 @@ See LICENSE file in root folder
 
 #include "ShaderWriter/BaseTypes/ArithmeticValue.hpp"
 
+/**
+*\brief
+*	User defined literal creating a Float value.
+*\param[in] value
+*	The literal value.
+*\return
+*	The Float value.
+*/
 inline sdw::Float operator ""_f( long double value )
 {
 	return sdw::Float{ float( value ) };

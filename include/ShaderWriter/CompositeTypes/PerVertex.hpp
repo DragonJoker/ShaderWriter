@@ -14,15 +14,31 @@ See LICENSE file in root folder
 
 namespace sdw
 {
+	/**
+	*\brief
+	*	The gl_PerVertex builtin block members.
+	*/
 	struct PerVertex
 	{
+		/**
+		*\brief
+		*	Constructor, retrieves the builtin members from the given instance.
+		*\param[in] instance
+		*	The struct instance holding the builtins.
+		*/
 		SDW_API explicit PerVertex( StructInstance const & instance );
 
-		Vec4 position;
-		Float pointSize;
-		Array< Float > clipDistance;
-		Array< Float > cullDistance;
+		Vec4 position; //!< The Position builtin.
+		Float pointSize; //!< The PointSize builtin.
+		Array< Float > clipDistance; //!< The ClipDistance builtin.
+		Array< Float > cullDistance; //!< The CullDistance builtin.
 
+		/**
+		*\brief
+		*	Declares the per vertex builtin members in the given IO struct, if not already present.
+		*\param[in,out] structType
+		*	The IO struct type.
+		*/
 		SDW_API static void fillType( ast::type::IOStruct & structType );
 	};
 }
