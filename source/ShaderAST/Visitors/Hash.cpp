@@ -48,7 +48,7 @@ namespace ast
 			}
 
 		private:
-			ExprVisitor( size_t & result )
+			explicit ExprVisitor( size_t & result )
 				: m_result{ result }
 			{
 			}
@@ -221,14 +221,14 @@ namespace ast
 			}
 
 		private:
-			StmtVisitor( size_t & result )
+			explicit StmtVisitor( size_t & result )
 				: stmt::Visitor{}
 				, m_result{ result }
 			{
 			}
 
 		protected:
-			size_t doSubmit( expr::Expr const & expr )
+			size_t doSubmit( expr::Expr const & expr )const
 			{
 				return ExprVisitor::submit( expr );
 			}
@@ -280,7 +280,7 @@ namespace ast
 				type::hashCombineT( m_result, getHash( *stmt->getInstanceType() ) );
 			}
 
-			void visitDemoteStmt( stmt::Demote const * stmt )
+			void visitDemoteStmt( stmt::Demote const * stmt )override
 			{
 			}
 
@@ -479,7 +479,7 @@ namespace ast
 				type::hashCombineT( m_result, getHash( *stmt->getInstanceType() ) );
 			}
 
-			void visitSimpleStmt( stmt::Simple const * stmt )
+			void visitSimpleStmt( stmt::Simple const * stmt )override
 			{
 				hashCombine( m_result, doSubmit( *stmt->getExpr() ) );
 			}
@@ -517,7 +517,7 @@ namespace ast
 				hashCombine( m_result, getHash( *stmt->getVariable() ) );
 			}
 
-			void visitWhileStmt( stmt::While const * stmt )
+			void visitWhileStmt( stmt::While const * stmt )override
 			{
 				hashCombine( m_result, doSubmit( *stmt->getCtrlExpr() ) );
 				visitContainerStmt( stmt );
