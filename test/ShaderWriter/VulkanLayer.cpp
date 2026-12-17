@@ -134,6 +134,7 @@ namespace test::vk
 		case VK_ERROR_PRESENT_TIMING_QUEUE_FULL_EXT: stream << "A present operation on a swapchain created with VK_SWAPCHAIN_CREATE_PRESENT_TIMING_BIT_EXT failed due to insufficient space in the swapchain’s internal results queue to hold requested present timing data."; break;
 #endif
 		case VK_RESULT_MAX_ENUM: stream << "vk_result_max_enum"; break;
+		default: stream << "Unknown Vulkan error code"; break;
 		}
 
 		std::cerr << stream.str() << std::endl;

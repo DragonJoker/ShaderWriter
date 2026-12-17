@@ -175,8 +175,6 @@ jobs:
     - name: Install necessary Clang++ version
       shell: bash
       run: |
-        sudo apt-get update
-        sudo apt-get install -y --no-install-recommends ccache clang clang++
         echo "CC=clang" >> $GITHUB_ENV
         echo "CXX=clang++" >> $GITHUB_ENV
     - name: Create Build Environment
