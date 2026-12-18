@@ -226,6 +226,9 @@ namespace
 
 			writer.implementMain( [&]( RayIntersectionIn in )
 				{
+					auto inType = in.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
 					auto ray = writer.declLocale< Ray >( "ray" );
 					ray.origin = in.worldRayOrigin;
 					ray.direction = in.worldRayDirection;

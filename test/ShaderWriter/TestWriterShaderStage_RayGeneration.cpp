@@ -41,9 +41,9 @@ namespace
 		sdwTestEnd()
 	}
 
-	TEST_F( RayGeneration, noPayload )
+	TEST_F( RayGeneration, base )
 	{
-		sdwTestBegin( "noPayload" );
+		sdwTestBegin( "base" );
 		using namespace sdw;
 		{
 			sdw::RayGenerationWriter writer{ &testCounts.allocator };
@@ -53,6 +53,9 @@ namespace
 
 			writer.implementMain( [&]( RayGenerationIn in )
 				{
+					auto inType = in.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
 					image.store( ivec2( in.launchID.xy() ), vec4( 0.5_f, 0.5_f, 0.5_f, 1.0_f ) );
 				} );
 			test::writeShader( writer

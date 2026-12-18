@@ -270,6 +270,17 @@ namespace
 			writer.implementMain( [&]( FragmentIn in
 				, FragmentOut out )
 				{
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eFragmentInput );
+					auto fragmentInputType = static_cast< ast::type::FragmentInputPtr >( inType );
+					astCheckEqual( fragmentInputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( fragmentInputType->getOrigin(), ast::FragmentOrigin::eUpperLeft );
+					astCheckEqual( fragmentInputType->getCenter(), ast::FragmentCenter::eHalfPixel );
+					astCheckEqual( fragmentInputType->getOrdering(), ast::InvocationOrdering::eNone );
+
+					auto outType = out.getType();
+					astRequire( outType->getKind() == ast::type::Kind::eStruct );
+
 					writer.declLocale( "clipDistance", in.clipDistance[0]);
 					writer.declLocale( "fragCoord", in.fragCoord );
 					writer.declLocale( "frontFacing", in.frontFacing );

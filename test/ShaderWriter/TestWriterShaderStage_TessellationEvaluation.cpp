@@ -374,6 +374,25 @@ namespace
 					, TrianglesTessPatchInT< VoidT > patchIn
 					, TessEvalDataOutT< VoidT > out )
 				{
+					auto listInType = listIn.getType();
+					astRequire( listInType->getRawKind() == ast::type::Kind::eTessellationEvaluationInput );
+					auto tessellationEvaluationInputType = static_cast< ast::type::TessellationEvaluationInputPtr >( listInType );
+					astCheckEqual( tessellationEvaluationInputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( tessellationEvaluationInputType->getInputVertices(), MaxPoints );
+
+					auto patchInType = patchIn.getType();
+					astRequire( patchInType->getRawKind() == ast::type::Kind::eTessellationInputPatch );
+					auto tessellationInputPatchType = static_cast< ast::type::TessellationInputPatchPtr >( patchInType );
+					astCheckEqual( tessellationInputPatchType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( tessellationInputPatchType->getDomain(), ast::type::PatchDomain::eTriangles );
+					astCheckEqual( tessellationInputPatchType->getLocation(), 6u );
+
+					auto inType = mainIn.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
+					auto outType = out.getType();
+					astRequire( outType->getRawKind() == ast::type::Kind::eStruct );
+
 					writer.declLocale( "patchVerticesIn", mainIn.patchVerticesIn );
 					writer.declLocale( "primitiveID", mainIn.primitiveID );
 

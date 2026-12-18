@@ -491,12 +491,25 @@ namespace
 			sdw::TaskWriter writer{ &testCounts.allocator };
 			writer.implementMainT< PayloadT >( SDW_TaskLocalSize( ThreadsPerWave, 1u, 1u )
 				, TaskPayloadOutT< PayloadT >{ writer }
-			, [&]( TaskIn in
-				, TaskPayloadOutT< PayloadT > payload )
-			{
-				payload.meshletIndices[0_u] = 1_u;
-				sdw::dispatchMesh( payload, 1_u );
-			} );
+				, [&]( TaskIn in
+					, TaskPayloadOutT< PayloadT > payload )
+				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getKind() == ast::type::Kind::eTaskPayload );
+					auto taskPayloadType = static_cast< ast::type::TaskPayloadPtr >( payloadType );
+					astCheckEqual( taskPayloadType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eComputeInput );
+					auto computeType = static_cast< ast::type::ComputeInputPtr >( inType );
+					astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( computeType->getLocalSizeX(), ThreadsPerWave );
+					astCheckEqual( computeType->getLocalSizeY(), 1u );
+					astCheckEqual( computeType->getLocalSizeZ(), 1u );
+
+					payload.meshletIndices[0_u] = 1_u;
+					sdw::dispatchMesh( payload, 1_u );
+				} );
 			test::expectError( "Invalid capability operand: 5"
 				, testCounts );
 			test::writeShader( writer

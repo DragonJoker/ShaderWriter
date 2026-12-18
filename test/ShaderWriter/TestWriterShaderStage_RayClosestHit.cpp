@@ -460,6 +460,22 @@ namespace
 					, RayPayloadInT< HitPayload > prd
 					, HitAttributeT< Vec2 > attribs )
 				{
+					auto payloadType = prd.getType();
+					astRequire( payloadType->getRawKind() == ast::type::Kind::eRayPayload );
+					auto rayPayloadType = static_cast< ast::type::RayPayloadPtr >( payloadType );
+					astCheckEqual( rayPayloadType->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( rayPayloadType->getDataType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( rayPayloadType->getLocation(), 0u );
+
+					auto attribsType = attribs.getType();
+					astRequire( attribsType->getRawKind() == ast::type::Kind::eHitAttribute );
+					auto hitAttributeType = static_cast< ast::type::HitAttributePtr >( attribsType );
+					astCheckEqual( hitAttributeType->getKind(), ast::type::Kind::eVec2F );
+					astCheckEqual( hitAttributeType->getDataType()->getKind(), ast::type::Kind::eVec2F );
+
+					auto inType = in.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
 					// Object data
 					auto objResource = writer.declLocale( "objResource", objDescs[writer.cast< UInt >( in.instanceCustomIndex )] );
 					auto indices = Indices( "indices", objResource.indexAddress );

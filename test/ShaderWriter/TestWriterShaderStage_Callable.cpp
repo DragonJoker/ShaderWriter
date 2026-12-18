@@ -111,6 +111,16 @@ namespace
 				, [&]( CallableIn in
 					, CallableDataInT< RayLight > data )
 				{
+					auto dataType = data.getType();
+					astRequire( dataType->getRawKind() == ast::type::Kind::eCallableData );
+					auto callableDataType = static_cast< ast::type::CallableDataPtr >( dataType );
+					astCheckEqual( callableDataType->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( callableDataType->getDataType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( callableDataType->getLocation(), 0u );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eStruct );
+
 					data.outLightDistance = 10000000.0_f;
 					data.outIntensity = 1.0_f;
 					data.outLightDir = normalize( -lightDirection );

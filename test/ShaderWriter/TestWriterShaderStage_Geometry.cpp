@@ -102,6 +102,21 @@ namespace
 				, PointList list
 				, PointStream out )
 				{
+					auto listType = list.getType();
+					astRequire( listType->getKind() == ast::type::Kind::eGeometryInput );
+					auto geometryInputType = static_cast< ast::type::GeometryInputPtr >( listType );
+					astCheckEqual( geometryInputType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto outType = out.getType();
+					astRequire( outType->getKind() == ast::type::Kind::eGeometryOutput );
+					auto geometryOutputType = static_cast< ast::type::GeometryOutputPtr >( outType );
+					astCheckEqual( geometryOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( geometryOutputType->getCount(), 1u );
+					astCheckEqual( geometryOutputType->getLayout(), ast::type::OutputLayout::ePointList );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eStruct );
+
 					writer.declLocale( "invocationID", in.invocationID );
 					writer.declLocale( "primitiveID", in.primitiveID );
 
@@ -132,6 +147,13 @@ namespace
 				, MyTriangleList list
 				, TriangleStream out )
 				{
+					auto outType = out.getType();
+					astRequire( outType->getKind() == ast::type::Kind::eGeometryOutput );
+					auto geometryOutputType = static_cast< ast::type::GeometryOutputPtr >( outType );
+					astCheckEqual( geometryOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( geometryOutputType->getCount(), 3u );
+					astCheckEqual( geometryOutputType->getLayout(), ast::type::OutputLayout::eTriangleStrip );
+
 					out.primitiveID = in.primitiveID;
 					out.vtx.position = vec4( list[0].position, 0.0_f ) + list[0].vtx.position;
 					out.append();

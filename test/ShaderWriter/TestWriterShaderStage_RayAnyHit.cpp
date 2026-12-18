@@ -297,6 +297,25 @@ namespace
 				, sdw::RayPayloadInT< sdw::Void > prd
 				, sdw::HitAttributeT< sdw::Void > attribs )
 				{
+					auto payloadType = prd.getType();
+					astRequire( payloadType->getRawKind() == ast::type::Kind::eRayPayload );
+					auto rayPayloadType = static_cast< ast::type::RayPayloadPtr >( payloadType );
+					astCheckEqual( rayPayloadType->getKind(), ast::type::Kind::eVoid );
+					astCheckEqual( rayPayloadType->getDataType()->getKind(), ast::type::Kind::eVoid );
+					astCheckEqual( rayPayloadType->getLocation(), 0u );
+
+					auto attribsType = attribs.getType();
+					astCheckEqual( &writer, attribs.getWriter() );
+					astCheck( attribs.getExpr() != nullptr );
+					astCheck( attribs.isEnabled() );
+					astRequire( attribsType->getRawKind() == ast::type::Kind::eHitAttribute );
+					auto hitAttributeType = static_cast< ast::type::HitAttributePtr >( attribsType );
+					astCheckEqual( hitAttributeType->getKind(), ast::type::Kind::eVoid );
+					astCheckEqual( hitAttributeType->getDataType()->getKind(), ast::type::Kind::eVoid );
+
+					auto inType = in.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
 					auto objResource = writer.declLocale( "objResource", objDescs[writer.cast< sdw::UInt >( in.instanceCustomIndex )] );
 					auto matIndices = MatIndices( "matIndices", objResource.materialIndexAddress );
 				} );

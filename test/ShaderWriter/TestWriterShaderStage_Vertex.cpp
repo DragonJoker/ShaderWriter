@@ -279,6 +279,12 @@ namespace
 			writer.implementMainT< VoidT, VoidT >( [&]( VertexInT< VoidT > in
 				, VertexOutT< VoidT > out )
 				{
+					auto inType = in.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
+					auto outType = out.getType();
+					astRequire( outType->getRawKind() == ast::type::Kind::eStruct );
+
 					writer.declLocale( "drawID", in.drawID );
 					writer.declLocale( "baseInstance", in.baseInstance );
 					writer.declLocale( "baseVertex", in.baseVertex );

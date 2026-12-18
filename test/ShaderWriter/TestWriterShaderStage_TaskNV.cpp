@@ -491,6 +491,19 @@ namespace
 				, [&]( TaskInNV in
 					, TaskPayloadOutNVT< PayloadT > payload )
 				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getKind() == ast::type::Kind::eTaskPayloadNV );
+					auto taskPayloadNVType = static_cast< ast::type::TaskPayloadNVPtr >( payloadType );
+					astCheckEqual( taskPayloadNVType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eComputeInput );
+					auto computeType = static_cast< ast::type::ComputeInputPtr >( inType );
+					astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( computeType->getLocalSizeX(), ThreadsPerWave );
+					astCheckEqual( computeType->getLocalSizeY(), 1u );
+					astCheckEqual( computeType->getLocalSizeZ(), 1u );
+
 					payload.meshletIndices[0_u] = 1_u;
 					payload.dispatchMesh( 1_u );
 				} );
