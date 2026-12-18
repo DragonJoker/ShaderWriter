@@ -907,6 +907,32 @@ namespace
 					, MeshVertexListOut vtxOut
 					, PointsMeshPrimitiveListOut primOut )
 				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getKind() == ast::type::Kind::eTaskPayloadIn );
+					auto taskPayloadType = static_cast< ast::type::TaskPayloadInPtr >( payloadType );
+					astCheckEqual( taskPayloadType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto vtxOutType = vtxOut.getType();
+					astRequire( vtxOutType->getKind() == ast::type::Kind::eMeshVertexOutput );
+					auto meshVertexOutputType = static_cast< ast::type::MeshVertexOutputPtr >( vtxOutType );
+					astCheckEqual( meshVertexOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshVertexOutputType->getMaxVertices(), 64u );
+
+					auto primOutType = primOut.getType();
+					astRequire( primOutType->getKind() == ast::type::Kind::eMeshPrimitiveOutput );
+					auto meshPrimitiveOutputType = static_cast< ast::type::MeshPrimitiveOutputPtr >( primOutType );
+					astCheckEqual( meshPrimitiveOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshPrimitiveOutputType->getMaxPrimitives(), 126u );
+					astCheckEqual( meshPrimitiveOutputType->getTopology(), ast::type::OutputTopology::ePoint );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eComputeInput );
+					auto computeType = static_cast< ast::type::ComputeInputPtr >( inType );
+					astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( computeType->getLocalSizeX(), 32u );
+					astCheckEqual( computeType->getLocalSizeY(), 1u );
+					astCheckEqual( computeType->getLocalSizeZ(), 1u );
+
 					primOut.setMeshOutputCounts( 1_u, 1_u );
 					primOut[0].primitiveIndex = 0_u;
 				} );
@@ -934,6 +960,32 @@ namespace
 					, MeshVertexListOut vtxOut
 					, PointsMeshPrimitiveListOut primOut )
 				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getKind() == ast::type::Kind::eTaskPayloadIn );
+					auto taskPayloadType = static_cast< ast::type::TaskPayloadInPtr >( payloadType );
+					astCheckEqual( taskPayloadType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto vtxOutType = vtxOut.getType();
+					astRequire( vtxOutType->getKind() == ast::type::Kind::eMeshVertexOutput );
+					auto meshVertexOutputType = static_cast< ast::type::MeshVertexOutputPtr >( vtxOutType );
+					astCheckEqual( meshVertexOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshVertexOutputType->getMaxVertices(), 64u );
+
+					auto primOutType = primOut.getType();
+					astRequire( primOutType->getKind() == ast::type::Kind::eMeshPrimitiveOutput );
+					auto meshPrimitiveOutputType = static_cast< ast::type::MeshPrimitiveOutputPtr >( primOutType );
+					astCheckEqual( meshPrimitiveOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshPrimitiveOutputType->getMaxPrimitives(), 126u );
+					astCheckEqual( meshPrimitiveOutputType->getTopology(), ast::type::OutputTopology::ePoint );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eComputeInput );
+					auto computeType = static_cast< ast::type::ComputeInputPtr >( inType );
+					astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( computeType->getLocalSizeX(), 32u );
+					astCheckEqual( computeType->getLocalSizeY(), 1u );
+					astCheckEqual( computeType->getLocalSizeZ(), 1u );
+
 					primOut.setMeshOutputCounts( 1_u, 1_u );
 					primOut[0].primitiveIndex = 0_u;
 				} );
@@ -960,6 +1012,32 @@ namespace
 					, MeshVertexListOut vtxOut
 					, LinesMeshPrimitiveListOut primOut )
 				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getKind() == ast::type::Kind::eTaskPayloadIn );
+					auto taskPayloadType = static_cast< ast::type::TaskPayloadInPtr >( payloadType );
+					astCheckEqual( taskPayloadType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto vtxOutType = vtxOut.getType();
+					astRequire( vtxOutType->getKind() == ast::type::Kind::eMeshVertexOutput );
+					auto meshVertexOutputType = static_cast< ast::type::MeshVertexOutputPtr >( vtxOutType );
+					astCheckEqual( meshVertexOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshVertexOutputType->getMaxVertices(), 64u );
+
+					auto primOutType = primOut.getType();
+					astRequire( primOutType->getKind() == ast::type::Kind::eMeshPrimitiveOutput );
+					auto meshPrimitiveOutputType = static_cast< ast::type::MeshPrimitiveOutputPtr >( primOutType );
+					astCheckEqual( meshPrimitiveOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshPrimitiveOutputType->getMaxPrimitives(), 126u );
+					astCheckEqual( meshPrimitiveOutputType->getTopology(), ast::type::OutputTopology::eLine );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eComputeInput );
+					auto computeType = static_cast< ast::type::ComputeInputPtr >( inType );
+					astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( computeType->getLocalSizeX(), 32u );
+					astCheckEqual( computeType->getLocalSizeY(), 1u );
+					astCheckEqual( computeType->getLocalSizeZ(), 1u );
+
 					primOut.setMeshOutputCounts( 2_u, 1_u );
 					primOut[0].primitiveIndex = uvec2( 0_u, 1_u );
 				} );
@@ -987,6 +1065,32 @@ namespace
 					, MeshVertexListOut vtxOut
 					, LinesMeshPrimitiveListOut primOut )
 				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getKind() == ast::type::Kind::eTaskPayloadIn );
+					auto taskPayloadType = static_cast< ast::type::TaskPayloadInPtr >( payloadType );
+					astCheckEqual( taskPayloadType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto vtxOutType = vtxOut.getType();
+					astRequire( vtxOutType->getKind() == ast::type::Kind::eMeshVertexOutput );
+					auto meshVertexOutputType = static_cast< ast::type::MeshVertexOutputPtr >( vtxOutType );
+					astCheckEqual( meshVertexOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshVertexOutputType->getMaxVertices(), 64u );
+
+					auto primOutType = primOut.getType();
+					astRequire( primOutType->getKind() == ast::type::Kind::eMeshPrimitiveOutput );
+					auto meshPrimitiveOutputType = static_cast< ast::type::MeshPrimitiveOutputPtr >( primOutType );
+					astCheckEqual( meshPrimitiveOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshPrimitiveOutputType->getMaxPrimitives(), 126u );
+					astCheckEqual( meshPrimitiveOutputType->getTopology(), ast::type::OutputTopology::eLine );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eComputeInput );
+					auto computeType = static_cast< ast::type::ComputeInputPtr >( inType );
+					astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( computeType->getLocalSizeX(), 32u );
+					astCheckEqual( computeType->getLocalSizeY(), 1u );
+					astCheckEqual( computeType->getLocalSizeZ(), 1u );
+
 					primOut.setMeshOutputCounts( 2_u, 1_u );
 					primOut[0].primitiveIndex = uvec2( 0_u, 1_u );
 				} );
@@ -1013,6 +1117,32 @@ namespace
 					, MeshVertexListOut vtxOut
 					, TrianglesMeshPrimitiveListOut primOut )
 				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getKind() == ast::type::Kind::eTaskPayloadIn );
+					auto taskPayloadType = static_cast< ast::type::TaskPayloadInPtr >( payloadType );
+					astCheckEqual( taskPayloadType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto vtxOutType = vtxOut.getType();
+					astRequire( vtxOutType->getKind() == ast::type::Kind::eMeshVertexOutput );
+					auto meshVertexOutputType = static_cast< ast::type::MeshVertexOutputPtr >( vtxOutType );
+					astCheckEqual( meshVertexOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshVertexOutputType->getMaxVertices(), 64u );
+
+					auto primOutType = primOut.getType();
+					astRequire( primOutType->getKind() == ast::type::Kind::eMeshPrimitiveOutput );
+					auto meshPrimitiveOutputType = static_cast< ast::type::MeshPrimitiveOutputPtr >( primOutType );
+					astCheckEqual( meshPrimitiveOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshPrimitiveOutputType->getMaxPrimitives(), 126u );
+					astCheckEqual( meshPrimitiveOutputType->getTopology(), ast::type::OutputTopology::eTriangle );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eComputeInput );
+					auto computeType = static_cast< ast::type::ComputeInputPtr >( inType );
+					astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( computeType->getLocalSizeX(), 32u );
+					astCheckEqual( computeType->getLocalSizeY(), 1u );
+					astCheckEqual( computeType->getLocalSizeZ(), 1u );
+
 					primOut.setMeshOutputCounts( 3_u, 1_u );
 					primOut[0].primitiveIndex = uvec3( 0_u, 1_u, 2_u );
 				} );
@@ -1040,6 +1170,32 @@ namespace
 					, MeshVertexListOut vtxOut
 					, TrianglesMeshPrimitiveListOut primOut )
 				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getKind() == ast::type::Kind::eTaskPayloadIn );
+					auto taskPayloadType = static_cast< ast::type::TaskPayloadInPtr >( payloadType );
+					astCheckEqual( taskPayloadType->getType()->getKind(), ast::type::Kind::eStruct );
+
+					auto vtxOutType = vtxOut.getType();
+					astRequire( vtxOutType->getKind() == ast::type::Kind::eMeshVertexOutput );
+					auto meshVertexOutputType = static_cast< ast::type::MeshVertexOutputPtr >( vtxOutType );
+					astCheckEqual( meshVertexOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshVertexOutputType->getMaxVertices(), 64u );
+
+					auto primOutType = primOut.getType();
+					astRequire( primOutType->getKind() == ast::type::Kind::eMeshPrimitiveOutput );
+					auto meshPrimitiveOutputType = static_cast< ast::type::MeshPrimitiveOutputPtr >( primOutType );
+					astCheckEqual( meshPrimitiveOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( meshPrimitiveOutputType->getMaxPrimitives(), 126u );
+					astCheckEqual( meshPrimitiveOutputType->getTopology(), ast::type::OutputTopology::eTriangle );
+
+					auto inType = in.getType();
+					astRequire( inType->getKind() == ast::type::Kind::eComputeInput );
+					auto computeType = static_cast< ast::type::ComputeInputPtr >( inType );
+					astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( computeType->getLocalSizeX(), 32u );
+					astCheckEqual( computeType->getLocalSizeY(), 1u );
+					astCheckEqual( computeType->getLocalSizeZ(), 1u );
+
 					primOut.setMeshOutputCounts( 3_u, 1_u );
 					primOut[0].primitiveIndex = uvec3( 0_u, 1_u, 2_u );
 				} );

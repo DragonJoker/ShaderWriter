@@ -86,6 +86,16 @@ namespace
 			writer.implementMainT< HitPayload >( RayPayloadInT< HitPayload >{ writer, 0u }
 				, [&]( RayMissIn in, RayPayloadInT< HitPayload > payload )
 				{
+					auto payloadType = payload.getType();
+					astRequire( payloadType->getRawKind() == ast::type::Kind::eRayPayload );
+					auto rayPayloadType = static_cast< ast::type::RayPayloadPtr >( payloadType );
+					astCheckEqual( rayPayloadType->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( rayPayloadType->getDataType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( rayPayloadType->getLocation(), 0u );
+
+					auto inType = in.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
 					payload.hitValue = clearColor.xyz() * 0.8_f;
 				} );
 			test::writeShader( writer

@@ -87,6 +87,13 @@ namespace
 
 		writer.implementMainT< VoidT >( 16u, 16u, [&]( ComputeIn in )
 			{
+				auto type = in.getType();
+				astRequire( type->getKind() == ast::type::Kind::eComputeInput );
+				auto computeType = static_cast< ast::type::ComputeInputPtr >( type );
+				astCheckEqual( computeType->getType()->getKind(), ast::type::Kind::eStruct );
+				astCheckEqual( computeType->getLocalSizeX(), 16u );
+				astCheckEqual( computeType->getLocalSizeY(), 16u );
+				astCheckEqual( computeType->getLocalSizeZ(), 1u );
 			} );
 
 		test::writeShader( writer.getShader()

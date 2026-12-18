@@ -1249,17 +1249,17 @@ namespace
 					, Float const & b )
 				{
 					auto avgDistance = writer.declLocale( "avgDistance"
-						, ( a + b ) / 2.0_f );
+						, writer.cast< sdw::Double >( a + b ) / 2.0_d );
 
-					sdwIF( writer, avgDistance <= 20.0_f )
+					sdwIF( writer, avgDistance <= 20.0_d )
 					{
 						writer.returnStmt( 256.0_f );
 					}
-					sdwELSEIF( avgDistance <= 50.0_f )
+					sdwELSEIF( avgDistance <= 50.0_d )
 					{
 						writer.returnStmt( 128.0_f );
 					}
-					sdwELSEIF( avgDistance <= 100.0_f )
+					sdwELSEIF( avgDistance <= 100.0_d )
 					{
 						writer.returnStmt( 64.0_f );
 					}

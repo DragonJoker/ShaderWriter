@@ -98,9 +98,10 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "m_memberOptDis";
-			sdw::PushConstantBuffer bo{ writer, "PCB", ast::type::MemoryLayout::eStd140 };
+			sdw::PushConstantBuffer bo{ writer, "PCB", ast::type::MemoryLayout::eStd140, false };
 			auto value = bo.template declMember< T >( name, false );
 			bo.end();
+			astCheck( !bo.isEnabled() );
 			astCheck( !value.isEnabled() );
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
 			astCheck( getArraySize( value.getType() ) == sdw::type::NotArray );
@@ -111,8 +112,7 @@ namespace
 			astCheck( getArraySize( retrieved.getType() ) == sdw::type::NotArray );
 			astRequire( retrieved.getExpr()->getKind() == sdw::expr::Kind::eIdentifier );
 			astCheck( static_cast< sdw::expr::Identifier const & >( *value.getExpr() ).getVariable()->getName() == name );
-			auto & stmt = *shader.getStatements()->back();
-			astRequire( stmt.getKind() == sdw::stmt::Kind::ePushConstantsBufferDecl );
+			astRequire( shader.getStatements()->empty() );
 			DummyMain;
 
 			if constexpr ( std::is_same_v< T, sdw::UInt16 >
@@ -141,9 +141,10 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "m_memberOptDisArray";
-			sdw::PushConstantBuffer bo{ writer, "PCB", ast::type::MemoryLayout::eStd140 };
+			sdw::PushConstantBuffer bo{ writer, "PCB", ast::type::MemoryLayout::eStd140, false };
 			auto value = bo.template declMember< T >( name, 4u, false );
 			bo.end();
+			astCheck( !bo.isEnabled() );
 			astCheck( !value.isEnabled() );
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
 			astCheck( getArraySize( value.getType() ) == 4u );
@@ -154,8 +155,7 @@ namespace
 			astCheck( getArraySize( retrieved.getType() ) == 4u );
 			astRequire( retrieved.getExpr()->getKind() == sdw::expr::Kind::eIdentifier );
 			astCheck( static_cast< sdw::expr::Identifier const & >( *value.getExpr() ).getVariable()->getName() == name );
-			auto & stmt = *shader.getStatements()->back();
-			astRequire( stmt.getKind() == sdw::stmt::Kind::ePushConstantsBufferDecl );
+			astRequire( shader.getStatements()->empty() );
 			DummyMain;
 
 			if constexpr ( std::is_same_v< T, sdw::UInt16 >
@@ -184,9 +184,10 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "m_memberOptEn";
-			sdw::PushConstantBuffer bo{ writer, "PCB", ast::type::MemoryLayout::eStd140 };
+			sdw::PushConstantBuffer bo{ writer, "PCB", ast::type::MemoryLayout::eStd140, true };
 			auto value = bo.template declMember< T >( name, true );
 			bo.end();
+			astCheck( bo.isEnabled() );
 			astCheck( value.isEnabled() );
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
 			astCheck( getArraySize( value.getType() ) == sdw::type::NotArray );
@@ -227,9 +228,10 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "m_memberOptEnArray";
-			sdw::PushConstantBuffer bo{ writer, "PCB", ast::type::MemoryLayout::eStd140 };
+			sdw::PushConstantBuffer bo{ writer, "PCB", ast::type::MemoryLayout::eStd140, true };
 			auto value = bo.template declMember< T >( name, 4u, true );
 			bo.end();
+			astCheck( bo.isEnabled() );
 			astCheck( value.isEnabled() );
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
 			astCheck( getArraySize( value.getType() ) == 4u );

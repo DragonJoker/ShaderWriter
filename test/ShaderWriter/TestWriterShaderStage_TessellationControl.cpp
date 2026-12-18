@@ -370,6 +370,21 @@ namespace
 					, TessControlListInT< VoidT, MaxPoints > listIn
 					, TrianglesTessPatchOutT< VoidT > patchOut )
 				{
+					auto listInType = listIn.getType();
+					astRequire( listInType->getRawKind() == ast::type::Kind::eTessellationControlInput );
+					auto tessellationControlInputType = static_cast< ast::type::TessellationControlInputPtr >( listInType );
+					astCheckEqual( tessellationControlInputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( tessellationControlInputType->getInputVertices(), MaxPoints );
+
+					auto patchOutType = patchOut.getType();
+					astRequire( patchOutType->getRawKind() == ast::type::Kind::eTessellationOutputPatch );
+					auto tessellationOutputPatchType = static_cast< ast::type::TessellationOutputPatchPtr >( patchOutType );
+					astCheckEqual( tessellationOutputPatchType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( tessellationOutputPatchType->getLocation(), 6u );
+
+					auto inType = in.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
 					patchOut.tessLevelOuter[0] = listIn[in.primitiveID].vtx.position.w();
 					patchOut.tessLevelOuter[0] = listIn[0].vtx.position.w();
 					patchOut.tessLevelOuter[1] = 2.0_f;
@@ -385,6 +400,25 @@ namespace
 					, TessControlListInT< VoidT, MaxPoints > listIn
 					, TrianglesTessControlListOutT< VoidT > listOut )
 				{
+					auto listOutType = listOut.getType();
+					astRequire( listOutType->getRawKind() == ast::type::Kind::eTessellationControlOutput );
+					auto tessellationControlOutputType = static_cast< ast::type::TessellationControlOutputPtr >( listOutType );
+					astCheckEqual( tessellationControlOutputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( tessellationControlOutputType->getDomain(), ast::type::PatchDomain::eTriangles );
+					astCheckEqual( tessellationControlOutputType->getPartitioning(), ast::type::Partitioning::eEqual );
+					astCheckEqual( tessellationControlOutputType->getTopology(), ast::type::OutputTopology::ePoint );
+					astCheckEqual( tessellationControlOutputType->getOrder(), ast::type::PrimitiveOrdering::eCCW );
+					astCheckEqual( tessellationControlOutputType->getOutputVertices(), 1u );
+
+					auto listInType = listIn.getType();
+					astRequire( listInType->getRawKind() == ast::type::Kind::eTessellationControlInput );
+					auto tessellationControlInputType = static_cast< ast::type::TessellationControlInputPtr >( listInType );
+					astCheckEqual( tessellationControlInputType->getType()->getKind(), ast::type::Kind::eStruct );
+					astCheckEqual( tessellationControlInputType->getInputVertices(), MaxPoints );
+
+					auto inType = in.getType();
+					astRequire( inType->getRawKind() == ast::type::Kind::eStruct );
+
 					writer.declLocale( "invocationID", in.invocationID );
 					writer.declLocale( "primitiveID", in.primitiveID );
 
