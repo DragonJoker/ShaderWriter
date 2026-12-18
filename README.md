@@ -15,7 +15,7 @@ ShaderAST holds the base architecture (expressions and statements, roughly) used
 
 ShaderWriter is based on ShaderAST, and is fully typed, to be able to write GLSL-like shaders in C++.
 
-The compiler libraries allow exporting the generated AST in either of these shader languages. 
+The compiler libraries allow exporting the generated AST in either of these shader languages.
 
 ## How to build
 ### Using packages repositories
@@ -58,7 +58,8 @@ struct PosColT
 void vertex()
 {
 	using namespace sdw;
-	VertexWriter writer;
+	ast::ShaderAllocator allocator;
+	VertexWriter writer{ &allocator };
 
 	writer.implementMainT< PosColT, PosColT >( [&]( VertexInT< PosColT > in
 		, VertexOutT< PosColT > out )
@@ -69,15 +70,19 @@ void vertex()
 		} );
 
 	// Select your weapon !
-	auto glsl = compileGlsl( writer.getShader()
+	auto glslSource = glsl::compileGlsl( *allocator.getBlock()
+		, writer.getShader()
 		, SpecialisationInfo{}
 		, glsl::GlslConfig{} );
-	auto hlsl = compileHlsl( writer.getShader()
+	auto hlslSource = hlsl::compileHlsl( *allocator.getBlock()
+		, writer.getShader()
 		, SpecialisationInfo{}
 		, hlsl::HlslConfig{} );
-	auto binSpirV = serialiseSpirv( writer.getShader()
+	auto binSpirV = spirv::serialiseSpirv( *allocator.getBlock()
+		, writer.getShader()
 		, spirv::SpirVConfig{} );
-	auto textSpirV = writeSpirv( writer.getShader()
+	auto textSpirV = spirv::writeSpirv( *allocator.getBlock()
+		, writer.getShader()
 		, spirv::SpirVConfig{} );
 }
 ```
