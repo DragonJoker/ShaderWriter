@@ -17,7 +17,8 @@ namespace ast
 
 	BuddyAllocator::BuddyAllocator( uint32_t numLevels
 		, uint32_t minBlockSize )
-		: m_memory{ minBlockSize * ( 1u << numLevels ) }
+		: m_size{ size_t( minBlockSize ) * ( size_t( 1u ) << numLevels ) }
+		, m_memory{ std::make_unique_for_overwrite< std::byte[] >( m_size ) }
 		, m_numLevels{ numLevels }
 		, m_minBlockSize{ minBlockSize }
 	{
@@ -84,17 +85,17 @@ namespace ast
 
 	size_t BuddyAllocator::getTotalSize()const
 	{
-		return m_memory.size();
+		return m_size;
 	}
 
 	BuddyAllocator::PointerType BuddyAllocator::getPointer( uint32_t offset )
 	{
-		return m_memory.data() + offset;
+		return m_memory.get() + offset;
 	}
 
 	size_t BuddyAllocator::getOffset( ConstPointerType pointer )const
 	{
-		return size_t( pointer - m_memory.data() );
+		return size_t( pointer - m_memory.get() );
 	}
 
 	uint32_t BuddyAllocator::doGetLevel( size_t size )const
@@ -276,7 +277,9 @@ namespace ast
 
 	ShaderAllocator::ShaderAllocator( AllocationMode allocationMode )
 		: m_allocationMode{ allocationMode }
-		, m_currentMemory{ &m_memory.emplace_back() }
+		, m_currentMemory{ allocationMode == AllocationMode::eIncremental
+			? &m_memory.emplace_back( Memory::BlockAllocSize )
+			: &m_memory.emplace_back() }
 	{
 	}
 
@@ -291,7 +294,7 @@ namespace ast
 
 		if ( m_allocationMode == AllocationMode::eIncremental )
 		{
-			if ( wholeSize > m_currentMemory->data->size() - m_currentMemory->offset )
+			if ( wholeSize > m_currentMemory->size - m_currentMemory->offset )
 			{
 				if ( m_pending.empty() )
 				{
@@ -303,7 +306,7 @@ namespace ast
 						, m_pending.end()
 						, [wholeSize]( Memory const & lookup )
 						{
-							return wholeSize <= lookup.data->size() - lookup.offset;
+							return wholeSize <= lookup.size - lookup.offset;
 						} );
 
 					if ( it == m_pending.end() )
@@ -318,7 +321,7 @@ namespace ast
 				}
 			}
 
-			auto result = m_currentMemory->data->data() + m_currentMemory->offset;
+			auto result = m_currentMemory->data.get() + m_currentMemory->offset;
 			m_currentMemory->offset += wholeSize;
 			m_maxAllocated = std::max( m_maxAllocated
 				, std::distance( m_memory.data(), m_currentMemory ) * Memory::BlockAllocSize + m_currentMemory->offset );
