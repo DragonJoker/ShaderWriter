@@ -270,7 +270,7 @@ namespace test
 
 	int testsMain( int argc, char ** argv, std::string_view testSuiteName )
 	{
-		std::locale::global( std::locale{ "C" } );
+		std::locale::global( std::locale::classic() );
 		testing::InitGoogleTest( &argc, argv );
 		auto suite = new test::TestSuite{ std::string{ testSuiteName } };
 		testing::AddGlobalTestEnvironment( suite );

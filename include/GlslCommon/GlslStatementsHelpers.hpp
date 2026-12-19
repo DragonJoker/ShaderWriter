@@ -357,7 +357,7 @@ namespace glsl
 	inline std::string writeValue( ValueT const & v )
 	{
 		std::stringstream stream;
-		stream.imbue( std::locale{ "C" } );
+		stream.imbue( std::locale::classic() );
 		stream << v;
 		return stream.str();
 	}

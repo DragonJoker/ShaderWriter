@@ -1466,7 +1466,7 @@ namespace ast::debug
 
 		void visitLiteralExpr( expr::Literal const * expr )override
 		{
-			std::locale loc{ "C" };
+			std::locale const & loc = std::locale::classic();
 			std::stringstream stream;
 			stream.imbue( loc );
 
