@@ -8,6 +8,9 @@
 #include "Common.hpp"
 #include "WriterCommonHelpers.hpp"
 
+#include <set>
+#include <vector>
+
 #if defined( _WIN32 )
 #	if defined( TestWriterCommon_EXPORTS )
 #		define SDWTest_API __declspec( dllexport )
@@ -142,6 +145,9 @@ namespace test
 			}
 
 			std::string expectedError;
+			// SPIR-V binaries (with their validation parameters) for which the device independent checks
+			// (SPIRV-Tools, SPIRV-Cross, parsing) already passed, during this test.
+			std::set< std::vector< uint32_t > > validatedSpirV;
 
 		private:
 			SDWTest_API void doInitialise()override;
