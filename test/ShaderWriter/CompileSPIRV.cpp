@@ -163,7 +163,7 @@ namespace test
 			}
 
 			std::stringstream stream;
-			stream.imbue( std::locale{ "C" } );
+			stream.imbue( std::locale::classic() );
 			bool isError{ false };
 
 			switch ( messageSeverity )

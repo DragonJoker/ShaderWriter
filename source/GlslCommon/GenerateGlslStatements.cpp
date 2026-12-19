@@ -2087,7 +2087,7 @@ namespace glsl
 
 			void visitLiteralExpr( ast::expr::Literal const * expr )override
 			{
-				std::locale loc{ "C" };
+				std::locale const & loc = std::locale::classic();
 				std::stringstream stream;
 				stream.imbue( loc );
 

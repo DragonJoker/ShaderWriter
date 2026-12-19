@@ -331,7 +331,7 @@ namespace test::sdw_test
 	{
 		indent = std::string{};
 		std::stringstream stream;
-		stream.imbue( std::locale{ "C" } );
+		stream.imbue( std::locale::classic() );
 		stream << rhs;
 		return stream.str();
 	}

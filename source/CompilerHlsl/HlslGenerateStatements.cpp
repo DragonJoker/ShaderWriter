@@ -406,7 +406,7 @@ namespace hlsl
 				, uint32_t year = MAIN_VERSION_YEAR )
 			{
 				std::stringstream stream;
-				stream.imbue( std::locale{ "C" } );
+				stream.imbue( std::locale::classic() );
 				stream << major << "." << minor << "." << build << "-" << year;
 				return stream.str();
 			}
@@ -770,7 +770,7 @@ namespace hlsl
 
 			void visitLiteralExpr( ast::expr::Literal const * expr )override
 			{
-				std::locale loc{ "C" };
+				std::locale const & loc = std::locale::classic();
 				std::stringstream stream;
 				stream.imbue( loc );
 

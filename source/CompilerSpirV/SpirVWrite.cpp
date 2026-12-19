@@ -18,8 +18,7 @@ namespace spirv
 		static std::stringstream getStream()
 		{
 			std::stringstream stream;
-			std::locale loc{ "C" };
-			stream.imbue( loc );
+			stream.imbue( std::locale::classic() );
 			return stream;
 		}
 

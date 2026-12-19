@@ -22,7 +22,7 @@ namespace spirv::debug
 			, uint32_t year = MAIN_VERSION_YEAR )
 		{
 			std::stringstream stream;
-			stream.imbue( std::locale{ "C" } );
+			stream.imbue( std::locale::classic() );
 			stream << major << "." << minor << "." << build << "-" << year;
 			return stream.str();
 		}

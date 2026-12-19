@@ -41,7 +41,7 @@ namespace test
 
 				if ( m_prvLoc.name() != "C" )
 				{
-					std::locale::global( std::locale{ "C" } );
+					std::locale::global( std::locale::classic() );
 				}
 			}
 
