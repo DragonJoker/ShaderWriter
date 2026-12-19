@@ -350,7 +350,7 @@ namespace test::sdw_test
 			}
 
 #endif
-			astCheckNoThrow( spirv::parseSpirv( shader.getAllocator(), stage, spirv ) )
+			astCheckNoThrow( spirv::parseSpirv( *testCounts.allocatorBlock, stage, spirv ) )
 
 			return isValidated && isToolsValidated;
 		}
