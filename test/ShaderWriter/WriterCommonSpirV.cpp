@@ -316,19 +316,25 @@ namespace test::sdw_test
 			, ::ast::stmt::Container * statements
 			, ::ast::ShaderStage stage
 			, std::vector< uint32_t > const & spirv
-			, std::string const & text
 			, ::ast::SpecialisationInfo const & specialisation
 			, sdw_test::TestCounts & testCounts
 			, uint32_t infoIndex
 			, Compilers const & compilers
 			, bool availableExtensions
 			, spirv::SpirVExtensionSet const & requiredExtensions
+			, bool deviceChecksOnly
 			, std::string & errors )
 		{
 			std::string validateErrors;
 			auto isValidated = validateGeneratedSpirV( shader, statements, stage, spirv, testCounts, specialisation, infoIndex, availableExtensions, validateErrors );
 			if ( !isValidated )
 				errors += validateErrors;
+
+			if ( deviceChecksOnly )
+			{
+				// The device independent checks already passed for this exact binary.
+				return isValidated;
+			}
 
 			std::string toolsErrors;
 			auto isToolsValidated = toolsValidateSpirV( spirv, testCounts, infoIndex, toolsErrors );
@@ -337,22 +343,42 @@ namespace test::sdw_test
 
 #if SDW_Test_HasSpirVCross
 
-			if ( auto crossGlsl = validateSpirVToGlsl( spirv, stage, testCounts, compilers, requiredExtensions );
-				!crossGlsl.empty() )
-			{
-				errors += printShader( "SPIRV-Cross GLSL", crossGlsl, true );
-			}
-
-			if ( auto crossHlsl = validateSpirVToHlsl( spirv, stage, testCounts, compilers, requiredExtensions );
-				!crossHlsl.empty() )
-			{
-				errors += printShader( "SPIRV-Cross HLSL", crossHlsl, true );
-			}
+			auto crossGlsl = validateSpirVToGlsl( spirv, stage, testCounts, compilers, requiredExtensions );
+			auto crossHlsl = validateSpirVToHlsl( spirv, stage, testCounts, compilers, requiredExtensions );
 
 #endif
 			astCheckNoThrow( spirv::parseSpirv( *testCounts.allocatorBlock, stage, spirv ) )
 
-			return isValidated && isToolsValidated;
+			auto result = isValidated && isToolsValidated;
+
+#if SDW_Test_HasSpirVCross
+
+			if ( !result )
+			{
+				// The SPIRV-Cross outputs are only displayed alongside the errors.
+				if ( !crossGlsl.empty() )
+					errors += printShader( "SPIRV-Cross GLSL", crossGlsl, true );
+
+				if ( !crossHlsl.empty() )
+					errors += printShader( "SPIRV-Cross HLSL", crossHlsl, true );
+			}
+
+#endif
+			return result;
+		}
+
+		static std::vector< uint32_t > makeValidatedSpirVKey( std::vector< uint32_t > const & spirv
+			, ::ast::ShaderStage stage
+			, Compilers const & compilers
+			, bool availableExtensions )
+		{
+			// The binary alone is not enough, the checks also depend on these parameters.
+			auto result = spirv;
+			result.push_back( uint32_t( stage ) );
+			result.push_back( ( compilers.glsl.enable ? 1u : 0u )
+				| ( compilers.hlsl.enable ? 2u : 0u )
+				| ( availableExtensions ? 4u : 0u ) );
+			return result;
 		}
 
 		static spirv::ModulePtr generateModule( ::ast::Shader const & shader
@@ -433,19 +459,32 @@ namespace test::sdw_test
 							}
 
 							auto shaderModule = generateModule( shader, preprocessResult, stage, config, testCounts );
-							auto textSpirv = generateTextSpirV( *shaderModule, testCounts );
+							std::string textSpirv;
+							auto getTextSpirv = [&]()-> std::string const &
+								{
+									if ( textSpirv.empty() )
+									{
+										textSpirv = generateTextSpirV( *shaderModule, testCounts );
 
-							if ( textSpirv.empty() )
-							{
-								error = true;
-								throw std::runtime_error{ "Empty shader" };
-							}
+										if ( textSpirv.empty() )
+										{
+											error = true;
+											throw std::runtime_error{ "Empty shader" };
+										}
+									}
+
+									return textSpirv;
+								};
+							// The listing is only needed when something is displayed.
+							auto getPrint = [&]()
+								{
+									return printShader( "SPIR-V " + printSpvVersion( testCounts.getSpirVVersion( infoIndex ) )
+											+ " - Vulkan " + printVkVersion( testCounts.getVulkanVersion( infoIndex ) )
+											+ " - Debug " + getDebugLevelName( debugLevel )
+										, getTextSpirv(), false );
+								};
 
 							std::vector< uint32_t > spirv;
-							auto print = printShader( "SPIR-V " + printSpvVersion( testCounts.getSpirVVersion( infoIndex ) )
-									+ " - Vulkan " + printVkVersion( testCounts.getVulkanVersion( infoIndex ) )
-									+ " - Debug " + getDebugLevelName( debugLevel )
-								, textSpirv, false );
 							try
 							{
 								spirv = generateBinarySpirV( *shaderModule, testCounts );
@@ -453,8 +492,19 @@ namespace test::sdw_test
 							}
 							catch ( ... )
 							{
-								testCounts.printError( print );
+								testCounts.printError( getPrint() );
 								throw;
+							}
+
+							// Identical binaries (e.g. same SPIR-V version for several Vulkan versions) only
+							// go through the device independent checks once per test.
+							auto validatedKey = makeValidatedSpirVKey( spirv, stage, compilers, availableExtensions );
+							auto alreadyValidated = testCounts.validatedSpirV.contains( validatedKey );
+
+							if ( !alreadyValidated )
+							{
+								// Text generation is also checked, once per distinct binary.
+								getTextSpirv();
 							}
 
 							try
@@ -464,18 +514,23 @@ namespace test::sdw_test
 										, preprocessResult.statements.get()
 										, stage
 										, spirv
-										, textSpirv
 										, specialisation
 										, testCounts
 										, infoIndex
 										, compilers
 										, availableExtensions
 										, config.requiredExtensions
+										, alreadyValidated
 										, errors ) )
 								{
 									error = ( errors.find( "VK_AMD_gpu_shader_half_float" ) == std::string::npos
 										&& errors.find( "useless application of layout qualifier" ) == std::string::npos );
 									throw std::runtime_error{ errors };
+								}
+
+								if ( !alreadyValidated )
+								{
+									testCounts.validatedSpirV.insert( std::move( validatedKey ) );
 								}
 
 								SUCCEED();
@@ -504,7 +559,7 @@ namespace test::sdw_test
 									&& text.find( "Cannot trivially implement BallotBitExtract in HLSL" ) == std::string::npos )
 								{
 									if ( availableExtensions )
-										testCounts.printBlock( print );
+										testCounts.printBlock( getPrint() );
 									error = true;
 									throw std::runtime_error{ "spirv_cross exception:\n" + text };
 								}
@@ -513,12 +568,12 @@ namespace test::sdw_test
 							catch ( std::exception & exc )
 							{
 								if ( availableExtensions )
-									throw std::runtime_error{ print + exc.what() };
+									throw std::runtime_error{ getPrint() + exc.what() };
 								throw;
 							}
 
 							if ( compilers.forceDisplay && availableExtensions )
-								testCounts.printBlock( print );
+								testCounts.printBlock( getPrint() );
 						}
 						catch ( spirv::UnsupportedExtensionException & exc )
 						{
