@@ -21,19 +21,31 @@ namespace ast
 		, m_memory{ std::make_unique_for_overwrite< std::byte[] >( m_size ) }
 		, m_numLevels{ numLevels }
 		, m_minBlockSize{ minBlockSize }
+		, m_numBlocks{ uint32_t( 1u ) << numLevels }
+		, m_blockStates{ std::make_unique< uint8_t[] >( m_numBlocks ) }
+		, m_freePositions{ std::make_unique_for_overwrite< uint32_t[] >( m_numBlocks ) }
 	{
 		AST_Assert( m_numLevels < 32 );
 		m_freeLists.resize( m_numLevels + 1 );
-		m_freeLists[0u].push_back( getPointer( 0u ) );
+		doAddFree( 0u, 0u );
 	}
 
 	BuddyAllocator::~BuddyAllocator()
 	{
-		for ( auto const & [offset, level] : m_allocated )
+		if ( m_allocatedCount == 0u )
 		{
-			std::stringstream stream;
-			stream << "Leaked block at " << offset << ", for level " << level << " for " << m_minBlockSize << " block size buddy";
-			Logger::logError( stream.str() );
+			return;
+		}
+
+		for ( uint32_t index = 0u; index < m_numBlocks; ++index )
+		{
+			if ( auto state = m_blockStates[index];
+				state != 0u && ( state & FreeFlag ) == 0u )
+			{
+				std::stringstream stream;
+				stream << "Leaked block at " << ( size_t( index ) * m_minBlockSize ) << ", for level " << uint32_t( state - 1u ) << " for " << m_minBlockSize << " block size buddy";
+				Logger::logError( stream.str() );
+			}
 		}
 	}
 
@@ -44,9 +56,10 @@ namespace ast
 		if ( size <= getTotalSize() )
 		{
 			auto level = doGetLevel( size );
-			result = doAllocate( level );
-			auto offset = getOffset( result );
-			m_allocated.emplace_back( offset, level );
+			auto index = doAllocate( level );
+			m_blockStates[index] = uint8_t( level + 1u );
+			++m_allocatedCount;
+			result = m_memory.get() + size_t( index ) * m_minBlockSize;
 		}
 		else
 		{
@@ -59,21 +72,18 @@ namespace ast
 	bool BuddyAllocator::deallocate( PointerType pointer )
 	{
 		auto offset = getOffset( pointer );
-		auto it = std::find_if( m_allocated.begin()
-			, m_allocated.end()
-			, [offset]( PointerLevel const & ptrLevel )
-			{
-				return ptrLevel.first == offset;
-			} );
-		bool result = it != m_allocated.end();
+		auto index = uint32_t( offset / m_minBlockSize );
+		bool result = offset < getTotalSize()
+			&& ( offset % m_minBlockSize ) == 0u
+			&& m_blockStates[index] != 0u
+			&& ( m_blockStates[index] & FreeFlag ) == 0u;
 
 		if ( result )
 		{
-			auto level = it->second;
-			auto index = uint32_t( offset / doGetLevelSize( level ) );
-			PointerType block{ pointer };
-			m_allocated.erase( it );
-			doMergeLevel( block, index, level );
+			auto level = uint32_t( m_blockStates[index] - 1u );
+			m_blockStates[index] = 0u;
+			--m_allocatedCount;
+			doMergeLevel( index, level );
 		}
 		else
 		{
@@ -119,10 +129,10 @@ namespace ast
 
 	size_t BuddyAllocator::doGetLevelSize( uint32_t level )const
 	{
-		return getTotalSize() / size_t( 1ULL << level );
+		return getTotalSize() >> level;
 	}
 
-	BuddyAllocator::PointerType BuddyAllocator::doAllocate( uint32_t level )
+	uint32_t BuddyAllocator::doAllocate( uint32_t level )
 	{
 		auto & freeList = m_freeLists[level];
 
@@ -133,63 +143,58 @@ namespace ast
 				AST_Exception( "Can't allocate, out of memory" );
 			}
 
-			auto buddy = doAllocate( level - 1 );
-			freeList.push_back( PointerType( buddy ) );
-			freeList.push_back( PointerType( buddy + doGetLevelSize( level ) ) );
+			// Split a block from the upper level: keep the LHS, the RHS becomes free.
+			auto index = doAllocate( level - 1u );
+			doAddFree( index + ( m_numBlocks >> level ), level );
+			return index;
 		}
 
-		auto buddy = freeList.front();
-		freeList.erase( freeList.begin() );
-		return buddy;
+		auto index = freeList.back();
+		freeList.pop_back();
+		m_blockStates[index] = 0u;
+		return index;
 	}
 
-	void BuddyAllocator::doMergeLevel( PointerType const & block
-		, uint32_t index
+	void BuddyAllocator::doMergeLevel( uint32_t index
+		, uint32_t level )
+	{
+		while ( level > 0u )
+		{
+			// Blocks of a level are aligned on their size, so the buddy only differs by that bit.
+			auto buddy = index ^ ( m_numBlocks >> level );
+
+			if ( m_blockStates[buddy] != uint8_t( FreeFlag | ( level + 1u ) ) )
+			{
+				break;
+			}
+
+			doRemoveFree( buddy, level );
+			index = std::min( index, buddy );
+			--level;
+		}
+
+		doAddFree( index, level );
+	}
+
+	void BuddyAllocator::doAddFree( uint32_t index
 		, uint32_t level )
 	{
 		auto & freeList = m_freeLists[level];
-		PointerType lhs;
-		ConstPointerType rhs;
-		typename FreeList::iterator it;
+		m_freePositions[index] = uint32_t( freeList.size() );
+		freeList.push_back( index );
+		m_blockStates[index] = uint8_t( FreeFlag | ( level + 1u ) );
+	}
 
-		if ( index % 2u )
-		{
-			// RHS block => find LHS in free blocks of same level.
-			lhs = PointerType( block - doGetLevelSize( level ) );
-			it = std::find_if( freeList.begin()
-				, freeList.end()
-				, [lhs]( PointerType const & lookUp )
-				{
-					return lookUp == lhs;
-				} );
-		}
-		else
-		{
-			// LHS block => find RHS in free blocks of same level.
-			lhs = block;
-			rhs = PointerType( block + doGetLevelSize( level ) );
-			it = std::find_if( freeList.begin()
-				, freeList.end()
-				, [rhs]( PointerType const & lookUp )
-				{
-					return lookUp == rhs;
-				} );
-		}
-
-		if ( it != freeList.end() )
-		{
-			// remove the other block from the list.
-			freeList.erase( it );
-			// add lhs to lower level list.
-			auto offset = getOffset( lhs );
-			auto newIndex = uint32_t( offset / doGetLevelSize( level - 1u ) );
-			// merge lower level.
-			doMergeLevel( lhs, newIndex, level - 1u );
-		}
-		else
-		{
-			freeList.push_back( block );
-		}
+	void BuddyAllocator::doRemoveFree( uint32_t index
+		, uint32_t level )
+	{
+		auto & freeList = m_freeLists[level];
+		auto position = m_freePositions[index];
+		auto last = freeList.back();
+		freeList[position] = last;
+		m_freePositions[last] = position;
+		freeList.pop_back();
+		m_blockStates[index] = 0u;
 	}
 
 	//*********************************************************************************************
@@ -203,18 +208,26 @@ namespace ast
 	ShaderAllocatorBlock::ShaderAllocatorBlock( ShaderAllocatorBlock && rhs )noexcept
 		: m_allocator{ rhs.m_allocator }
 		, m_savedCursor{ rhs.m_savedCursor }
+		, m_allocated{ std::move( rhs.m_allocated ) }
+		, m_allocatedCount{ rhs.m_allocatedCount }
 	{
 		rhs.m_allocator = {};
 		rhs.m_savedCursor = {};
+		rhs.m_allocated.clear();
+		rhs.m_allocatedCount = {};
 	}
 
 	ShaderAllocatorBlock & ShaderAllocatorBlock::operator=( ShaderAllocatorBlock && rhs )noexcept
 	{
 		m_allocator = rhs.m_allocator;
 		m_savedCursor = rhs.m_savedCursor;
+		m_allocated = std::move( rhs.m_allocated );
+		m_allocatedCount = rhs.m_allocatedCount;
 
 		rhs.m_allocator = {};
 		rhs.m_savedCursor = {};
+		rhs.m_allocated.clear();
+		rhs.m_allocatedCount = {};
 
 		return *this;
 	}
@@ -229,9 +242,12 @@ namespace ast
 			}
 			else if ( m_allocator->m_allocationMode == AllocationMode::eFragmented )
 			{
-				for ( auto allocated : m_allocated )
+				for ( auto const & allocated : m_allocated )
 				{
-					m_allocator->deallocate( allocated.mem, allocated.size, allocated.count );
+					if ( allocated.mem )
+					{
+						m_allocator->deallocate( allocated.mem, allocated.size, allocated.count );
+					}
 				}
 			}
 		}
@@ -243,7 +259,7 @@ namespace ast
 
 		if ( m_allocator->m_allocationMode == AllocationMode::eFragmented )
 		{
-			m_allocated.emplace_back( result, size, count );
+			doTrack( result, size, count );
 		}
 
 		return result;
@@ -253,16 +269,7 @@ namespace ast
 	{
 		if ( m_allocator->m_allocationMode == AllocationMode::eFragmented )
 		{
-			auto it = std::find_if( m_allocated.begin()
-				, m_allocated.end()
-				, [mem]( Allocation const & lookup )
-				{
-					return lookup.mem == mem;
-				} );
-			if ( it != m_allocated.end() )
-			{
-				m_allocated.erase( it );
-			}
+			doUntrack( mem );
 		}
 
 		m_allocator->deallocate( mem, size, count );
@@ -271,6 +278,91 @@ namespace ast
 	size_t ShaderAllocatorBlock::report()const
 	{
 		return m_allocator->getMemDiff( m_savedCursor );
+	}
+
+	size_t ShaderAllocatorBlock::doGetHomeSlot( void const * mem )const noexcept
+	{
+		auto hash = uint64_t( reinterpret_cast< uintptr_t >( mem ) ) * 0x9E3779B97F4A7C15ULL;
+		return size_t( hash ^ ( hash >> 32u ) ) & ( m_allocated.size() - 1u );
+	}
+
+	void ShaderAllocatorBlock::doTrack( void * mem, size_t size, size_t count )
+	{
+		if ( ( m_allocatedCount + 1u ) * 2u > m_allocated.size() )
+		{
+			// Keep the load factor under 1/2, the capacity being a power of two.
+			auto previous = std::move( m_allocated );
+			m_allocated = std::vector< Allocation >( std::max< size_t >( 64u, previous.size() * 2u ) );
+			m_allocatedCount = 0u;
+
+			for ( auto const & allocated : previous )
+			{
+				if ( allocated.mem )
+				{
+					doTrack( allocated.mem, allocated.size, allocated.count );
+				}
+			}
+		}
+
+		auto mask = m_allocated.size() - 1u;
+		auto slot = doGetHomeSlot( mem );
+
+		while ( m_allocated[slot].mem )
+		{
+			slot = ( slot + 1u ) & mask;
+		}
+
+		m_allocated[slot] = Allocation{ mem, size, count };
+		++m_allocatedCount;
+	}
+
+	void ShaderAllocatorBlock::doUntrack( void const * mem )noexcept
+	{
+		if ( m_allocatedCount == 0u )
+		{
+			return;
+		}
+
+		auto mask = m_allocated.size() - 1u;
+		auto slot = doGetHomeSlot( mem );
+
+		while ( m_allocated[slot].mem != mem )
+		{
+			if ( !m_allocated[slot].mem )
+			{
+				return;
+			}
+
+			slot = ( slot + 1u ) & mask;
+		}
+
+		// Backward shift deletion: move back the following entries that are out of their home slot.
+		auto hole = slot;
+		auto next = slot;
+
+		while ( true )
+		{
+			next = ( next + 1u ) & mask;
+
+			if ( !m_allocated[next].mem )
+			{
+				break;
+			}
+
+			auto home = doGetHomeSlot( m_allocated[next].mem );
+			bool stays = ( hole <= next )
+				? ( hole < home && home <= next )
+				: ( hole < home || home <= next );
+
+			if ( !stays )
+			{
+				m_allocated[hole] = m_allocated[next];
+				hole = next;
+			}
+		}
+
+		m_allocated[hole] = Allocation{};
+		--m_allocatedCount;
 	}
 
 	//*********************************************************************************************
@@ -328,7 +420,7 @@ namespace ast
 			return result;
 		}
 
-		auto it = m_buddies.emplace( size, nullptr ).first;
+		auto it = m_buddies.try_emplace( size ).first;
 
 		if ( !it->second )
 		{

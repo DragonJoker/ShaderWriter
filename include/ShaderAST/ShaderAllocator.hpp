@@ -95,22 +95,29 @@ namespace ast
 	private:
 		uint32_t doGetLevel( size_t size )const;
 		size_t doGetLevelSize( uint32_t level )const;
-		PointerType doAllocate( uint32_t level );
-		void doMergeLevel( PointerType const & block
-			, uint32_t index
+		uint32_t doAllocate( uint32_t level );
+		void doMergeLevel( uint32_t index
+			, uint32_t level );
+		void doAddFree( uint32_t index
+			, uint32_t level );
+		void doRemoveFree( uint32_t index
 			, uint32_t level );
 
 	private:
-		using FreeList = std::list< PointerType >;
-		using PointerLevel = std::pair< size_t, uint32_t >;
+		// Per min block state: FreeFlag | ( level + 1 ) for the start of a free block,
+		// level + 1 for the start of an allocated block, 0 otherwise.
+		static uint8_t constexpr FreeFlag = 0x80u;
 
 	private:
 		size_t m_size;
 		std::unique_ptr< std::byte[] > m_memory;
 		uint32_t m_numLevels;
 		uint32_t m_minBlockSize;
-		std::vector< FreeList > m_freeLists;
-		std::vector< PointerLevel > m_allocated;
+		uint32_t m_numBlocks;
+		std::unique_ptr< uint8_t[] > m_blockStates;
+		std::unique_ptr< uint32_t[] > m_freePositions;
+		std::vector< std::vector< uint32_t > > m_freeLists;
+		size_t m_allocatedCount{};
 	};
 
 	class ShaderAllocator;
@@ -208,24 +215,22 @@ namespace ast
 		SDAST_API size_t report()const;
 
 	private:
+		void doTrack( void * mem, size_t size, size_t count );
+		void doUntrack( void const * mem )noexcept;
+		size_t doGetHomeSlot( void const * mem )const noexcept;
+
+	private:
 		ShaderAllocator * m_allocator;
 		MemoryCursor m_savedCursor{};
 		struct Allocation
 		{
-			Allocation( void * mem
-				, size_t size
-				, size_t count )
-				: mem{ mem }
-				, size{ size }
-				, count{ count }
-			{
-			}
-
-			void * mem;
-			size_t size;
-			size_t count;
+			void * mem{};
+			size_t size{};
+			size_t count{};
 		};
+		// Open addressing (linear probing) table of the live allocations, indexed by address.
 		std::vector< Allocation > m_allocated;
+		size_t m_allocatedCount{};
 	};
 
 	/**
