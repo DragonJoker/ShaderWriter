@@ -87,12 +87,6 @@ namespace test
 
 	namespace
 	{
-		struct LayerProperties
-		{
-			VkLayerProperties properties{};
-			std::vector<VkExtensionProperties> instanceExtensions{};
-		};
-
 		struct Context
 		{
 			Context( uint32_t papiVersion )
@@ -103,7 +97,6 @@ namespace test
 			uint32_t apiVersion;
 			std::vector< const char * > instanceLayerNames{};
 			std::vector< const char * > instanceExtensionNames{};
-			std::vector< LayerProperties > instanceLayerProperties{};
 			VkInstance instance{};
 
 			std::vector< const char *> deviceExtensionNames{};
@@ -242,34 +235,6 @@ namespace test
 			return result;
 		}
 
-		VkResult initInstanceExtensionProperties( LayerProperties & layerProps )
-		{
-			VkExtensionProperties * instanceExtensions;
-			uint32_t instanceExtensionCount;
-			VkResult res;
-			char *layer_name = nullptr;
-
-			layer_name = layerProps.properties.layerName;
-
-			do
-			{
-				res = vkEnumerateInstanceExtensionProperties( layer_name, &instanceExtensionCount, nullptr );
-				if ( res ) return res;
-
-				if ( instanceExtensionCount == 0 )
-				{
-					return VK_SUCCESS;
-				}
-
-				layerProps.instanceExtensions.resize( instanceExtensionCount );
-				instanceExtensions = layerProps.instanceExtensions.data();
-				res = vkEnumerateInstanceExtensionProperties( layer_name, &instanceExtensionCount, instanceExtensions );
-			}
-			while ( res == VK_INCOMPLETE );
-
-			return res;
-		}
-
 		VkResult initDeviceExtensionProperties( VkPhysicalDevice physicalDevice
 			, std::vector< VkExtensionProperties > & deviceExtensions )
 		{
@@ -306,58 +271,6 @@ namespace test
 			return res;
 		}
 
-		VkResult initGlobalLayerProperties( Context & info )
-		{
-			uint32_t instanceLayerCount;
-			std::vector< VkLayerProperties > layersProps;
-			VkResult res;
-			do
-			{
-				res = vkEnumerateInstanceLayerProperties( &instanceLayerCount, nullptr );
-
-				if ( res )
-				{
-					return res;
-				}
-
-				if ( instanceLayerCount == 0 )
-				{
-					return VK_SUCCESS;
-				}
-
-				layersProps.resize( instanceLayerCount );
-				res = vkEnumerateInstanceLayerProperties( &instanceLayerCount, layersProps.data() );
-			}
-			while ( res == VK_INCOMPLETE );
-
-			for ( uint32_t i = 0; i < instanceLayerCount; i++ )
-			{
-				LayerProperties layerProps;
-				layerProps.properties = layersProps[i];
-				res = initInstanceExtensionProperties( layerProps );
-
-				if ( res )
-				{
-					return res;
-				}
-
-				info.instanceLayerProperties.push_back( layerProps );
-			}
-
-			return res;
-		}
-
-		bool isLayerSupported( std::string_view name
-			, std::vector< LayerProperties > const & cont )
-		{
-			return ( cont.end() != std::find_if( cont.begin()
-				, cont.end()
-				, [&name]( LayerProperties const & lookup )
-				{
-					return lookup.properties.layerName == name;
-				} ) );
-		}
-
 		bool isExtensionSupported( std::string_view name
 			, std::vector< VkExtensionProperties > const & cont )
 		{
@@ -371,15 +284,9 @@ namespace test
 
 		bool createInstance( Context & info )
 		{
-			initGlobalLayerProperties( info );
 			info.instanceLayerNames.push_back( "VK_LAYER_KHRONOS_validation" );
 			info.instanceExtensionNames.push_back( VK_EXT_DEBUG_UTILS_EXTENSION_NAME );
-
-			if ( isLayerSupported( VK_KHR_GET_PHYSICAL_DEVICE_PROPERTIES_2_EXTENSION_NAME
-				, info.instanceLayerProperties ) )
-			{
-				info.instanceExtensionNames.push_back( VK_KHR_GET_PHYSICAL_DEVICE_PROPERTIES_2_EXTENSION_NAME );
-			}
+			info.instanceExtensionNames.push_back( VK_KHR_GET_PHYSICAL_DEVICE_PROPERTIES_2_EXTENSION_NAME );
 
 			uint32_t apiVersion{};
 			vkEnumerateInstanceVersion( &apiVersion );
