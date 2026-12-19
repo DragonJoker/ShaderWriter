@@ -123,10 +123,18 @@ namespace test
 		void TestSuite::SetUp()
 		{
 			initialiseGlslang();
+			// The API contexts are costly to create (Vulkan instances and devices,
+			// OpenGL window and contexts), so they are shared by all the test suites.
+			createGLSLContext();
+			createHLSLContext();
+			createSPIRVContext();
 		}
 
 		void TestSuite::TearDown()
 		{
+			destroySPIRVContext();
+			destroyHLSLContext();
+			destroyGLSLContext();
 			cleanupGlslang();
 		}
 
@@ -577,16 +585,11 @@ SDWTest::~SDWTest() = default;
 
 void SDWTest::SetUpTestSuite()
 {
-	test::createGLSLContext();
-	test::createHLSLContext();
-	test::createSPIRVContext();
+	// API contexts are created once for the whole process, in test::sdw_test::TestSuite.
 }
 
 void SDWTest::TearDownTestSuite()
 {
-	test::destroySPIRVContext();
-	test::destroyHLSLContext();
-	test::destroyGLSLContext();
 }
 
 void SDWTest::SetUp()
