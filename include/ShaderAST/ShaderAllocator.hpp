@@ -105,7 +105,8 @@ namespace ast
 		using PointerLevel = std::pair< size_t, uint32_t >;
 
 	private:
-		std::vector< std::byte > m_memory;
+		size_t m_size;
+		std::unique_ptr< std::byte[] > m_memory;
 		uint32_t m_numLevels;
 		uint32_t m_minBlockSize;
 		std::vector< FreeList > m_freeLists;
@@ -305,12 +306,16 @@ namespace ast
 		{
 			static size_t constexpr BlockAllocSize = 1024 * 1024;
 
-			explicit Memory( size_t size = BlockAllocSize )
-				: data{ std::make_unique< std::vector< std::byte > >( std::max( size, BlockAllocSize ) ) }
+			Memory() = default;
+
+			explicit Memory( size_t requested )
+				: size{ std::max( requested, BlockAllocSize ) }
+				, data{ std::make_unique_for_overwrite< std::byte[] >( this->size ) }
 			{
 			}
 
-			std::unique_ptr< std::vector< std::byte > > data;
+			size_t size{};
+			std::unique_ptr< std::byte[] > data;
 			size_t offset{};
 		};
 
