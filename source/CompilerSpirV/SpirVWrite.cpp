@@ -1716,17 +1716,20 @@ namespace spirv
 
 		static std::string writeId( spv::Id const & id )
 		{
-			auto stream = getStream();
-			stream << std::setw( 5 ) << std::right << ( "%" + std::to_string( id ) );
-			return stream.str();
+			auto result = "%" + std::to_string( id );
+
+			if ( result.size() < 5u )
+			{
+				result.insert( 0u, 5u - result.size(), ' ' );
+			}
+
+			return result;
 		}
 
 		static std::string writeStream( spv::Id id
 			, NameCache const & names )
 		{
-			auto stream = getStream();
-			stream << " %" << id << names.get( id );
-			return stream.str();
+			return " %" + std::to_string( id ) + names.get( id );
 		}
 
 		static std::ostream & writeStream( Optional< spv::Id > id
