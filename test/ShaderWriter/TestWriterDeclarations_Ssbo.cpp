@@ -45,8 +45,8 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "member";
-			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd140 ) };
-			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd140 ) };
+			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd430 ) };
+			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd430 ) };
 			auto value = bo.template declMember< T >( name );
 			bo.end();
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
@@ -70,8 +70,8 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "member";
-			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd140 ) };
-			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd140 ) };
+			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd430 ) };
+			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd430 ) };
 			auto value = bo.template declMember< T >( name );
 			bo.end();
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
@@ -101,8 +101,8 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "member";
-			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd140 ) };
-			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd140 ) };
+			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd430 ) };
+			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd430 ) };
 			auto value = bo.template declMember< T >( name, 4u );
 			bo.end();
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
@@ -126,8 +126,8 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "member";
-			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd140 ) };
-			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd140 ) };
+			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd430 ) };
+			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd430 ) };
 			auto value = bo.template declMember< T >( name, 4u );
 			bo.end();
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
@@ -157,8 +157,8 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "member";
-			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd140 ) };
-			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd140 ) };
+			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd430 ) };
+			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", 1u, 1u, ast::type::MemoryLayout::eStd430 ) };
 			auto value = bo.template declMemberArray< T >( name );
 			bo.end();
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
@@ -183,8 +183,8 @@ namespace
 			sdw::FragmentWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "member";
-			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd140 ) };
-			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd140 ) };
+			sdw::StorageBuffer bo{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd430 ) };
+			sdw::StorageBuffer bo2{ writer.declStorageBuffer( "bo", { .binding = 1u, .set = 1u }, ast::type::MemoryLayout::eStd430 ) };
 			auto value = bo.template declMemberArray< T >( name );
 			bo.end();
 			astCheck( getNonArrayKind( value.getType() ) == sdw::typeEnumV< T > );
