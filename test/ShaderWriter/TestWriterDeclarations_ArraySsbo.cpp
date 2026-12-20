@@ -100,11 +100,11 @@ namespace
 			sdw::ComputeWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "m_member";
-			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd140 };
+			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd430 };
 			type.declMember< T >( name );
 			type.end();
-			auto ssboIn = writer.declArrayStorageBuffer( "ssboIn", 1u, 1u, type, ast::type::MemoryLayout::eStd140, true );
-			auto ssboIn2 = writer.declArrayStorageBuffer( "ssboIn", 1u, 1u, type, ast::type::MemoryLayout::eStd140, true );
+			auto ssboIn = writer.declArrayStorageBuffer( "ssboIn", 1u, 1u, type, ast::type::MemoryLayout::eStd430, true );
+			auto ssboIn2 = writer.declArrayStorageBuffer( "ssboIn", 1u, 1u, type, ast::type::MemoryLayout::eStd430, true );
 			auto valueIn = ssboIn[0].getMember< T >( name );
 			astCheck( getNonArrayKind( valueIn.getType() ) == sdw::typeEnumV< T > );
 			astCheck( getArraySize( valueIn.getType() ) == sdw::type::NotArray );
@@ -130,11 +130,11 @@ namespace
 			sdw::ComputeWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "m_member";
-			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd140 };
+			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd430 };
 			type.declMember< T >( name );
 			type.end();
-			auto ssboIn = writer.declArrayStorageBuffer( "ssboIn", { .binding = 1u, .set = 1u }, type, ast::type::MemoryLayout::eStd140, true );
-			auto ssboIn2 = writer.declArrayStorageBuffer( "ssboIn", { .binding = 1u, .set = 1u }, type, ast::type::MemoryLayout::eStd140, true );
+			auto ssboIn = writer.declArrayStorageBuffer( "ssboIn", { .binding = 1u, .set = 1u }, type, ast::type::MemoryLayout::eStd430, true );
+			auto ssboIn2 = writer.declArrayStorageBuffer( "ssboIn", { .binding = 1u, .set = 1u }, type, ast::type::MemoryLayout::eStd430, true );
 			auto valueIn = ssboIn[0].getMember< T >( name );
 			astCheck( getNonArrayKind( valueIn.getType() ) == sdw::typeEnumV< T > );
 			astCheck( getArraySize( valueIn.getType() ) == sdw::type::NotArray );
@@ -167,7 +167,7 @@ namespace
 			auto & shader = writer.getShader();
 			std::string const name1 = "m_member1";
 			std::string const name2 = "m_member2";
-			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd140 };
+			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd430 };
 			type.declMember< T >( name1 );
 			type.declMember< T >( name2 );
 			type.end();
@@ -199,7 +199,7 @@ namespace
 			auto & shader = writer.getShader();
 			std::string const name1 = "m_member1";
 			std::string const name2 = "m_member2";
-			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd140 };
+			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd430 };
 			type.declMember< T >( name1 );
 			type.declMember< T >( name2 );
 			type.end();
@@ -236,7 +236,7 @@ namespace
 			sdw::ComputeWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "m_memberArray";
-			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd140 };
+			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd430 };
 			type.declMember< T >( name, 4u );
 			type.end();
 			auto ssboIn = writer.declArrayStorageBuffer( "ssboIn", 1u, 1u, type, true );
@@ -266,7 +266,7 @@ namespace
 			sdw::ComputeWriter writer{ &testCounts.allocator };
 			auto & shader = writer.getShader();
 			std::string const name = "m_memberArray";
-			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd140 };
+			sdw::Struct type{ writer, "Type", ast::type::MemoryLayout::eStd430 };
 			type.declMember< T >( name, 4u );
 			type.end();
 			auto ssboIn = writer.declArrayStorageBuffer( "ssboIn", { .binding = 1u, .set = 1u }, type, true );

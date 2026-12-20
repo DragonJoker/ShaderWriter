@@ -258,12 +258,12 @@ namespace
 		IOTestStructT( sdw::ShaderWriter & writer, ast::expr::ExprPtr expr, bool enabled )
 			: StructInstance{ writer, std::move( expr ), enabled }
 			, booleanMember{ sdw::StructInstance::getMember< sdw::Boolean >( "booleanMember", true ) }
-			, int8Member{ sdw::StructInstance::getMember< sdw::Int8 >( "int8Member" ) }
-			, int16Member{ sdw::StructInstance::getMember< sdw::Int16 >( "int16Member" ) }
+			, int8Member{ sdw::StructInstance::getMember< sdw::Int8 >( "int8Member", true ) }
+			, int16Member{ sdw::StructInstance::getMember< sdw::Int16 >( "int16Member", true ) }
 			, int32Member{ sdw::StructInstance::getMember< sdw::Int32 >( "int32Member" ) }
 			, int64Member{ sdw::StructInstance::getMember< sdw::Int64 >( "int64Member" ) }
-			, uInt8Member{ sdw::StructInstance::getMember< sdw::UInt8 >( "uInt8Member" ) }
-			, uInt16Member{ sdw::StructInstance::getMember< sdw::UInt16 >( "uInt16Member" ) }
+			, uInt8Member{ sdw::StructInstance::getMember< sdw::UInt8 >( "uInt8Member", true ) }
+			, uInt16Member{ sdw::StructInstance::getMember< sdw::UInt16 >( "uInt16Member", true ) }
 			, uInt32Member{ sdw::StructInstance::getMember< sdw::UInt32 >( "uInt32Member" ) }
 			, uInt64Member{ sdw::StructInstance::getMember< sdw::UInt64 >( "uInt64Member" ) }
 			, floatMember{ sdw::StructInstance::getMember< sdw::Float >( "floatMember" ) }
@@ -271,24 +271,24 @@ namespace
 			, vec2BMember{ sdw::StructInstance::getMember< sdw::BVec2 >( "vec2BMember", true ) }
 			, vec3BMember{ sdw::StructInstance::getMember< sdw::BVec3 >( "vec3BMember", true ) }
 			, vec4BMember{ sdw::StructInstance::getMember< sdw::BVec4 >( "vec4BMember", true ) }
-			, vec2I8Member{ sdw::StructInstance::getMember< sdw::I8Vec2 >( "vec2I8Member" ) }
-			, vec3I8Member{ sdw::StructInstance::getMember< sdw::I8Vec3 >( "vec3I8Member" ) }
-			, vec4I8Member{ sdw::StructInstance::getMember< sdw::I8Vec4 >( "vec4I8Member" ) }
-			, vec2I16Member{ sdw::StructInstance::getMember< sdw::I16Vec2 >( "vec2I16Member" ) }
-			, vec3I16Member{ sdw::StructInstance::getMember< sdw::I16Vec3 >( "vec3I16Member" ) }
-			, vec4I16Member{ sdw::StructInstance::getMember< sdw::I16Vec4 >( "vec4I16Member" ) }
+			, vec2I8Member{ sdw::StructInstance::getMember< sdw::I8Vec2 >( "vec2I8Member", true ) }
+			, vec3I8Member{ sdw::StructInstance::getMember< sdw::I8Vec3 >( "vec3I8Member", true ) }
+			, vec4I8Member{ sdw::StructInstance::getMember< sdw::I8Vec4 >( "vec4I8Member", true ) }
+			, vec2I16Member{ sdw::StructInstance::getMember< sdw::I16Vec2 >( "vec2I16Member", true ) }
+			, vec3I16Member{ sdw::StructInstance::getMember< sdw::I16Vec3 >( "vec3I16Member", true ) }
+			, vec4I16Member{ sdw::StructInstance::getMember< sdw::I16Vec4 >( "vec4I16Member", true ) }
 			, vec2I32Member{ sdw::StructInstance::getMember< sdw::I32Vec2 >( "vec2I32Member" ) }
 			, vec3I32Member{ sdw::StructInstance::getMember< sdw::I32Vec3 >( "vec3I32Member" ) }
 			, vec4I32Member{ sdw::StructInstance::getMember< sdw::I32Vec4 >( "vec4I32Member" ) }
 			, vec2I64Member{ sdw::StructInstance::getMember< sdw::I64Vec2 >( "vec2I64Member" ) }
 			, vec3I64Member{ sdw::StructInstance::getMember< sdw::I64Vec3 >( "vec3I64Member" ) }
 			, vec4I64Member{ sdw::StructInstance::getMember< sdw::I64Vec4 >( "vec4I64Member" ) }
-			, vec2U8Member{ sdw::StructInstance::getMember< sdw::U8Vec2 >( "vec2U8Member" ) }
-			, vec3U8Member{ sdw::StructInstance::getMember< sdw::U8Vec3 >( "vec3U8Member" ) }
-			, vec4U8Member{ sdw::StructInstance::getMember< sdw::U8Vec4 >( "vec4U8Member" ) }
-			, vec2U16Member{ sdw::StructInstance::getMember< sdw::U16Vec2 >( "vec2U16Member" ) }
-			, vec3U16Member{ sdw::StructInstance::getMember< sdw::U16Vec3 >( "vec3U16Member" ) }
-			, vec4U16Member{ sdw::StructInstance::getMember< sdw::U16Vec4 >( "vec4U16Member" ) }
+			, vec2U8Member{ sdw::StructInstance::getMember< sdw::U8Vec2 >( "vec2U8Member", true ) }
+			, vec3U8Member{ sdw::StructInstance::getMember< sdw::U8Vec3 >( "vec3U8Member", true ) }
+			, vec4U8Member{ sdw::StructInstance::getMember< sdw::U8Vec4 >( "vec4U8Member", true ) }
+			, vec2U16Member{ sdw::StructInstance::getMember< sdw::U16Vec2 >( "vec2U16Member", true ) }
+			, vec3U16Member{ sdw::StructInstance::getMember< sdw::U16Vec3 >( "vec3U16Member", true ) }
+			, vec4U16Member{ sdw::StructInstance::getMember< sdw::U16Vec4 >( "vec4U16Member", true ) }
 			, vec2U32Member{ sdw::StructInstance::getMember< sdw::U32Vec2 >( "vec2U32Member" ) }
 			, vec3U32Member{ sdw::StructInstance::getMember< sdw::U32Vec3 >( "vec3U32Member" ) }
 			, vec4U32Member{ sdw::StructInstance::getMember< sdw::U32Vec4 >( "vec4U32Member" ) }
@@ -301,24 +301,24 @@ namespace
 			, vec2DMember{ sdw::StructInstance::getMember< sdw::DVec2 >( "vec2DMember" ) }
 			, vec3DMember{ sdw::StructInstance::getMember< sdw::DVec3 >( "vec3DMember" ) }
 			, vec4DMember{ sdw::StructInstance::getMember< sdw::DVec4 >( "vec4DMember" ) }
-			, mat2x2FMember{ sdw::StructInstance::getMember< sdw::Mat2x2 >( "mat2x2FMember" ) }
-			, mat2x3FMember{ sdw::StructInstance::getMember< sdw::Mat2x3 >( "mat2x3FMember" ) }
-			, mat2x4FMember{ sdw::StructInstance::getMember< sdw::Mat2x4 >( "mat2x4FMember" ) }
-			, mat3x2FMember{ sdw::StructInstance::getMember< sdw::Mat3x2 >( "mat3x2FMember" ) }
-			, mat3x3FMember{ sdw::StructInstance::getMember< sdw::Mat3x3 >( "mat3x3FMember" ) }
-			, mat3x4FMember{ sdw::StructInstance::getMember< sdw::Mat3x4 >( "mat3x4FMember" ) }
-			, mat4x2FMember{ sdw::StructInstance::getMember< sdw::Mat4x2 >( "mat4x2FMember" ) }
-			, mat4x3FMember{ sdw::StructInstance::getMember< sdw::Mat4x3 >( "mat4x3FMember" ) }
-			, mat4x4FMember{ sdw::StructInstance::getMember< sdw::Mat4x4 >( "mat4x4FMember" ) }
-			, mat2x2DMember{ sdw::StructInstance::getMember< sdw::DMat2x2 >( "mat2x2DMember" ) }
-			, mat2x3DMember{ sdw::StructInstance::getMember< sdw::DMat2x3 >( "mat2x3DMember" ) }
-			, mat2x4DMember{ sdw::StructInstance::getMember< sdw::DMat2x4 >( "mat2x4DMember" ) }
-			, mat3x2DMember{ sdw::StructInstance::getMember< sdw::DMat3x2 >( "mat3x2DMember" ) }
-			, mat3x3DMember{ sdw::StructInstance::getMember< sdw::DMat3x3 >( "mat3x3DMember" ) }
-			, mat3x4DMember{ sdw::StructInstance::getMember< sdw::DMat3x4 >( "mat3x4DMember" ) }
-			, mat4x2DMember{ sdw::StructInstance::getMember< sdw::DMat4x2 >( "mat4x2DMember" ) }
-			, mat4x3DMember{ sdw::StructInstance::getMember< sdw::DMat4x3 >( "mat4x3DMember" ) }
-			, mat4x4DMember{ sdw::StructInstance::getMember< sdw::DMat4x4 >( "mat4x4DMember" ) }
+			, mat2x2FMember{ sdw::StructInstance::getMember< sdw::Mat2x2 >( "mat2x2FMember", true ) }
+			, mat2x3FMember{ sdw::StructInstance::getMember< sdw::Mat2x3 >( "mat2x3FMember", true ) }
+			, mat2x4FMember{ sdw::StructInstance::getMember< sdw::Mat2x4 >( "mat2x4FMember", true ) }
+			, mat3x2FMember{ sdw::StructInstance::getMember< sdw::Mat3x2 >( "mat3x2FMember", true ) }
+			, mat3x3FMember{ sdw::StructInstance::getMember< sdw::Mat3x3 >( "mat3x3FMember", true ) }
+			, mat3x4FMember{ sdw::StructInstance::getMember< sdw::Mat3x4 >( "mat3x4FMember", true ) }
+			, mat4x2FMember{ sdw::StructInstance::getMember< sdw::Mat4x2 >( "mat4x2FMember", true ) }
+			, mat4x3FMember{ sdw::StructInstance::getMember< sdw::Mat4x3 >( "mat4x3FMember", true ) }
+			, mat4x4FMember{ sdw::StructInstance::getMember< sdw::Mat4x4 >( "mat4x4FMember", true ) }
+			, mat2x2DMember{ sdw::StructInstance::getMember< sdw::DMat2x2 >( "mat2x2DMember", true ) }
+			, mat2x3DMember{ sdw::StructInstance::getMember< sdw::DMat2x3 >( "mat2x3DMember", true ) }
+			, mat2x4DMember{ sdw::StructInstance::getMember< sdw::DMat2x4 >( "mat2x4DMember", true ) }
+			, mat3x2DMember{ sdw::StructInstance::getMember< sdw::DMat3x2 >( "mat3x2DMember", true ) }
+			, mat3x3DMember{ sdw::StructInstance::getMember< sdw::DMat3x3 >( "mat3x3DMember", true ) }
+			, mat3x4DMember{ sdw::StructInstance::getMember< sdw::DMat3x4 >( "mat3x4DMember", true ) }
+			, mat4x2DMember{ sdw::StructInstance::getMember< sdw::DMat4x2 >( "mat4x2DMember", true ) }
+			, mat4x3DMember{ sdw::StructInstance::getMember< sdw::DMat4x3 >( "mat4x3DMember", true ) }
+			, mat4x4DMember{ sdw::StructInstance::getMember< sdw::DMat4x4 >( "mat4x4DMember", true ) }
 		{
 		}
 
@@ -344,63 +344,30 @@ namespace
 			if ( result->empty() )
 			{
 				uint32_t index{};
-				result->declMember( "int8Member", ast::type::Kind::eInt8, index ); ++index;
-				result->declMember( "int16Member", ast::type::Kind::eInt16, index ); ++index;
 				result->declMember( "int32Member", ast::type::Kind::eInt32, index ); ++index;
 				result->declMember( "int64Member", ast::type::Kind::eInt64, index ); ++index;
-				result->declMember( "uInt16Member", ast::type::Kind::eUInt16, index ); ++index;
 				result->declMember( "uInt32Member", ast::type::Kind::eUInt32, index ); ++index;
 				result->declMember( "uInt64Member", ast::type::Kind::eUInt64, index ); ++index;
 				result->declMember( "floatMember", ast::type::Kind::eFloat, index ); ++index;
 				result->declMember( "doubleMember", ast::type::Kind::eDouble, index ); ++index;
-				result->declMember( "vec2I8Member", ast::type::Kind::eVec2I8, index ); ++index;
-				result->declMember( "vec3I8Member", ast::type::Kind::eVec3I8, index ); ++index;
-				result->declMember( "vec4I8Member", ast::type::Kind::eVec4I8, index ); ++index;
-				result->declMember( "vec2I16Member", ast::type::Kind::eVec2I16, index ); ++index;
-				result->declMember( "vec3I16Member", ast::type::Kind::eVec3I16, index ); ++index;
-				result->declMember( "vec4I16Member", ast::type::Kind::eVec4I16, index ); ++index;
 				result->declMember( "vec2I32Member", ast::type::Kind::eVec2I32, index ); ++index;
 				result->declMember( "vec3I32Member", ast::type::Kind::eVec3I32, index ); ++index;
 				result->declMember( "vec4I32Member", ast::type::Kind::eVec4I32, index ); ++index;
 				result->declMember( "vec2I64Member", ast::type::Kind::eVec2I64, index ); ++index;
-				result->declMember( "vec3I64Member", ast::type::Kind::eVec3I64, index ); ++index;
-				result->declMember( "vec4I64Member", ast::type::Kind::eVec4I64, index ); ++index;
-				result->declMember( "vec2U8Member", ast::type::Kind::eVec2U8, index ); ++index;
-				result->declMember( "vec3U8Member", ast::type::Kind::eVec3U8, index ); ++index;
-				result->declMember( "vec4U8Member", ast::type::Kind::eVec4U8, index ); ++index;
-				result->declMember( "vec2U16Member", ast::type::Kind::eVec2U16, index ); ++index;
-				result->declMember( "vec3U16Member", ast::type::Kind::eVec3U16, index ); ++index;
-				result->declMember( "vec4U16Member", ast::type::Kind::eVec4U16, index ); ++index;
+				result->declMember( "vec3I64Member", ast::type::Kind::eVec3I64, index ); ++index; ++index;
+				result->declMember( "vec4I64Member", ast::type::Kind::eVec4I64, index ); ++index; ++index;
 				result->declMember( "vec2U32Member", ast::type::Kind::eVec2U32, index ); ++index;
 				result->declMember( "vec3U32Member", ast::type::Kind::eVec3U32, index ); ++index;
 				result->declMember( "vec4U32Member", ast::type::Kind::eVec4U32, index ); ++index;
 				result->declMember( "vec2U64Member", ast::type::Kind::eVec2U64, index ); ++index;
-				result->declMember( "vec3U64Member", ast::type::Kind::eVec3U64, index ); ++index;
-				result->declMember( "vec4U64Member", ast::type::Kind::eVec4U64, index ); ++index;
+				result->declMember( "vec3U64Member", ast::type::Kind::eVec3U64, index ); ++index; ++index;
+				result->declMember( "vec4U64Member", ast::type::Kind::eVec4U64, index ); ++index; ++index;
 				result->declMember( "vec2FMember", ast::type::Kind::eVec2F, index ); ++index;
 				result->declMember( "vec3FMember", ast::type::Kind::eVec3F, index ); ++index;
 				result->declMember( "vec4FMember", ast::type::Kind::eVec4F, index ); ++index;
 				result->declMember( "vec2DMember", ast::type::Kind::eVec2D, index ); ++index;
-				result->declMember( "vec3DMember", ast::type::Kind::eVec3D, index ); ++index;
-				result->declMember( "vec4DMember", ast::type::Kind::eVec4D, index ); ++index;
-				result->declMember( "mat2x2FMember", ast::type::Kind::eMat2x2F, index ); ++index;
-				result->declMember( "mat2x3FMember", ast::type::Kind::eMat2x3F, index ); ++index;
-				result->declMember( "mat2x4FMember", ast::type::Kind::eMat2x4F, index ); ++index;
-				result->declMember( "mat3x2FMember", ast::type::Kind::eMat3x2F, index ); ++index;
-				result->declMember( "mat3x3FMember", ast::type::Kind::eMat3x3F, index ); ++index;
-				result->declMember( "mat3x4FMember", ast::type::Kind::eMat3x4F, index ); ++index;
-				result->declMember( "mat4x2FMember", ast::type::Kind::eMat4x2F, index ); ++index;
-				result->declMember( "mat4x3FMember", ast::type::Kind::eMat4x3F, index ); ++index;
-				result->declMember( "mat4x4FMember", ast::type::Kind::eMat4x4F, index ); ++index;
-				result->declMember( "mat2x2DMember", ast::type::Kind::eMat2x2D, index ); ++index;
-				result->declMember( "mat2x3DMember", ast::type::Kind::eMat2x3D, index ); ++index;
-				result->declMember( "mat2x4DMember", ast::type::Kind::eMat2x4D, index ); ++index;
-				result->declMember( "mat3x2DMember", ast::type::Kind::eMat3x2D, index ); ++index;
-				result->declMember( "mat3x3DMember", ast::type::Kind::eMat3x3D, index ); ++index;
-				result->declMember( "mat3x4DMember", ast::type::Kind::eMat3x4D, index ); ++index;
-				result->declMember( "mat4x2DMember", ast::type::Kind::eMat4x2D, index ); ++index;
-				result->declMember( "mat4x3DMember", ast::type::Kind::eMat4x3D, index ); ++index;
-				result->declMember( "mat4x4DMember", ast::type::Kind::eMat4x4D, index ); ++index;
+				result->declMember( "vec3DMember", ast::type::Kind::eVec3D, index ); ++index; ++index;
+				result->declMember( "vec4DMember", ast::type::Kind::eVec4D, index ); ++index; ++index;
 			}
 
 			return result;
@@ -815,7 +782,7 @@ namespace
 				} );
 			test::writeShader( writer
 				, testCounts
-				, Compilers_NoHLSL );
+				, CurrentCompilers );
 		}
 
 		sdwTestEnd();

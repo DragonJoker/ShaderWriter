@@ -1206,14 +1206,20 @@ namespace spirv
 
 					if ( op == spv::OpAtomicCompareExchange )
 					{
-						auto equalMemorySemanticsId = registerLiteral( uint32_t( spv::MemorySemanticsImageMemoryMask ) );
-						auto unequalMemorySemanticsId = registerLiteral( uint32_t( spv::MemorySemanticsImageMemoryMask ) );
+						auto equalMemorySemanticsMask = uint32_t( spv::MemorySemanticsAcquireReleaseMask );
+						equalMemorySemanticsMask |= uint32_t( spv::MemorySemanticsImageMemoryMask );
+						auto equalMemorySemanticsId = registerLiteral( equalMemorySemanticsMask );
+						auto unequalMemorySemanticsMask = uint32_t( spv::MemorySemanticsAcquireMask );
+						unequalMemorySemanticsMask |= uint32_t( spv::MemorySemanticsImageMemoryMask );
+						auto unequalMemorySemanticsId = registerLiteral( unequalMemorySemanticsMask );
 						accessParams.push_back( equalMemorySemanticsId );
 						accessParams.push_back( unequalMemorySemanticsId );
 					}
 					else
 					{
-						auto memorySemanticsId = registerLiteral( uint32_t( spv::MemorySemanticsImageMemoryMask ) );
+						auto memorySemanticsMask = uint32_t( spv::MemorySemanticsAcquireReleaseMask );
+						memorySemanticsMask |= uint32_t( spv::MemorySemanticsImageMemoryMask );
+						auto memorySemanticsId = registerLiteral( memorySemanticsMask );
 						accessParams.push_back( memorySemanticsId );
 					}
 
@@ -1687,18 +1693,10 @@ namespace spirv
 				storeVariable( lsbId, intermediateLsb, *expr );
 			}
 
-			void handleAtomicIntrinsicCallExpr( spv::Op opCode, ast::expr::IntrinsicCall const * expr )
+			void fillMemorySemantics( ast::type::Storage storageClass
+				, uint32_t & memorySemanticsMask )
 			{
-				DebugIdList params{ m_allocator };
-				{
-					bool allLiterals{ true };
-					params.push_back( submit( m_exprCache, *expr->getArgList()[0]
-						, m_context, m_moduleConfig, m_currentBlock, m_module, allLiterals, true, m_currentDebugStatement ) );
-				}
-
-				auto scopeId = registerLiteral( uint32_t( spv::ScopeDevice ) );
-				auto memorySemanticsMask = uint32_t( spv::MemorySemanticsAcquireReleaseMask );
-				switch ( getStorageClass( m_moduleConfig.getSpirVVersion(), *expr->getArgList()[0] ) )
+				switch ( storageClass )
 				{
 				case ast::type::Storage::eUniform:
 				case ast::type::Storage::eStorageBuffer:
@@ -1719,6 +1717,21 @@ namespace spirv
 				default:
 					break;
 				}
+			}
+
+			void handleAtomicIntrinsicCallExpr( spv::Op opCode, ast::expr::IntrinsicCall const * expr )
+			{
+				DebugIdList params{ m_allocator };
+				{
+					bool allLiterals{ true };
+					params.push_back( submit( m_exprCache, *expr->getArgList()[0]
+						, m_context, m_moduleConfig, m_currentBlock, m_module, allLiterals, true, m_currentDebugStatement ) );
+				}
+
+				auto scopeId = registerLiteral( uint32_t( spv::ScopeDevice ) );
+				auto memorySemanticsMask = uint32_t( spv::MemorySemanticsAcquireReleaseMask );
+				auto storageClass = getStorageClass( m_moduleConfig.getSpirVVersion(), *expr->getArgList()[0] );
+				fillMemorySemantics( storageClass, memorySemanticsMask );
 				auto memorySemanticsId = registerLiteral( memorySemanticsMask );
 				params.push_back( scopeId );
 				params.push_back( memorySemanticsId );
@@ -1726,7 +1739,9 @@ namespace spirv
 				if ( expr->getIntrinsic() == ast::expr::Intrinsic::eAtomicCompSwapI
 					|| expr->getIntrinsic() == ast::expr::Intrinsic::eAtomicCompSwapU )
 				{
-					auto memorySemanticsUnequalId = registerLiteral( uint32_t( spv::MemorySemanticsAcquireMask ) );
+					auto memorySemanticsUnequalMask = uint32_t( spv::MemorySemanticsAcquireMask );
+					fillMemorySemantics( storageClass, memorySemanticsUnequalMask );
+					auto memorySemanticsUnequalId = registerLiteral( memorySemanticsUnequalMask );
 					params.push_back( memorySemanticsUnequalId );
 				}
 
